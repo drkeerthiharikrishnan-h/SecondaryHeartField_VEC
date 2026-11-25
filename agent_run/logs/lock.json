@@ -1,0 +1,13 @@
+{
+ "locked_at": "2026-10-25T13:02:22+00:00",
+ "files": {
+  "run_config.yaml": "2c5018584f579df86210b83f1b89eaf7ce53ae322fac4308b82764d2117f99a4",
+  "harness/run_loop.py": "ac9b1216bce85372a020f9b29462f2f840b501325b85a978c518387b223e763b",
+  "harness/smoke.py": "5db2f63da4f97b48aa0034a01c952f11953b87f66d026a9d4ccc734ee4793cbb",
+  "harness/vec/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "harness/vec/board.py": "340750972f81f8f92339f9a07561e31acd786e1ad13e6dbad71779b85d1ab32d",
+  "harness/vec/io.py": "a81a702b75bd25b07474b1deb128276ca35250512a766fa6efbc5f3299bbfb7d",
+  "harness/vec/model.py": "d6bdb100eebfb9fe9ad586632adf0d2c6d592713888c59dd4c680ddf21593b31",
+  "harness/vec/score.py": "90479b6379b63bcf4aabe6520ef354569d12554b249edf5da0a67eb77583bac9"
+ }
+}

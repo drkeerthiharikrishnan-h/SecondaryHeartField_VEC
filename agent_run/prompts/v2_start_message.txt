@@ -1,0 +1,2 @@
+Scheduled start message for locked run t1-donor-transport-v2 (operator-written before the lock):
+Read "/Users/keerthi/Desktop/Virtual Embryo Challenge/agent_run/prompts/v2_orchestrator.md" and follow it exactly as the orchestrator of this locked Agent Team run. Do not change any file except through the harness and the reviewer's verdict file. Do not ask questions.

@@ -1,0 +1,15 @@
+[
+ {
+  "file": "../out_v17/T3_bcatenin/K-2B.h5ad",
+  "board": "T3:bcatenin",
+  "status": "PASS",
+  "n_cells": 7000,
+  "cells_range": "[1000, 7449]",
+  "genes": "match (500 genes, sha a9a553108e19acb6, T2__heart__val_extrap.genes.txt)",
+  "X": "csr_matrix float32 finite=True min=0.000521",
+  "rowsum_median": 10000.0,
+  "coords": "spatial_3D(7000, 3)",
+  "fails": [],
+  "warns": []
+ }
+]

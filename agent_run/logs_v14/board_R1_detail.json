@@ -1,0 +1,29 @@
+{
+ "id": "69c77e4c2c4448cbaf6ef7939cd0bfd7",
+ "task": "T1",
+ "model": "Opus 5.5",
+ "setting": null,
+ "mode": null,
+ "target": null,
+ "phase": "p2",
+ "split": "val",
+ "bundle_key": "T1:val",
+ "filename": "R1.h5ad",
+ "bytes": 126070752,
+ "sha256": "0746105bf375f9cf12b6c3f30aa227e64eb0d7349e42a4f74546431488bf9c69",
+ "status": "scored",
+ "reject_reason": null,
+ "headline": 57.6485,
+ "created_at": "2026-10-04T14:47:28+00:00",
+ "scored_at": "2026-10-04T14:49:12+00:00",
+ "team": "Second Heart Field",
+ "metrics": {
+  "de_score": 47.4785,
+  "de_direction": 59.4239,
+  "mmd_u": 57.352,
+  "variogram": 68.5865
+ },
+ "rank": 144,
+ "board_size": 403,
+ "shows_scores": true
+}

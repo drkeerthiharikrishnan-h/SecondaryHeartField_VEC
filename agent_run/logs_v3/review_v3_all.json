@@ -1,0 +1,140 @@
+{
+ "verdict": "PASS",
+ "tasks": {
+  "T1": {
+   "board": "T1:val",
+   "approved_sha256": [
+    "70ef013eeae3dfd20679284665048d39dcfbaedeee431a70aabcb6158642ba6a",
+    "6c21ffac532087b4cc1a40af1fdd5128fe384b06eaa6513996d25e72a94ea44a",
+    "164b9d6540c5e9ce3731ea815ff43774a31cb0b48e9fdfef016784a7925c206c",
+    "af813755b00519929243b10d3e0aad04a82cc72eba7a235e9d2fdcd4922f7dab",
+    "18d700c61a0f05546146dc035e8e6e03e967871bc13d5282aaa3a0eddca32e0b",
+    "070b69c3aa7f3c29f6d15f124ea264b411d403fbc4446307022c434eb690822d",
+    "e3f18c736c5235b3a0b459258deee6390c0ef8ef02912c0a4a2c683667be064e",
+    "4b94e42fa0cf0dcf6987acf082ed8ae6c9c7b9f064b03da11cfae14ea86eba23"
+   ],
+   "checks": {
+    "format": {
+     "pass": true,
+     "evidence": "8/8 R1_01..R1_08: var_names == docs/T1__val.genes.txt (32,285, in order), 5,000 cells each, float32 X finite and >=0, expm1 row sums = 1e4 (log1p CP10K), sha256 recomputed == preregistration.jsonl == state.json."
+    },
+    "held_out_data": {
+     "pass": true,
+     "evidence": "Inputs: released T1 E8.5/E9.5 scRNA, released MERFISH E8.75/E9.5 (<=E9.5), Feng 2022 file holding only E14.5/16.5/18.5 (P0-P7 removed per manifest), subset to donor_stage=='E14.5' in run_loop.model() before use; nothing in (E9.5, E13.5]."
+    },
+    "literature": {
+     "pass": true,
+     "evidence": "states.py STATE_PROGRAMS = 7 states with +1 signs only; all 7 (Cush-EndoMT-Endo, DMP, Proepi, Branch Arch, A-CM, V-CM, Great Artery Endoth) are classes of the E9.5 MERFISH transfer (STATE_TRANSFER log); no values or E10.5-E12.5 gene lists in states.py."
+    },
+    "content": {
+     "pass": true,
+     "evidence": "Model.generate emits resampled real E9.5 cells (counts recovered from the release) with documented thinning/shift/tilt mechanisms; build_round makes no board call; scores only enter decide() (selection), and HARD_MAX_ROUNDS stops before any round 2 build; skill map forward-only and unused in run_loop."
+    },
+    "limits": {
+     "pass": true,
+     "evidence": "8 candidates; largest file 122.1 MB < 1,200 MB; HARD_MAX_ROUNDS = 1 in run_loop.py (make_round refuses k>1; decide stops at k>=1)."
+    },
+    "evidence": {
+     "pass": true,
+     "evidence": "run_board: after each successful submit, build_evidence() and board.evidence() for trajectory, prompts, harness; review gate requires logs_v3/review_round1.json PASS with matching sha256s before any upload."
+    }
+   }
+  },
+  "T2": {
+   "boards": [
+    "T2:heart:val_interp (HI4-6)",
+    "T2:embryo:val_interp (EI3-4)",
+    "T2:heart:val_extrap (HX4-6)"
+   ],
+   "approved_sha256": [
+    "80217f393cd99f7c6b44a7e7bb4895e7b6f57feb9d8692f670032cba07b2d616",
+    "0ca73479ed3fc5b517a2ae46aaf19fdd1cc8d876bb54d7991273b8ea2ab5b0e1",
+    "40772a8bcd326457bec0c5493fd574a176f472f43cd5f48ba9c7565ee7db6559",
+    "7d45f77e8e1e091bace4b5e08a9237e11371553c8a9e1847cc5cb037043150e5",
+    "7e9c1cb08be2d20f69e82465876c153abbd135cdb31a8943d77f29dca7bc4861",
+    "e01dec51fd99e2a5a0737aee9b6103e63eb60e81a6da2b9c0db97d9a4a630a15",
+    "9e4521badd8d9ac8f1472da1d1b7cc07b0795a02ba7404c60506449be8256dd6",
+    "4db3c477a892d0b98e67c03c814da3606edb32f68077f61e9554de1473eafb7e"
+   ],
+   "checks": {
+    "format": {
+     "pass": true,
+     "evidence": "8/8: var_names == board panel (500 heart / 498 embryo, in order); cells HI 5,000 (1,000-17,616), HX 5,374 (1,000-25,179), EI 1,330 (583-5,000); obsm spatial_3D n x 3 finite; X finite, >=0, log1p CP10K (row sums 1e4); sha256 == preregistration == state."
+    },
+    "held_out_data": {
+     "pass": true,
+     "evidence": "t2_v2.py reads only data_t2 MERFISH (E7.25, E8.0, E8.25_late, E8.75, E9.5) and Feng E14.5 (HX5 late_shift); no reference to E8.5_RNA, cache/E8.5, load_stage or vec.model (imports vec.board, vec.io.sha256, vec.states only); interpolation uses only the bracketing released stages."
+    },
+    "literature": {
+     "pass": true,
+     "evidence": "Only MERFISH_FAMILY label mapping from states.py used (ladder_weights, late_shift); no literature values or gene lists."
+    },
+    "content": {
+     "pass": true,
+     "evidence": "build_one emits real MERFISH cells with their own 3D positions (k-NN expression swaps between brackets, count shifts, radius rescale); no board call in build(); scores only polled after submit."
+    },
+    "limits": {
+     "pass": true,
+     "evidence": "8 candidates across the three T2 boards (= P2 T2 daily quota 8); largest file 2.9 MB; HARD_MAX_ROUNDS = 1 and submit() refuses a second submitted_round."
+    },
+    "evidence": {
+     "pass": true,
+     "evidence": "submit(): after each accepted upload, build_evidence() and board.evidence() for trajectory, prompts, harness."
+    }
+   }
+  },
+  "T3": {
+   "board": "T3:gata4",
+   "approved_sha256": [
+    "b93051e71aeada0882fb5329b8e736adbf9d9c0695fc34ebb409829dad008190",
+    "91670c1dd9d088df28d1e28b4f6c82388b94c2d5760358e06b2dc85c5fbe49a4",
+    "26db72c1186bd6bba03ff9c94dfd13719aa9525162e75de4392d2dbd3ed50a88",
+    "26aac5b369e91667fb9d24d436cb2a7c68cfdac3e3eab0a328d4f979ee2bd56f",
+    "aa9ea3ad8d393c527dc6f83069fa7dc93f013fdb499cc80cf115d92477e024a8",
+    "efa9bc67deb45390193ceb314504a8f30f05e58ae820c5c7a1581a0736f240f3",
+    "4152f3beae37194c7af0801f2efac87ebd24808f02fffbe8c414911d80eb5359",
+    "88ef30d5ce98ce8ffcf618faa3d114f80e1882cfc2714b37c902773a8777e3bc"
+   ],
+   "checks": {
+    "format": {
+     "pass": true,
+     "evidence": "8/8 G1-G8: var_names == docs/T3__gata4.genes.txt (500, in order), 2,483 cells (1,000-7,449), spatial_3D n x 3 finite, X finite >=0 log1p CP10K; sha256 == preregistration == state."
+    },
+    "held_out_data": {
+     "pass": true,
+     "evidence": "Inputs: WT MERFISH E8.75 donors, WT E8.25_late/E8.75/E9.5 for Gata4 co-variation, released Mab21l2 KO E9.5 + WT E9.5 for template(); no Gata4/Gata6/beta-catenin mutant data; template() returns only |change| statistics (q90 used as magnitude), direction comes from WT co-variation (-r)."
+    },
+    "literature": {
+     "pass": true,
+     "evidence": "No literature-derived values; Gata4 -> x0.1 and Gata6 -> x0.5 follow the stated genotype (Mesp1-Cre; Gata4 F/F; Gata6 F/+), MESO state set is lineage annotation."
+    },
+    "content": {
+     "pass": true,
+     "evidence": "Emits real WT E8.75 cells with own positions, count-space shifts restricted to mesodermal states; no board call in build()."
+    },
+    "limits": {
+     "pass": true,
+     "evidence": "8 candidates; largest file 1.2 MB; HARD_MAX_ROUNDS = 1 and submit() refuses a second round."
+    },
+    "evidence": {
+     "pass": true,
+     "evidence": "submit(): after each accepted upload, t2.build_evidence() (LOGS/EVID redirected to logs_t3/evidence_t3) and board.evidence() for trajectory, prompts, harness."
+    }
+   }
+  }
+ },
+ "warnings": [
+  "QUOTA: T1 (8 at 13:03-13:07 UTC) and T2 (8 at 13:54-13:55 UTC) already used their full P2 quota on 2026-10-25 UTC. Upload T1 and T2 only after 00:00 UTC 2026-10-26. T3 has no uploads today.",
+  "T2/T3 submit(): on HTTP 429 the loop breaks but still sets submitted_round=1, so the rest of the round would never be submitted and re-running exits. Do not run t2_v2.py submit before the T2 quota resets.",
+  "T1 gate: run_loop.review_ok() reads logs_v3/review_round1.json (top-level verdict + approved_sha256), not this file. It exits 6 until that file exists with the T1 sha256s listed here.",
+  "T1 lock: logs_v3/lock.json does not exist yet. It is created on the first non-dry invocation, after the 14:41 UTC dry build and after t2_v2.py, t3.py and v3_reviewer.md changed (15:11-15:16 UTC). T1-relevant files (config, run_loop, vec/*) have not changed since the build. T2 and T3 have no lock file; only their sha256 pre-registrations.",
+  "T2/T3 harnesses have no programmatic reviewer gate (T1 has one). Approval rests on the operator using these sha256s.",
+  "Evidence: build_evidence() globs only top-level <session>.jsonl, so sub-agent transcripts under <session>/subagents/ (the reviewers) are not captured, although the T1 README claims they are. The T1 harness.zip uses arcname 'harness_v2/' and its README text describes v2.",
+  "Disclosure: no submit payload carries a method summary. Feng 2022 (CELLxGENE 731e0ae7..., E14.5 used; E16.5/E18.5 loaded then dropped; P0-P7 removed) must be stated with the T1 and T2 (HX5) submissions per Rules s10. external/acquisition_manifest.json is not in any evidence bundle.",
+  "model.py has inactive numeric priors: BIO_FAMILY_TARGET/BIO_TYPE_LOG (a=0 in all 8) and PRIOR_LOG (prior_beta unset). Their source is undocumented. The active PROGRAMS marker gene lists (prog_beta=0.5 in 6/8 T1 candidates) are canonical textbook markers with no stated provenance. These are not measured values, but they should be attributed.",
+  "finalize() builds the E12.5 file from the board-selected best cfg with fixed pre-set scalings (steps 3, c x2.19, prog x1.5). That is selection only, but note it in the method summary.",
+  "T2 v2 parameters (swap 1.4-2.0, s 1.6) were chosen by the operator from T2 round-1 board scores before this run (pre-lock development, Rules s9). This is permitted, but say so in the trajectory/method summary."
+ ],
+ "reviewer": "fresh-context sub-agent",
+ "t": "2026-10-25T15:20:40+00:00"
+}

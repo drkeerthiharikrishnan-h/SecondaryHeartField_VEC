@@ -1,0 +1,178 @@
+{
+ "T1_E8.5_RNA": {
+  "version_id": "51e15b3c-a907-4b8e-bad2-7497e1a9ca83",
+  "role": "challenge T1 train",
+  "usable_for": "T1,T3",
+  "restriction": "NOT T2 (heart E8.5 held out for T2)",
+  "bytes": 570917395,
+  "sha256": "8eab2d0ccaa89f92861b09816b76b6a731b8ed6b5995e4af196d9ed8ff76e504"
+ },
+ "T1_E9.5_RNA": {
+  "version_id": "370902cd-ae5a-4b8b-b39f-734fe191be3d",
+  "role": "challenge T1 train",
+  "usable_for": "T1,T2,T3",
+  "restriction": "",
+  "bytes": 589907081,
+  "sha256": "0296e0043842f944a663f3c11ac1542d1bbee733c1cd657bd56f75af65958361"
+ },
+ "T1_panel": {
+  "version_id": "bd3fce8f-e3b6-488d-b119-91ed86b2d4f1",
+  "role": "challenge format",
+  "usable_for": "T1",
+  "restriction": "",
+  "bytes": 244808,
+  "sha256": "2aeae4cd284933956242bbc9c5ab4f565c1d2acc7cc3fd3037977e4bce8be4bf"
+ },
+ "SP_E6.75": {
+  "version_id": "28db6098-c8a5-4e81-af81-04dcf0381a38",
+  "role": "challenge T2 embryo train",
+  "usable_for": "T1,T2,T3",
+  "restriction": "",
+  "bytes": 17454701,
+  "sha256": "ab58b9217d1b9a18b0181f498475a9eb821ac2c92ab2b7e45a623da0e4fffe70"
+ },
+ "SP_E7.25": {
+  "version_id": "2a46ef06-7407-4ef5-86fb-1165d72d6698",
+  "role": "challenge T2 embryo train",
+  "usable_for": "T1,T2,T3",
+  "restriction": "",
+  "bytes": 33572151,
+  "sha256": "c34192a31036b783b97ce1877ac50fc920b39faa3e00dc3c637b3e7e04255ee6"
+ },
+ "SP_E8.0": {
+  "version_id": "8d799db8-534f-4b8e-bdf4-c36f0de8f6d7",
+  "role": "challenge T2 embryo train",
+  "usable_for": "T1,T2,T3",
+  "restriction": "",
+  "bytes": 117703446,
+  "sha256": "17530e23fbfa6a139ff68d0353a489d83790f5b60f036b7d2f58303a1ff8a810"
+ },
+ "SP_E8.25_late": {
+  "version_id": "6c2a8df7-2ab5-4dfa-8259-a9e5accbcfee",
+  "role": "challenge T2 heart train",
+  "usable_for": "T1,T2,T3",
+  "restriction": "",
+  "bytes": 225091568,
+  "sha256": "d56f94d3e2d719ed3074d86c03eae457ccf90b24145d33300f9958f0e8078593"
+ },
+ "SP_E8.75": {
+  "version_id": "83ea2d74-6f9a-4c33-bc9d-4a72b6a667fb",
+  "role": "challenge T2 heart train; T3 wild-type reference",
+  "usable_for": "T1,T2,T3",
+  "restriction": "",
+  "bytes": 83750668,
+  "sha256": "149ab6df7c99ad85046c8aebebcf0c43689b3720c59ffb7cc550edcf2f13a83c"
+ },
+ "SP_E9.5": {
+  "version_id": "992051f4-2b00-4f5f-82e3-958e6dc535a5",
+  "role": "challenge T2 heart train",
+  "usable_for": "T1,T2,T3",
+  "restriction": "",
+  "bytes": 163640212,
+  "sha256": "371ca6530e084de2b6cd6703b49d95f4bb59546c9291659809575382a630ee9a"
+ },
+ "SP_E9.5_mab21l2_ko": {
+  "version_id": "871e0ade-447a-4351-b4f5-ded874385c29",
+  "role": "challenge T3 train (example perturbation)",
+  "usable_for": "T3 (T1/T2 permitted, not useful)",
+  "restriction": "",
+  "bytes": 457667084,
+  "sha256": "5b1668ab982e64f7683fbf5f905218fab311c63548de5f5bc18a74f9d4d357e0"
+ },
+ "PANEL_T2_heart_interp": {
+  "version_id": "b7746257-01db-49f5-a404-a813693fff6f",
+  "role": "challenge format",
+  "usable_for": "T2",
+  "restriction": "",
+  "bytes": 3008,
+  "sha256": "bf40079bfb50c78d9360905156bd7fd8b39e711ad0cc44866e6dac3f7e9999fa"
+ },
+ "PANEL_T2_heart_extrap": {
+  "version_id": "de19aa3e-9388-40cc-a8f9-81b8ad275df6",
+  "role": "challenge format",
+  "usable_for": "T2",
+  "restriction": "",
+  "bytes": 3008,
+  "sha256": "bf40079bfb50c78d9360905156bd7fd8b39e711ad0cc44866e6dac3f7e9999fa"
+ },
+ "PANEL_T2_embryo_interp": {
+  "version_id": "c07a9817-53b1-45c3-9df4-c6eec38e551b",
+  "role": "challenge format",
+  "usable_for": "T2",
+  "restriction": "",
+  "bytes": 2993,
+  "sha256": "e20f726e623e04af289b434277187002150dbd5699a3ed09f5babfb633eddee7"
+ },
+ "PANEL_T3_gata4": {
+  "version_id": "babbaf23-6a84-4dae-8c71-83d2493d21aa",
+  "role": "challenge format",
+  "usable_for": "T3",
+  "restriction": "",
+  "bytes": 3008,
+  "sha256": "bf40079bfb50c78d9360905156bd7fd8b39e711ad0cc44866e6dac3f7e9999fa"
+ },
+ "EXT_deSoysa2019_GSE126128": {
+  "version_id": "90b7c72e-21d1-424d-a946-c4a4a6fc9527",
+  "role": "external, stages E7.75/E8.25/E9.25",
+  "usable_for": "T1,T3; T2 only E8.25+E9.25",
+  "restriction": "T2: drop E7.75 (embryo window E7.25-E8.0)",
+  "bytes": 1137068021,
+  "sha256": "62a9bdf01ede03dd203ed51c3330896100f5a15f51ae8c0342012bc374bceba6"
+ },
+ "EXT_ImazRosshandler2024_subset": {
+  "version_id": "ccb82afd-792c-451b-8535-764b38cf4348",
+  "role": "external, stages E7.5-E9.5",
+  "usable_for": "T1,T3; T2 only E8.0,E8.75,E9.0,E9.25,E9.5",
+  "restriction": "T2: drop E7.5 and E8.5",
+  "bytes": 913131968,
+  "sha256": "8d676d2a6e0bdaa6cb6fa6ed753b262387a2811b85feb8dfb7eac2a554d041af"
+ },
+ "EXT_Feng2022_HeartMat": {
+  "version_id": "40d1999c-320f-43b0-b59a-fb58e3bc0ba1",
+  "role": "external, E14 (TS22) + E16/E18/P0/P4/P7",
+  "usable_for": "T1,T2 (E14 subset only)",
+  "restriction": "use stage_day=='E14' only; TS22 label overlaps E13.5 -> organiser question Q3",
+  "bytes": 916255560,
+  "sha256": "3da4db75c48280032e0b11034d45541e13d0390b91e782e6547ed9538fd34db2"
+ },
+ "EXT_Wang2026_GSE294340_ctrl": {
+  "version_id": "03c13110-5063-4dd4-bf1c-4a6354c570b4",
+  "role": "external, E14.5 ventricles, 10x",
+  "usable_for": "T1,T2",
+  "restriction": "",
+  "bytes": 475492352,
+  "sha256": "c844c1b72f88a549ef7bfd69a20f6037a040c825db624a7fb210a4ba20628a88"
+ },
+ "DOC_Tasks_page": {
+  "version_id": "6e63cc36-8a81-4dca-bbf3-fac8fa2254af",
+  "role": "organiser document 2026-10-04",
+  "usable_for": "all",
+  "restriction": "",
+  "bytes": 130974,
+  "sha256": "5f8d0656a5286de7e83bcb2e31a051e4bf9f176fc845871c9eebbe562d39dc28"
+ },
+ "DOC_Rules_page": {
+  "version_id": "e98b87de-efed-413d-ab48-80517f862700",
+  "role": "organiser document, Rules v2026-08-26",
+  "usable_for": "all",
+  "restriction": "",
+  "bytes": 151607,
+  "sha256": "ea9ca8d8ca9fc52e7e7b73ab5a10ffaaadb3532a8299c0c45ff7b20d5274007b"
+ },
+ "REF_R1_E10.5": {
+  "version_id": "3e340b10-ef46-44c1-9ce0-6973acbcdd49",
+  "role": "pre-lock dev reference (board-scored). Rebuild bit-for-bit from the harness; NEVER submit this file",
+  "usable_for": "T1 reproduction check",
+  "restriction": "not a submission",
+  "bytes": 126070752,
+  "sha256": "0746105bf375f9cf12b6c3f30aa227e64eb0d7349e42a4f74546431488bf9c69"
+ },
+ "REF_D1_seed2_E10.5": {
+  "version_id": "007fc653-f996-41e0-b5cc-56520e0799fc",
+  "role": "pre-lock dev reference (board-scored). Rebuild bit-for-bit from the harness; NEVER submit this file",
+  "usable_for": "T1 reproduction check",
+  "restriction": "not a submission",
+  "bytes": 126303288,
+  "sha256": "2fe7f16f29efbfb0ab86d78c186966d3886432a8fc4670a34b5211faa92740f1"
+ }
+}

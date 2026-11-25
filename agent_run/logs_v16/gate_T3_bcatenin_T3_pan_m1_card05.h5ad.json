@@ -1,0 +1,15 @@
+[
+ {
+  "file": "/Users/keerthi/Desktop/Virtual Embryo Challenge/agent_run/out_v16/T3_bcatenin/T3_pan_m1_card05.h5ad",
+  "board": "T3:bcatenin",
+  "status": "PASS",
+  "n_cells": 7000,
+  "cells_range": "[1000, 7449]",
+  "genes": "match (500 genes, sha a9a553108e19acb6, T2__heart__val_extrap.genes.txt)",
+  "X": "csr_matrix float32 finite=True min=7.03e-05",
+  "rowsum_median": 9239.7,
+  "coords": "spatial_3D(7000, 3)",
+  "fails": [],
+  "warns": []
+ }
+]

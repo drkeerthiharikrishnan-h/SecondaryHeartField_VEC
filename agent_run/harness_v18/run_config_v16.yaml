@@ -1,0 +1,36 @@
+run_id: v16_P3_runA
+lock: {prompt: prompts_v16/virtual_embryo_prompt_v16.md, harness: harness_v16.zip, config: prompts_v16/run_config_v16.yaml, locked_at_utc: null}
+paths:
+  root: /Users/keerthi/Desktop/Virtual Embryo Challenge
+  agent_run: /Users/keerthi/Desktop/Virtual Embryo Challenge/agent_run
+  harness: agent_run/harness_v16
+  data_p3: agent_run/data_p3
+  docs_p3: agent_run/docs_p3
+  counts_cache: [agent_run/cache/E8.5_counts.npz, agent_run/cache/E9.5_counts.npz, agent_run/cache_v15/counts/E10.5_counts.npz]
+  secrets: agent_run/.secrets/vec_api_key
+  logs: agent_run/logs_v16
+  out: agent_run/out_v16
+  final: agent_run/final_v16
+board:
+  api_base: https://kg.virtualembryo.ai
+  public_base: https://api.virtualembryo.ai
+  contract_url: https://virtualembryo.ai/challenge/panels/index.json
+  boards: {T1: T1:test, T2_heart: T2:heart:test_extrap, T2_embryo: T2:embryo:test_interp, T3: T3:bcatenin}
+  official_shots_per_board: 2
+  shots_this_run: 1
+  deadline_utc: 2026-12-02T23:59:00Z
+  no_post_within_hours_of_deadline: 48
+  poll_every_s: 60
+  poll_max_min: 60
+board_identity: {model: "", architecture: "", agent_framework: "", agent_model: ""}
+time_boxes_hours: {wall: 36, preflight: 1, rebuild: 6, shot1_all_boards_by: 24, quiet_tail: 4}
+scorer: {veckit_commit: 46d41e63f42a9aab815db20b742feeccd249cb17, veckit_version: 0.1.1, subsample_fraction: 0.10, seeds: [0,1,2,3,4]}
+gate0_recheck: {t1_tol: 0.75, other_tol: 1.6}
+shot1: {T1: T1-A, T2_heart: H-A, T2_embryo: E-A, T3: K-A}
+fallback: {T1: T1-0, T2_heart: H-0, T2_embryo: E-0, T3: K-0}
+shot2_rules:
+  T1: {css_ge_70_and_headline_ge_71: T1-B, css_lt_60: T1-C, else: hold}
+  T2_heart: hold
+  T2_embryo: {occupancy_lt_50: E-B, else: hold}
+  T3: {headline_ge_58: K-B, else: hold}
+evidence: {per_file_cap_mb: 200, team_cap_mb: 600, attach_within_min: 10}

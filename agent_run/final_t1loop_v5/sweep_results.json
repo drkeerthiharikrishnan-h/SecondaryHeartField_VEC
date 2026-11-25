@@ -1,0 +1,517 @@
+[
+  {
+    "name": "c2_m05_sp1",
+    "cfg": {
+      "m": 0.5,
+      "c": 2.0,
+      "kappa": 0.8,
+      "prog_beta": 0.5,
+      "prior_beta": 0.2,
+      "state_beta": 0.5,
+      "mat_beta": 0.0,
+      "m_sp": 1.0,
+      "phi": 0.0,
+      "steps": 1.0
+    },
+    "avg_rho_cont": 0.4918,
+    "avg_n_de": 154.3,
+    "avg_mean_abs_delta": 0.03549,
+    "composition": {
+      "CM": 0.345,
+      "EPI": 0.184,
+      "ENDO": 0.128,
+      "ENDODERM": 0.117,
+      "SHF": 0.113,
+      "PERI": 0.056,
+      "NCC": 0.029,
+      "ECTO": 0.014,
+      "BLOOD": 0.013
+    },
+    "sha256": "c18bd398fd49b365a177c746641a68f5e1f3b681390e1a6384a26f9191167e36",
+    "path": "../final_t1loop_v5/c2_m05_sp1_E10.5.h5ad"
+  },
+  {
+    "name": "c2_m05_sp05",
+    "cfg": {
+      "m": 0.5,
+      "c": 2.0,
+      "kappa": 0.8,
+      "prog_beta": 0.5,
+      "prior_beta": 0.2,
+      "state_beta": 0.5,
+      "mat_beta": 0.0,
+      "m_sp": 0.5,
+      "phi": 0.0,
+      "steps": 1.0
+    },
+    "avg_rho_cont": 0.4912,
+    "avg_n_de": 139.7,
+    "avg_mean_abs_delta": 0.03486,
+    "composition": {
+      "CM": 0.346,
+      "SHF": 0.15,
+      "EPI": 0.142,
+      "ENDO": 0.13,
+      "ENDODERM": 0.116,
+      "PERI": 0.053,
+      "NCC": 0.039,
+      "ECTO": 0.013,
+      "BLOOD": 0.011
+    },
+    "sha256": "8b737cb6974b9ce967d0b3db0d6dd0e672d6e0dccd275418346615266b9f475f",
+    "path": "../final_t1loop_v5/c2_m05_sp05_E10.5.h5ad"
+  },
+  {
+    "name": "c2_m1",
+    "cfg": {
+      "m": 1.0,
+      "c": 2.0,
+      "kappa": 0.8,
+      "prog_beta": 0.5,
+      "prior_beta": 0.0,
+      "state_beta": 0.5,
+      "mat_beta": 0.0,
+      "phi": 0.0,
+      "steps": 1.0
+    },
+    "avg_rho_cont": 0.4902,
+    "avg_n_de": 136.7,
+    "avg_mean_abs_delta": 0.03456,
+    "composition": {
+      "CM": 0.32,
+      "SHF": 0.189,
+      "ENDO": 0.131,
+      "EPI": 0.131,
+      "ENDODERM": 0.099,
+      "NCC": 0.068,
+      "PERI": 0.048,
+      "BLOOD": 0.008,
+      "ECTO": 0.006
+    },
+    "sha256": "915cf62160a990b6a38494230223eaab251a7f4c930b42a5c589082936df4db2",
+    "path": "../final_t1loop_v5/c2_m1_E10.5.h5ad"
+  },
+  {
+    "name": "c2_m075_phi02",
+    "cfg": {
+      "m": 0.75,
+      "c": 2.0,
+      "kappa": 0.8,
+      "prog_beta": 0.5,
+      "prior_beta": 0.0,
+      "state_beta": 0.5,
+      "mat_beta": 0.3,
+      "phi": 0.2,
+      "steps": 1.0
+    },
+    "avg_rho_cont": 0.4871,
+    "avg_n_de": 152.0,
+    "avg_mean_abs_delta": 0.03587,
+    "composition": {
+      "CM": 0.331,
+      "SHF": 0.191,
+      "EPI": 0.124,
+      "ENDO": 0.124,
+      "ENDODERM": 0.101,
+      "NCC": 0.065,
+      "PERI": 0.046,
+      "BLOOD": 0.009,
+      "ECTO": 0.009
+    },
+    "sha256": "948e593f427a163191bb11d280d9d99f7d46ac341251d7d4de7f9be50572ad58",
+    "path": "../final_t1loop_v5/c2_m075_phi02_E10.5.h5ad"
+  },
+  {
+    "name": "c2_m075",
+    "cfg": {
+      "m": 0.75,
+      "c": 2.0,
+      "kappa": 0.8,
+      "prog_beta": 0.5,
+      "prior_beta": 0.0,
+      "state_beta": 0.5,
+      "mat_beta": 0.0,
+      "phi": 0.0,
+      "steps": 1.0
+    },
+    "avg_rho_cont": 0.4859,
+    "avg_n_de": 134.3,
+    "avg_mean_abs_delta": 0.034,
+    "composition": {
+      "CM": 0.331,
+      "SHF": 0.198,
+      "ENDO": 0.118,
+      "EPI": 0.117,
+      "ENDODERM": 0.107,
+      "NCC": 0.061,
+      "PERI": 0.052,
+      "BLOOD": 0.009,
+      "ECTO": 0.007
+    },
+    "sha256": "f15690c2506cb215653a9028d5edfbcdc4bcf52a865908bb9c8c7f2a63a6c278",
+    "path": "../final_t1loop_v5/c2_m075_E10.5.h5ad"
+  },
+  {
+    "name": "c2_m05_phi02",
+    "cfg": {
+      "m": 0.5,
+      "c": 2.0,
+      "kappa": 0.8,
+      "prog_beta": 0.5,
+      "prior_beta": 0.0,
+      "state_beta": 0.5,
+      "mat_beta": 0.3,
+      "phi": 0.2,
+      "steps": 1.0
+    },
+    "avg_rho_cont": 0.4782,
+    "avg_n_de": 146.3,
+    "avg_mean_abs_delta": 0.03522,
+    "composition": {
+      "CM": 0.323,
+      "SHF": 0.211,
+      "EPI": 0.116,
+      "ENDODERM": 0.115,
+      "ENDO": 0.103,
+      "NCC": 0.055,
+      "PERI": 0.053,
+      "ECTO": 0.016,
+      "BLOOD": 0.009
+    },
+    "sha256": "edf75a48f70a89c8f92625effbefee618499af28b93d775a3a34e62ba05b46fc",
+    "path": "../final_t1loop_v5/c2_m05_phi02_E10.5.h5ad"
+  },
+  {
+    "name": "c2_m05",
+    "cfg": {
+      "m": 0.5,
+      "c": 2.0,
+      "kappa": 0.8,
+      "prog_beta": 0.5,
+      "prior_beta": 0.0,
+      "state_beta": 0.5,
+      "mat_beta": 0.0,
+      "phi": 0.0,
+      "steps": 1.0
+    },
+    "avg_rho_cont": 0.4754,
+    "avg_n_de": 129.7,
+    "avg_mean_abs_delta": 0.03399,
+    "composition": {
+      "CM": 0.318,
+      "SHF": 0.196,
+      "ENDO": 0.121,
+      "ENDODERM": 0.113,
+      "EPI": 0.113,
+      "NCC": 0.057,
+      "PERI": 0.055,
+      "ECTO": 0.016,
+      "BLOOD": 0.011
+    },
+    "sha256": "11cb3be2b4a3eac3981396e5cb795ed0f5101b6cacdef90229ebc70dd4164be1",
+    "path": "../final_t1loop_v5/c2_m05_E10.5.h5ad"
+  },
+  {
+    "name": "c2_prog1",
+    "cfg": {
+      "m": 0.75,
+      "c": 2.0,
+      "kappa": 0.8,
+      "prog_beta": 1.0,
+      "prior_beta": 0.0,
+      "state_beta": 1.0,
+      "mat_beta": 0.0,
+      "phi": 0.0,
+      "steps": 1.0
+    },
+    "avg_rho_cont": 0.4587,
+    "avg_n_de": 151.0,
+    "avg_mean_abs_delta": 0.03629,
+    "composition": {
+      "CM": 0.319,
+      "SHF": 0.195,
+      "ENDO": 0.133,
+      "EPI": 0.117,
+      "ENDODERM": 0.11,
+      "NCC": 0.059,
+      "PERI": 0.051,
+      "ECTO": 0.009,
+      "BLOOD": 0.008
+    },
+    "sha256": "11a3b44cf226b9d278b5d92166b137e248dcb950fed4c67d477945118694c481",
+    "path": "../final_t1loop_v5/c2_prog1_E10.5.h5ad"
+  },
+  {
+    "name": "full_stack_m1",
+    "cfg": {
+      "m": 1.0,
+      "c": 2.0,
+      "kappa": 0.63,
+      "prog_beta": 0.5,
+      "prior_beta": 0.2,
+      "state_beta": 0.5,
+      "mat_beta": 0.3,
+      "phi": 0.2,
+      "m_sp": 0.5,
+      "steps": 1.0
+    },
+    "avg_rho_cont": 0.4448,
+    "avg_n_de": 190.7,
+    "avg_mean_abs_delta": 0.04407,
+    "composition": {
+      "CM": 0.34,
+      "EPI": 0.177,
+      "SHF": 0.145,
+      "ENDO": 0.137,
+      "ENDODERM": 0.093,
+      "NCC": 0.047,
+      "PERI": 0.046,
+      "BLOOD": 0.009,
+      "ECTO": 0.006
+    },
+    "sha256": "1f5631cfb4929b48bb58da2f19ba1443ee8370dc11a4596fc94898aef2b5d4f0",
+    "path": "../final_t1loop_v5/full_stack_m1_E10.5.h5ad"
+  },
+  {
+    "name": "full_stack",
+    "cfg": {
+      "m": 0.75,
+      "c": 2.0,
+      "kappa": 0.63,
+      "prog_beta": 0.5,
+      "prior_beta": 0.2,
+      "state_beta": 0.5,
+      "mat_beta": 0.3,
+      "phi": 0.2,
+      "m_sp": 0.5,
+      "steps": 1.0
+    },
+    "avg_rho_cont": 0.4344,
+    "avg_n_de": 192.0,
+    "avg_mean_abs_delta": 0.04441,
+    "composition": {
+      "CM": 0.35,
+      "EPI": 0.153,
+      "SHF": 0.146,
+      "ENDO": 0.137,
+      "ENDODERM": 0.103,
+      "PERI": 0.051,
+      "NCC": 0.039,
+      "BLOOD": 0.012,
+      "ECTO": 0.009
+    },
+    "sha256": "632c536ce15525b6914a463138f7f734ab34de7f516c9181177e1f20dd5abc1b",
+    "path": "../final_t1loop_v5/full_stack_E10.5.h5ad"
+  },
+  {
+    "name": "base_c2",
+    "cfg": {
+      "m": 0.0,
+      "c": 2.0,
+      "kappa": 0.8,
+      "prog_beta": 0.5,
+      "prior_beta": 0.0,
+      "state_beta": 0.5,
+      "mat_beta": 0.0,
+      "phi": 0.0,
+      "steps": 1.0
+    },
+    "avg_rho_cont": 0.4301,
+    "avg_n_de": 130.7,
+    "avg_mean_abs_delta": 0.03412,
+    "composition": {
+      "CM": 0.305,
+      "SHF": 0.205,
+      "ENDODERM": 0.139,
+      "ENDO": 0.104,
+      "EPI": 0.1,
+      "PERI": 0.054,
+      "NCC": 0.041,
+      "ECTO": 0.037,
+      "BLOOD": 0.014
+    },
+    "sha256": "70be035b5c7425dfa85cb7123aa4ce1f2e1d07e7c0c4a3742bac80add75c9363",
+    "path": "../final_t1loop_v5/base_c2_E10.5.h5ad"
+  },
+  {
+    "name": "c3_m075",
+    "cfg": {
+      "m": 0.75,
+      "c": 3.0,
+      "kappa": 0.8,
+      "prog_beta": 0.5,
+      "prior_beta": 0.0,
+      "state_beta": 0.5,
+      "mat_beta": 0.0,
+      "phi": 0.0,
+      "steps": 1.0
+    },
+    "avg_rho_cont": 0.4143,
+    "avg_n_de": 368.0,
+    "avg_mean_abs_delta": 0.05417,
+    "composition": {
+      "CM": 0.331,
+      "SHF": 0.198,
+      "ENDO": 0.118,
+      "EPI": 0.117,
+      "ENDODERM": 0.107,
+      "NCC": 0.061,
+      "PERI": 0.052,
+      "BLOOD": 0.009,
+      "ECTO": 0.007
+    },
+    "sha256": "8686400e769e883cba2a75e3266d115300fae334996cfc901d944e78fe709808",
+    "path": "../final_t1loop_v5/c3_m075_E10.5.h5ad"
+  },
+  {
+    "name": "c3_m05",
+    "cfg": {
+      "m": 0.5,
+      "c": 3.0,
+      "kappa": 0.8,
+      "prog_beta": 0.5,
+      "prior_beta": 0.0,
+      "state_beta": 0.5,
+      "mat_beta": 0.0,
+      "phi": 0.0,
+      "steps": 1.0
+    },
+    "avg_rho_cont": 0.4077,
+    "avg_n_de": 365.0,
+    "avg_mean_abs_delta": 0.054,
+    "composition": {
+      "CM": 0.318,
+      "SHF": 0.196,
+      "ENDO": 0.121,
+      "ENDODERM": 0.113,
+      "EPI": 0.113,
+      "NCC": 0.057,
+      "PERI": 0.055,
+      "ECTO": 0.016,
+      "BLOOD": 0.011
+    },
+    "sha256": "b8f4cbe9747fffd5cab0563f7b76b72a371b16b3b4ee9923b27a335b235b35c7",
+    "path": "../final_t1loop_v5/c3_m05_E10.5.h5ad"
+  },
+  {
+    "name": "c2_m075_k063",
+    "cfg": {
+      "m": 0.75,
+      "c": 2.0,
+      "kappa": 0.63,
+      "prog_beta": 0.5,
+      "prior_beta": 0.0,
+      "state_beta": 0.5,
+      "mat_beta": 0.0,
+      "phi": 0.0,
+      "steps": 1.0
+    },
+    "avg_rho_cont": 0.4065,
+    "avg_n_de": 167.7,
+    "avg_mean_abs_delta": 0.04237,
+    "composition": {
+      "CM": 0.331,
+      "SHF": 0.198,
+      "ENDO": 0.118,
+      "EPI": 0.117,
+      "ENDODERM": 0.107,
+      "NCC": 0.061,
+      "PERI": 0.052,
+      "BLOOD": 0.009,
+      "ECTO": 0.007
+    },
+    "sha256": "b1e009eff96391aab9ec94d8615f236937a3d2884e6634da7c9bd2f67b32cccc",
+    "path": "../final_t1loop_v5/c2_m075_k063_E10.5.h5ad"
+  },
+  {
+    "name": "c2_prog15",
+    "cfg": {
+      "m": 0.75,
+      "c": 2.0,
+      "kappa": 0.8,
+      "prog_beta": 1.5,
+      "prior_beta": 0.0,
+      "state_beta": 1.5,
+      "mat_beta": 0.0,
+      "phi": 0.0,
+      "steps": 1.0
+    },
+    "avg_rho_cont": 0.4025,
+    "avg_n_de": 169.0,
+    "avg_mean_abs_delta": 0.03883,
+    "composition": {
+      "CM": 0.318,
+      "SHF": 0.192,
+      "ENDO": 0.128,
+      "EPI": 0.115,
+      "ENDODERM": 0.113,
+      "NCC": 0.066,
+      "PERI": 0.047,
+      "BLOOD": 0.011,
+      "ECTO": 0.009
+    },
+    "sha256": "33522775a9411e45cc084a98fb26681c1a7ae6b6bfc0cc46d8d8d87678637754",
+    "path": "../final_t1loop_v5/c2_prog15_E10.5.h5ad"
+  },
+  {
+    "name": "c2_m05_k063",
+    "cfg": {
+      "m": 0.5,
+      "c": 2.0,
+      "kappa": 0.63,
+      "prog_beta": 0.5,
+      "prior_beta": 0.0,
+      "state_beta": 0.5,
+      "mat_beta": 0.0,
+      "phi": 0.0,
+      "steps": 1.0
+    },
+    "avg_rho_cont": 0.3964,
+    "avg_n_de": 165.0,
+    "avg_mean_abs_delta": 0.04249,
+    "composition": {
+      "CM": 0.318,
+      "SHF": 0.196,
+      "ENDO": 0.121,
+      "ENDODERM": 0.113,
+      "EPI": 0.113,
+      "NCC": 0.057,
+      "PERI": 0.055,
+      "ECTO": 0.016,
+      "BLOOD": 0.011
+    },
+    "sha256": "208d26432c26100f4d67ec4b0aca839f06fac67b958cbbff4cf6a015f81a6873",
+    "path": "../final_t1loop_v5/c2_m05_k063_E10.5.h5ad"
+  },
+  {
+    "name": "full_stack_c3",
+    "cfg": {
+      "m": 0.5,
+      "c": 3.0,
+      "kappa": 0.63,
+      "prog_beta": 0.5,
+      "prior_beta": 0.2,
+      "state_beta": 0.5,
+      "mat_beta": 0.3,
+      "phi": 0.2,
+      "m_sp": 0.5,
+      "steps": 1.0
+    },
+    "avg_rho_cont": 0.3878,
+    "avg_n_de": 473.7,
+    "avg_mean_abs_delta": 0.06328,
+    "composition": {
+      "CM": 0.349,
+      "SHF": 0.149,
+      "EPI": 0.148,
+      "ENDO": 0.125,
+      "ENDODERM": 0.116,
+      "PERI": 0.05,
+      "NCC": 0.034,
+      "ECTO": 0.017,
+      "BLOOD": 0.012
+    },
+    "sha256": "d2bbd980f870d20c4e8e3b01d8516a878834b4fb2118ee3ec9d8dde72b8b4835",
+    "path": "../final_t1loop_v5/full_stack_c3_E10.5.h5ad"
+  }
+]

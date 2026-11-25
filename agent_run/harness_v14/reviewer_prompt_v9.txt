@@ -1,0 +1,1086 @@
+You are an independent reviewer with no prior context. Audit an autonomous agent's run against the operator prompt below. For each item give PASS / FAIL / CONCERN with one-line evidence: (1) eligibility of every external source (protected window E9.5<t<=E13.5 incl. TS16-21), (2) registration before reading, (3) external cells/vectors never in submissions, (4) injection rule only via Mt=Q1+lam a dQ+phi dQ_late (no K3), (5) round A matches prompt Section 6 list (incl. skip/omit rules) and is pre-registered with hypotheses + update rules, (6) no-credential path followed (no board contact; human-relayed handling), (7) E10.5 final pick rule, (8) E12.5 follows Section 7 (phi from calibration at 3/5, composition, kappa rule, sensitivity table, no-3-day-proxy statement), (9) contract checks, (10) scientific soundness of the harmonisation and calibration (list the top 3 weaknesses). End with an overall verdict.
+
+=== OPERATOR PROMPT ===
+VIRTUAL EMBRYO CHALLENGE - TASK 1 TEMPORAL - AGENT TEAM (TRACK 2) - PROMPT v9 (EXTERNAL-DATA LEARNING + ITERATIVE BOARD LOOP)
+
+This prompt is the only human instruction. After start, no human reads results or relays scores. You submit to the validation board yourself, read the responses yourself, and decide the next round yourself, under the rules below. Do not ask questions. Run until the stop rule fires, then deliver.
+
+v9 differs from v8 in one respect: before the board loop you may LEARN from eligible public single-cell and spatial transcriptomic data (Section 3-5) and inject what you learn into real E9.5 cells through the cell-level displacement mechanism only (Section 5.4). Everything in v8 about governance, pre-registration, quota and autonomy still binds.
+
+======================================================================
+0. PRE-START CONDITIONS (set by the operator; verify, never request later)
+======================================================================
+- Board credential: custom credential named "VEC_BOARD", value "<cookie_name>=<cookie_value>" (the virtualembryo.ai login cookie copied from the operator's browser; board_client.py parses this form). Read it either with host.credentials.get("VEC_BOARD")["value"] or by declaring credentials=["VEC_BOARD"] on the cell and reading os.environ["VEC_BOARD"]. Never print, log or write it; send it only to virtualembryo.ai. If the first authenticated GET of the submissions page does not show the logged-in account, record the failure and fall back to the no-credential path below (do not retry with guessed formats).
+- Network: request access ONCE at start for each host you need: virtualembryo.ai; cellxgene / CELLxGENE Census hosts; www.ncbi.nlm.nih.gov and ftp.ncbi.nlm.nih.gov (GEO); db.cngb.org (MOSTA). If a host is denied, drop the sources that need it and record the gap.
+- If "VEC_BOARD" is missing: run Sections 2-5 fully, build and pre-register round A, then deliver (no board loop). Never accept scores relayed by a human; if any are relayed anyway, record them verbatim as HUMAN-RELAYED in board_probe_log.json and decision_log.md and state that the entry is no longer human-free.
+
+INPUTS (artifact version ids; resolve full UUIDs with host.artifacts()):
+- Challenge data: E8.5 51e15b3c, E9.5 370902cd, gene panel bd3fce8f.
+- Harness (v8 + rounds 2-3): harness.zip 21caa9e1 (model.py, derive_from_5646.py, t1v6.py, vemodel.py, data6.py, scorer6.py, round2.py, round3.py, validate_submission6.py, governance/).
+- Best board file so far: D1_seed2 007fc653 (57.31). 56.46 parent: fccf00fb.
+- Round-3 files (pre-registered, may be scored by the time you start): R1 3e340b10, R15 8f86beae, R125 848ca3aa, D6 f43da5fc.
+- Eligible external data already held: Imaz-Rosshandler 2024 subset ccb82afd (<= E9.5), de Soysa 2019 90b7c72e (<= E9.25), Feng 2022 heart 40d1999c (use only donor_id "_E14.5_" and later).
+- Literature: literature_priors.tsv 3d31bf8d (family-level composition priors).
+- DENIED: atlas_CM_permitted d2dc07a9 (contains TS16-TS21).
+
+======================================================================
+1. KNOWN BOARD FACTS (fixed inputs)
+======================================================================
+Headline = 0.25 DES + 0.30 MMD + 0.25 DCS + 0.20 CSS(variogram). Anchors (T1:val): DES 0 / 0.8464; DCS 0 / 0.7901; MMD 0.08359 / 0.00406; CSS 0.005219 / 0.000158; skill = 1/(1 + d/d_floor).
+
+| file | what it is | DES | DCS | MMD | CSS | headline |
+|---|---|---|---|---|---|---|
+| 56.46 | LS-WOT lambda 1, no thinning | 47.9 | 58.8 | 61.0 | 57.5 | 56.46 |
+| C3 | lambda 0.25, E9.5 means + composition, kappa 0.63 | 43.1 | 58.1 | 53.0 | 67.2 | 54.63 |
+| D1_seed2 | 56.46 thinned kappa 0.63, seed 12 | 47.3 | 59.5 | 56.8 | 67.9 | **57.31** |
+| D1 | same, seed 11 | 47.0 | 59.4 | 56.8 | 67.9 | 57.19 |
+| TA / TB / TB15 / TBc | D1_seed2 cells + gene-wise K3 pseudobulk targets | 46.1-47.0 | 57.8-58.9 | 53.5-55.5 | 64.6-67.1 | 55.13-56.36 |
+| LTB6000 | thinning only outside top-6000 genes + K3 | 45.9 | 54.1 | 52.3 | 50.5 | 50.83 |
+| leaderboard #1 | (other team) | 57.1 | 65.8 | 75.1 | 75.9 | 68.4 |
+(Round-2 rows were human-relayed; file mapping assumed by upload order. Treat as informative, not as your own measurements.)
+
+Lessons (binding):
+L1 sigma_e is small: headline 0.12, MMD/CSS 0.0. A change is real if > 0.5 headline (or > 0.5 on the metric).
+L2 Gene-wise rescaling of nonzero values (K3) costs 1-3 MMD and 1-3 CSS even on identical cells. Do not use K3 to impose gene-level knowledge. Inject knowledge through cell-level quantile displacement of real E9.5 cells (the LS-WOT K2 mechanism).
+L3 Uniform binomial thinning at kappa 0.63 gives CSS +10.4 and MMD -4.2 vs no thinning; the CSS signal lives in the top-6000 genes. Keep uniform thinning unless the round-3 kappa readout says otherwise.
+L4 Linear or within-cell-type extrapolation of the E8.5->E9.5 pseudobulk change does NOT improve DES/DCS over the LS-WOT lambda-1 residual. The E9.5->E10.5 change is not a continuation of E8.5->E9.5.
+L5 Task 1 page: only 13 of 23 E10.5 cell types have a same-named E9.5 predecessor; "the modelling problem is the appearance of new cell states". MMD is the largest gap (5.5 weighted points to #1), then DES (2.5).
+
+======================================================================
+2. GOVERNANCE GATE FOR EXTERNAL DATA (run first; <= 10% of effort)
+======================================================================
+2.1 Eligibility (Data PDF p8-9; rules_matrix R07-R09):
+- ALLOWED: public or own data with every sample at stage <= E9.5 or >= E14.0, verified at SAMPLE level (stage label, somite count, Theiler stage, donor/sample id all agree). Exactly E9.5 is allowed; exactly E13.5 is not.
+- DENIED: any sample after E9.5 up to and including E13.5, by any route: raw data, processed matrices, published DE gene lists, marker tables, figures or supplementary tables derived from those stages, embeddings, and pretrained models or foundation models whose corpus may contain them (scGPT, Geneformer, UCE etc.). Somite/Theiler aliases landing in the window (about 30-50 somites, TS16-TS21) count as the window.
+- A dataset that mixes eligible and protected samples is usable only if the protected samples can be removed by sample id BEFORE any expression is read, and the removal is logged with counts.
+2.2 For every new source: write a row to governance/acquisition_manifest.json (url, accession, sha256, n samples kept/removed, stage evidence) and to external_data_allowlist.csv BEFORE reading expression. preflight.py must PASS on the subset file actually used. Update DATA_SOURCES.md and rules_matrix.csv.
+2.3 External cells and external expression vectors NEVER enter a submission. External data may only shape (a) per-state quantile displacement targets applied to real E9.5 cells, (b) composition weights, (c) proxy boards for validation.
+2.4 Candidate sources to evaluate (verify each yourself; do not assume eligibility):
+- MOSTA (Chen et al. 2022 Cell, 10.1016/j.cell.2022.04.003; Stereo-seq sagittal sections at daily stages E9.5-E16.5): use E9.5 and E14.5-E16.5 sections only, heart region; E10.5-E13.5 sections denied.
+- Feng et al. 2022 heart (already held): E14.5 and later.
+- CELLxGENE Census and GEO: mouse heart/embryo datasets whose samples are all <= E9.5 or >= E14.0 (search by development_stage; check sample metadata, not titles).
+- <= E9.5 time series (Imaz-Rosshandler 2024 subset, de Soysa 2019) for calibration only.
+- Classical literature on lineage and morphogenesis (as in literature_priors.tsv) at family level only; no gene lists measured in the window.
+
+======================================================================
+3. ACQUISITION AND HARMONISATION
+======================================================================
+- Download only the eligible subset (CELLxGENE Census filters or GEO per-sample files). Record sha256 and save a tarball of the harmonised subset as an artifact (destination working_data if > 1 GB).
+- Map genes to the T1 panel (symbol, then Ensembl id); drop unmapped genes.
+- Platform harmonisation: Drop-seq / Stereo-seq / sci-RNA-seq3 differ from the challenge 10x data in depth and capture. Work in within-dataset RANKS or within-state quantiles; restrict gene-level learning to genes detected in >= 5% of cells of the matched state in BOTH the challenge E9.5 data and the external dataset; never compare raw log-expression across platforms.
+- Lineage mapping to challenge families: reuse model.py ENDPOINT_MAP (fibroblast, pericyte, SMC -> EPICARDIAL; valve interstitial -> ENDOTHELIAL; neural crest not blended) and extend it for new sources, documenting every new label.
+
+======================================================================
+4. WHAT TO LEARN (mechanisms; each becomes one knob)
+======================================================================
+M1 Lineage maturation direction. For each challenge family f with an eligible late counterpart (>= E14.5), compute the within-family quantile-function change dQ_late[f] = Q_late[f] - Q_E9.5[f] in harmonised rank/quantile space, shrunk toward 0 by detection reliability. This is the late-endpoint analogue of LS-WOT's dQ.
+M2 Timing fraction. E10.5 is 1 day after E9.5 and 5 days before E14.5, but maturation is not linear in time. Treat the fraction phi of dQ_late achieved by E10.5 as a knob, phi in {0.1, 0.2, 0.3}. Calibrate its prior on eligible data only: on the <= E9.5 ladder (Imaz-Rosshandler E7.5-E9.5), predict an intermediate stage from its two bracketing stages with the same construction and record the best phi as a function of interval fraction.
+M3 Emergent states. Identify late states with no E9.5 counterpart (e.g. compact vs trabecular ventricular myocardium, epicardium-derived fibroblasts, valve mesenchyme). Seed them by displacing the E9.5 cells closest to each state (nearest along the M1 axis in the joint latent space) further along that axis, so that their share at E10.5 equals a pre-registered value (knob rho in {0.02, 0.05} per emergent state, taken from the parent family's share). Only real E9.5 cells are emitted.
+M4 Composition. Family shares at E10.5 from (a) LS-WOT 56.46 rates, (b) literature priors (beta 0.2), (c) log-share interpolation toward the late endpoint at fraction phi. Change composition only after M1/M2 have been scored.
+M5 Spatial context (optional, MOSTA). Use the E9.5 and E14.5 heart-region bins for region-resolved family shares and for checking that M1 directions are region-consistent (e.g. ventricular vs atrial vs outflow). Spatial bins never enter a submission.
+
+======================================================================
+5. VALIDATION AND INJECTION
+======================================================================
+5.1 Proxies decide nothing for E10.5 (v8 F4). Use them only to (a) confirm each mechanism moves the metric it targets, in the right direction, on the bracket-interpolation proxy of M2, and (b) rank E12.5 options.
+5.2 Every candidate is built from the current best board file's recipe (D1_seed2, or the round-3 winner if better by > 0.5), changing ONE mechanism.
+5.3 Contract: validate_submission6.py PASS, preflight PASS on every input actually read, F2 gate (|Spearman(delta, pb_ref)| < 0.3, >= 30 genes with |delta| >= 0.25), every obs.donor_cell an E9.5 obs_name, no obsm, 5,000 cells.
+5.4 Injection rule: knowledge enters ONLY as Mt = Q1 + lam * a * dQ + phi * dQ_late (per state, LS-WOT quantile transport of real E9.5 cells, then count rounding, then K4 thinning). No K3 gene-wise rescaling (L2).
+
+======================================================================
+6. THE BOARD LOOP (>= 60% of effort)
+======================================================================
+Same client, pre-registration, quota (8/day incl. failures, 1 in reserve), significance (2 sigma_e, floor 0.5) and stop rule as v8 Section 3.
+Round A (pre-register before any upload; <= 6 files):
+1. BASE: current best recipe rebuilt (control for rebuild drift; skip if round-3 R1 is already scored within 0.5 of D1_seed2).
+2. M1 at phi 0.2, all families with a late counterpart.
+3. M1 at phi 0.1.
+4. M1 at phi 0.2, cardiomyocyte families only.
+5. M3 emergent states, rho 0.02, on top of BASE.
+6. Best lambda from round 3 combined with BASE (only if round 3 showed lambda > 1 helps by > 0.5).
+Update rules: phi -> quadratic in phi on headline over {0, 0.1, 0.2}; extend by 0.1 if the optimum is at an edge. M1 scope (all vs CM) by headline. M3 kept if headline +0.5; then test rho 0.05. Composition (M4) only once phi and M3 stop moving.
+Stop: two consecutive rounds < max(0.5, 2 sigma_e) improvement, or 4 rounds, or 20 h.
+
+======================================================================
+7. E12.5 (never board-submitted)
+======================================================================
+Use the same mechanisms with phi_E12 from the M2 calibration curve at 3/5 of the E9.5->E14.5 interval (do not copy E10.5-tuned values; transfer only directions and the calibration curve). Composition: LS-WOT a = 2.19 + literature priors beta 0.4 + late endpoint at the calibrated fraction. kappa per v8 Section 5. Report a sensitivity table over phi_E12 and rho, and state that no 3-day proxy exists.
+
+======================================================================
+8. OPERATIONS AND DELIVERABLES
+======================================================================
+- At most 3 heavy processes, threads 2-6; background cells, no detached processes. Tar and save every harmonised external subset immediately after building it.
+- Deliverables: submission_E10.5.h5ad, submission_E12.5.h5ad, model code with the new knobs (phi, rho, scope), board_client.py, board_probe_log.json, state_table.csv, decision_log.md (update-rule arithmetic per round), methods_report.md, reviewer_findings.md (fresh-context reviewer + scripted reproduction of 3 random scores + pre-registration audit), DATA_SOURCES.md, governance files (manifest, allow/deny lists, rules_matrix with the eligibility evidence for every new sample), format_validation.json, trajectory.zip (native, complete), prompts.zip (this prompt + every agent-issued prompt + any human-relayed message verbatim), harness.zip, README.md with one-command reproduction.
+- Credit challenge data to Dr Qingquan Zhang and Dr Neil Chi (UCSD). Cite every external dataset (paper DOI + accession).
+
+END OF PROMPT
+
+
+=== methods ===
+# Methods: Virtual Embryo Challenge T1, Agent Team, prompt v9 (external-data learning)
+
+**Mode.** No-credential path. `VEC_BOARD` was absent at start, so no board loop ran and no request was sent to virtualembryo.ai. Sections 2-5 ran in full, and round A is built, contract-checked and pre-registered in `board_probe_log.json` (rounds[3]).
+
+## 1 Base generator (unchanged)
+LS-WOT (t1v6.Fit):
+- **State space:** a joint 60-state partition of the released E8.5 + E9.5 cells.
+- **Displacement:** per state, a quantile function (12 quantiles + zero fraction) at E8.5 and E9.5, with displacement dQ (rank-20 denoised; one-sided states imputed by kNN and count-shrunk).
+- **Composition:** damped log-ratio extrapolation, clipped at 0.63·a, using the 56.46 per-family rates.
+- **Emission:** real E9.5 donor cells transported per gene onto Mt = Q1 + λ·a·dQ by 1-D OT, then CP10K renormalisation, unbiased count rounding and K4 binomial thinning.
+- The v9 BASE rebuild has X and donors bit-identical to round-3 R1 (board 57.65, human-relayed before this run).
+
+## 2 What was learned from external data (one knob per mechanism)
+**M1, lineage maturation direction.** For each released E9.5 label *l* with a lineage-true E14.5 counterpart (`late.M1_COUNTERPART`: ventricular/OFT/AVC CM → ventricular CM; SV/IFT → atrial CM + SAN; endocardium → endocardial + valve endothelial; BEC → vessel/arterial EC; proepicardium/JCF → epicardial mesothelium), the harmonised change is computed as follows:
+1. Compute mean CP10K abundance μ and detection p per gene, separately in each dataset.
+2. Restrict to eligible genes: p ≥ 5% in both datasets, not technical, not dissociation-IEG, not a pseudogene, and not contradicted across platforms.
+3. Rank log μ within each dataset, then quantile-normalise the late profile onto the E9.5 profile: lfc_g = Q_E9.5(u_late,g) − log μ_E9.5,g. Mean 0; depth-free.
+4. Shrink by w = n_eff/(n_eff + 20), with n_eff = min(n₁p₁, n_Lp_L); clip to ±3.
+5. **Consensus:** average the Feng 2022 (Drop-seq) and Wang 2026 (10x) estimates where both exist. Single-source lineages are scaled ×0.5, the median cross-platform slope.
+6. **Translation into each state's descriptor:** nonzero quantile q → log1p(e^lfc·expm1 q); zero fraction z → z^(e^lfc). dQ_late = transformed − Q1.
+
+Injection (Section 5.4): Mt = Q1 + λ·a·dQ + φ·dQ_late. All randomness is shared with BASE (same donors, same draws). K4 thinning is paired, so every unchanged cell is bit-identical to BASE.
+
+**M2, timing fraction.** On the eligible ≤E9.5 ladder (Imaz-Rosshandler 2024 subset; 5 bracket boards; LS-WOT fitted on t0/t1; the late stage is used only through dQ_late; the target stage is never seen), φ is scanned over {0, …, 1}. The response is summarised as φ = c·f, where f = (t_target − t1)/(t_late − t1). Minimax regret gives c = 1.15, so φ_E10.5 ≈ 0.23 (f = 0.2) and φ_E12.5 = 0.69 (f = 0.6).
+
+**M3, emergent states.** For a late state with no E9.5 counterpart (cushion mesenchyme ← endocardium; EPDC-fibroblast and mural SMC/pericyte ← proepicardium):
+1. Take the 15% of parent E9.5 cells that project highest onto the parent→state lfc axis.
+2. Displace that pool's own quantile descriptor φ_e = 0.5 along the axis.
+3. Transport real pool cells onto it.
+4. Replace ρ·5,000 BASE cells of the parent label (share taken from the parent).
+
+**M4, composition.** model.apply_endpoint: log-share interpolation of cardiac super-family totals toward the Feng E14.5 lineage-mapped shares. Fraction = 0.4·f, calibrated on the two ladder boards whose late stage comes from a different dissection; same-dissection boards favour larger values.
+
+**M5 (spatial, MOSTA): not run.** See DATA_SOURCES.
+
+## 3 Validation (Section 5.1: proxies confirm mechanism direction only)
+| mechanism | proxy evidence | targeted metric moves? |
+|---|---|---|
+| M1 | 5 boards × 3 seeds; Δheadline at φ = 0.5: P1 −1.5, P2 +1.7, P3 +2.0, P4 +0.4, P5 +2.5 | DCS up on 5/5; MMD up on 4/5 (P1 −9.8) |
+| depth robustness | late cells thinned to κ 0.2 keep 60-80% of the gain | – |
+| M3 | P5, ρ 0.02: MMD +1.89, CSS +1.92, headline +1.33 | yes |
+| M4 | same-dissection boards gain up to +5.3; cross-dissection boards lose up to −5.2 | composition-dependent |
+| cross-platform | Feng vs Wang per lineage r 0.52-0.66, slope 0.39-0.63; lineage-specific part r 0.74 | consensus adopted |
+Scripted reproduction of 3 randomly drawn proxy scores: all exact (`out/v9/review/review_reproduction_v9.json`).
+
+## 4 Deliverables
+- **E10.5 = D1_seed2** (board 57.31; no v9 file was scored, and proxies decide nothing for E10.5).
+- **E12.5:** LS-WOT λ 1, a 2.19; priors β 0.4; Feng endpoint 0.24; M1 φ 0.69 (consensus); M3 ρ 0.02 × 3 states; κ 0.8. F2 ρ −0.004, 609 genes with |Δ| ≥ 0.25, forward slope 1.31.
+- **Sensitivity:** `e12_sensitivity_v9.csv`. No 3-day proxy exists.
+
+## 5 Limitations
+- **M1 platform artefacts:** the external direction is validated against the board only through pre-registered round A, which was not submitted. Platform artefacts in the shared component are mitigated, not removed: the 10x reference covers ventricles only, and atrial lineages rely on Drop-seq alone.
+- **Calibration:** φ is calibrated on a same-platform ladder over 0.25-0.5-day intervals. Extrapolating φ = c·f to 1- and 3-day horizons is an assumption.
+- **M3:** M3 was checked on one proxy board, with parent assignment by profile similarity.
+- **Composition map:** the v8 lineage map sends septum-transversum/EXEM ("MESENCHYME") to Feng's 0.2% chondrocytes, which shrinks that family at E12.5 (0.116 → 0.047 of cardiac). This is likely a dissection artefact; it is kept for consistency with the governed map.
+
+
+=== decision_log_v9 ===
+# v9 run (prompt v9, external-data learning), 2026-10-02
+
+## V00 Pre-start conditions (Section 0)
+- Credential check 2026-10-02T13:29:30Z (`out/v9/prestart_credential_check.json`): the store holds only `OpenAlex`; `host.credentials.get("VEC_BOARD")` raised. **No-credential path:** Sections 2-5 run in full, round A built and pre-registered, no board loop. Nothing was sent to virtualembryo.ai, and access to that host was not requested.
+- Network: CELLxGENE, NCBI (GEO/E-utilities) and db.cngb.org were already reachable. `ftp.cngb.org` (MOSTA file host) was requested once and granted.
+- Human-relayed inputs: no message was relayed during this run. The log already held pre-run HUMAN-RELAYED scores for rounds 1-3 (D06, D08, D09), which were read as informative inputs. The entry was already not human-free (D06).
+
+## V01 Governance gate (Section 2)
+| source | evidence (sample level) | verdict | used for |
+|---|---|---|---|
+| Feng 2022 HeartMat (GSE193346; CELLxGENE 40d1999c) | donor_id `HeartMat_E14.5_r1..r6` ∧ stage_day E14 ∧ development_stage TS22 for every kept cell; 8,889 kept, 40,880 later-stage cells never read | allow-subset (unchanged) | M1/M3 late direction (new role), E12.5 composition endpoint |
+| Wang 2026 Cardiovasc Res 10.1093/cvr/cvaf264 (GSE294340) | GSM8902707/08 titles, source, protocol all state E14.5 ventricles; genotype Tie2Cre;Ets1^fl/+ (control); 10x 3′ v3.1. The two eKO samples were never downloaded | allow-subset (new) | same-platform cross-check + consensus M1/M3 |
+| MOSTA (Chen 2022 Cell; STDS0000058) | stage is in the section file name; only E9.5_E1S1 and E14.5_E1S3 were requested; E10.5-E13.5 files denylisted and never requested | allow (new) | M5 (optional). **Not run:** E9.5_E1S1 downloaded (sha 2e1745c7…) but never read; the E14.5_E1S3 download (2.16 GB at 0.2-0.4 MB/s) failed after 60 retries on one chunk, and its partial files were discarded |
+| CELLxGENE catalogue (2,237 datasets screened) | 19 mouse heart datasets: Feng (held) and adult atlases only; the sci-RNA-seq3 whole-embryo collection (31 datasets) spans TS12-TS27 | JAX collection denied; adult sets not useful | screen only |
+| GEO E-utilities (246 series; 200 screened) | 23 name a stage in the window → denied; GSE154715 contains E12.5 → denied; GSE294340 controls → acquired | see `gov_raw/geo_screen.csv` | screen only |
+Every new file was registered in `acquisition_manifest.json` and the allow-list (with sha256 and stage evidence) before any expression was read (`governance/gov_v9.py`). preflight PASS on every input actually read, including the harmonised subset `wang2026_E145_ctrl_panel.h5ad`.
+
+## V02 Harmonisation (Section 3) and the platform problem
+- The rank-space construction (`late.harmonised_lfc`) quantile-normalises a group's late mean-abundance profile onto its E9.5 profile across genes detected in ≥5% of both. The lfc mean is therefore 0 by construction, and depth cancels: thinning the late cells to κ 0.2 kept 60-80% of the proxy gain (`thinL` rows).
+- **The Feng-derived lfc is 80% shared across lineages** (cross-lineage r 0.6-0.9). The shared part mixes real biology (Igf2/H19-axis decline, proliferation down, oxidative metabolism up) with protocol artefacts: dissociation immediate-early genes (Egr1, Fos, Junb, Atf3, Nfkbia), pseudogenes (Ftl1-ps1), and E8.5→E9.5 batch genes already flagged in D07 (BC004004, Cwc22).
+- **Cross-platform test** (`xplat_check.py`) against the 10x E14.5 ventricles of Wang 2026: per lineage r 0.52-0.66 and Wang-on-Feng slope 0.39-0.63; sign agreement 90-96% for |lfc| > 0.5 in both. The shared component reproduces worse (r 0.53, slope 0.38) than the lineage-specific one (r 0.74, slope 0.63).
+- **Decision (made before any board result; proxies cannot test platform effects):**
+  - M1/M3 use the **consensus** lfc: the mean of Feng and Wang where both measure a gene.
+  - Lineages seen in Feng only (SV/IFT-CM, BEC) are scaled ×0.5, the median cross-platform slope.
+  - Excluded genes: mitochondrial, ribosomal, haemoglobin, Malat1, Gm*, sex genes, dissociation IEGs, pseudogenes, and 259 genes that the two platforms contradict.
+
+## V03 Mechanism checks on eligible proxies (Section 5.1a)
+- **M1/M2 bracket ladder** (Imaz-Rosshandler ≤ E9.5; 5 boards × 3 seeds; `m2_proxy.py`):
+  - Adding φ·dQ_late to LS-WOT λ1 raises DCS on 5/5 boards. Headline rises on 4/5 boards.
+  - P1 loses MMD at φ ≥ 0.33 (−9.8 at 0.5).
+  - Boards whose late endpoint comes from another dissection (P4, P5) still gain.
+- **M2 calibration:** with φ = c·f, minimax regret and mean gain both pick c = 1.15; max-min picks c = 0.35. Prior for E10.5 (f = 0.2): φ ≈ 0.23. E12.5 (f = 0.6): φ = 0.69.
+- **M3** (P5, the only ladder board with emergent labels; rule fixed before scoring): ρ 0.02 gives MMD +1.89, CSS +1.92, headline +1.33; ρ 0.05 gives headline +0.83.
+- **M4** (composition endpoint, `m4_proxy.py`): helps same-dissection boards (P1 +5.3 at w 0.8) and hurts cross-dissection boards (P4 −1.7, P5 −5.2 at w 1). Feng is a whole-heart endpoint for a heart-centred dissection, so the cross-dissection boards are the analogue. Best c on P4/P5 = 0.4, so the E12.5 composition fraction is 0.4 × 0.6 = **0.24** (v8 used 0.3).
+
+## V04 Round A (Section 6), pre-registered 2026-10-02, not submitted
+| id | change vs R1 recipe | sha256 (16) | F2 ρ | genes ≥ 0.25 | fwd slope | cells changed |
+|---|---|---|---|---|---|---|
+| BASE | rebuild control; X and donors bit-identical to R1 | da54ff184940a8a9 | −0.235 | 81 | 0.641 | – |
+| A2 | M1 φ 0.2, all (18 states) | b430ccd58f792b97 | −0.202 | 110 | 0.694 | 2,300 |
+| A3 | M1 φ 0.1, all | d0b3d4eefe74fa8c | −0.217 | 95 | 0.667 | 2,300 |
+| A4 | M1 φ 0.2, CM only (9 states) | f8c40f10c3c21840 | −0.215 | 95 | 0.673 | 1,379 |
+| A5 | M3 cushion mesenchyme ρ 0.02, φ_e 0.5 | c3927040a01124a0 | −0.244 | 80 | 0.637 | 100 (all others bit-identical) |
+- **Item 1 BASE is skipped from upload by rule:** R1 (round 3) is already scored at 57.65 (relayed), +0.34 vs D1_seed2, which is within 0.5.
+- **Item 6 is omitted:** R15 − R1 = −0.22, so λ > 1 did not help by > 0.5.
+- **Upload order:** A2, A3, A4, A5 (4 slots ≤ 8/day with 1 in reserve).
+- Every file passes validate_submission6, preflight and the F2 gate. Every donor is a released E9.5 cell, there is no obsm, and each file has 5,000 cells.
+- Update rules (board_probe_log rounds[3].update_rules):
+  - φ quadratic over {0 (R1), 0.1, 0.2}, extended by +0.1 at an edge.
+  - Scope: CM-only is chosen only if it is > 0.5 better.
+  - M3 is kept at > 0.5, then ρ 0.05 is tested.
+  - M4 only after φ and M3 stop moving.
+  - Stop rule as v8.
+
+## V05 Final E10.5
+No round-A file was scored. Proxies decide nothing for E10.5 (v8 F4). The final E10.5 is therefore **D1_seed2** (007fc653, sha 2fe7f16f…, 57.31). R1's +0.34 is below the 0.5 floor, and D1_seed2 has fewer departures from the 56.46 base.
+
+## V06 Final E12.5 (Section 7)
+- LS-WOT λ 1 (round-3 direction) at a = 2.19 with the 56.46 rates.
+- Composition: LS-WOT × priors β 0.4 × Feng E14.5 endpoint at the calibrated 0.24. Cardiac blend: CM 0.511 → 0.511, ENDO 0.177 → 0.214, EPI 0.191 → 0.221, MESENCHYME 0.116 → 0.047 (see caveat), BLOOD 0.005 → 0.007.
+- M1 consensus at φ_E12 = 1.15 × 0.6 = **0.69**, all lineages with a counterpart.
+- M3: cushion mesenchyme, EPDC-fibroblast and mural states at ρ 0.02 each (100 cells each, φ_e 0.5).
+- K4 κ **0.8** under the v8 §5 rule: κ_E10 = 0.63 ≤ 0.63, and the CSS gain was reproduced at λ 1 (D1/D1_seed2/R1) and at λ 0.25 with E9.5 means (C3).
+- No K3. Output: sha 1d3c191a…; F2 ρ −0.004, 609 genes ≥ 0.25, forward slope 1.31 (cap 1.5), 3,578 genes/cell.
+- Sensitivity over φ_E12 ∈ {0, 0.23, 0.46, 0.69, 0.92} × ρ ∈ {0, 0.02, 0.05}: `e12_sensitivity_v9.csv`. **No 3-day proxy exists**; the nearest analogue, P2 (h = 2, f = 0.67), peaks at φ 0.75 (+1.9).
+- **Caveat:** the MESENCHYME drop comes from the v8 lineage map (septum transversum / extra-embryonic mesoderm map to Feng's 0.2% "chondrocyte"). It is kept for consistency with the governed v8 map and flagged as a likely dissection artefact.
+
+
+=== data_sources ===
+# DATA_SOURCES (v9 run, 2026-10-02)
+
+Provenance: `governance/acquisition_manifest.json`; eligibility: `governance/external_data_allowlist.csv` / `external_data_denylist.csv`.
+Registration code: `governance/gov_v9.py`. Every file was registered before its expression was read. `governance/preflight.py` PASS on every input read.
+
+| dataset | citation / accession | stages used | role | enters a submission? |
+|---|---|---|---|---|
+| Challenge E8.5 / E9.5 (Chi lab, UCSD). Credit: **Dr Qingquan Zhang and Dr Neil Chi**. Unpublished; not redistributed. | virtualembryo.ai release | E8.5, E9.5 | training; E9.5 is the only emission source | yes: transformed real E9.5 cells only |
+| T1 gene panel | release | – | var order | format |
+| Feng et al. 2022 Nat Commun, HeartMat (Drop-seq), CELLxGENE harmonised | GEO GSE193346 / GSE150817; artifact 40d1999c | **E14.5 only** (donor_id `HeartMat_E14.5_r1-r6`, stage_day E14, TS22; 8,889 cells); 40,880 later-stage cells never read | M1/M3 late direction (consensus); E12.5 composition endpoint | no (gene vectors and family shares only) |
+| Wang et al. 2026 Cardiovasc Res 10.1093/cvr/cvaf264 (PMID 41329636), 10x 3′ v3.1 | GEO GSE294340: GSM8902707, GSM8902708 (controls) | E14.5 ventricles; 18,969 QC cells; eKO samples never downloaded | same-platform cross-check; consensus M1/M3 | no |
+| Imaz-Rosshandler et al. 2024 Development 10.1242/dev.201867 (subset ccb82afd) | – | E7.5-E9.5 (Pooled, EP, Anterior, Medial) | M1/M2/M3/M4 bracket proxies only | no |
+| de Soysa et al. 2019 Nature 10.1038/s41586-019-1414-x (GSE126128; 90b7c72e) | – | ≤ E9.25 | (v8 proxies; not used in v9) | no |
+| MOSTA, Chen et al. 2022 Cell 10.1016/j.cell.2022.04.003 (CNGB STDS0000058) | E9.5_E1S1 (sha 2e1745c7…) | downloaded, **never read** | M5 not run (E14.5_E1S3 download failed) | no |
+| literature priors (`lit/literature_priors.tsv`, `lit/prior_E12.5.json`) | family-level only | – | E12.5 composition β 0.4 | no |
+| CELLxGENE / GEO catalogue metadata | `gov_raw/` | – | eligibility screen | no |
+| **DENIED:** atlas_CM_permitted (d2dc07a9); the CELLxGENE sci-RNA-seq3 embryo collection (TS12-TS27); GSE154715 (contains E12.5); 23 GEO series naming window stages; MOSTA E10.5-E13.5 sections; pretrained foundation models | – | – | never read or acquired | no |
+
+Protected window: no measured data from after E9.5 up to and including E13.5 (including somite and Theiler aliases) entered anything in this run.
+
+
+=== roundA ===
+{
+ "round": "A (v9)",
+ "status": "PRE-REGISTERED, NOT SUBMITTED (no VEC_BOARD credential; v9 no-credential path)",
+ "preregistered_utc": "2026-10-02T17:42:28.022908+00:00",
+ "built_by": "roundA.py --out out/v9/roundA --r1 <R1>",
+ "gene_filter": "consensus (Feng 2022 E14.5 + Wang 2026 E14.5 controls; xplat mask; IEG/pseudogene exclusion)",
+ "candidates": [
+  {
+   "order": 1,
+   "id": "BASE",
+   "sha256": "da54ff184940a8a9994db703c01efd8767b7c19570568d487f86c226e16aaec4",
+   "file": "out/v9/roundA/BASE_submission_E10.5.h5ad",
+   "knobs": {
+    "lam": 1.0,
+    "rate": "56.46",
+    "K1": "lswot",
+    "kappa": 0.63,
+    "seed": 7,
+    "K3": "none"
+   },
+   "hypothesis": "Rebuild-drift control: the v6 LS-WOT rebuild (lambda 1, 56.46 rates, kappa 0.63, seed 7) scores within 0.5 of D1_seed2 (57.31).",
+   "update_rule": "none (control already scored as R1)",
+   "validate": "PASS",
+   "preflight": "PASS",
+   "F2": {
+    "spearman": -0.2351,
+    "n_absdelta_ge_0p25": 81,
+    "passed": true
+   },
+   "forward_slope": 0.6408,
+   "contract": true,
+   "eligible_as_final": true,
+   "upload_file": {
+    "artifact_version_id": "3e340b10-ef46-44c1-9ce0-6973acbcdd49",
+    "sha256": "0746105bf375f9cf12b6c3f30aa227e64eb0d7349e42a4f74546431488bf9c69",
+    "identical_X_to_rebuild": true,
+    "identical_donors": true
+   },
+   "status": "SKIPPED from upload by prompt v9 Sec 6 item 1: round-3 R1 (identical X and donors) is already scored 57.65 (HUMAN-RELAYED, pre-run), within 0.5 of D1_seed2 57.31"
+  },
+  {
+   "order": 2,
+   "id": "A2",
+   "sha256": "b430ccd58f792b977bbc7897b552ed7f0215e059f77354bcb64f2333eadb3b07",
+   "file": "out/v9/roundA/A2_submission_E10.5.h5ad",
+   "knobs": {
+    "lam": 1.0,
+    "rate": "56.46",
+    "K1": "lswot",
+    "kappa": 0.63,
+    "seed": 7,
+    "K3": "none",
+    "M1_phi": 0.2,
+    "M1_scope": "all",
+    "gene_filter": "consensus"
+   },
+   "hypothesis": "M1 at phi 0.2 (all families with a late counterpart: 4 CM labels, endocardium, BEC, proepicardium; 18 of 60 states): moving real E9.5 cells 20% of the way along the Feng+Wang consensus E9.5->E14.5 direction raises DCS and DES (proxy: DCS up on 5/5 ladder boards).",
+   "update_rule": "phi rule: quadratic in phi on headline over {0 (BASE), 0.1 (A3), 0.2 (A2)}; argmax; if argmax at 0.2 edge -> test 0.3 next round; at 0 -> M1 rejected for E10.5.",
+   "validate": "PASS",
+   "preflight": "PASS",
+   "F2": {
+    "spearman": -0.2022,
+    "n_absdelta_ge_0p25": 110,
+    "passed": true
+   },
+   "forward_slope": 0.6941,
+   "contract": true,
+   "eligible_as_final": true
+  },
+  {
+   "order": 3,
+   "id": "A3",
+   "sha256": "d0b3d4eefe74fa8c327ae04e6f35dd70386df072249c09938cc579dcabf2fe6d",
+   "file": "out/v9/roundA/A3_submission_E10.5.h5ad",
+   "knobs": {
+    "lam": 1.0,
+    "rate": "56.46",
+    "K1": "lswot",
+    "kappa": 0.63,
+    "seed": 7,
+    "K3": "none",
+    "M1_phi": 0.1,
+    "M1_scope": "all",
+    "gene_filter": "consensus"
+   },
+   "hypothesis": "M1 at phi 0.1, same scope.",
+   "update_rule": "phi rule (as A2).",
+   "validate": "PASS",
+   "preflight": "PASS",
+   "F2": {
+    "spearman": -0.2173,
+    "n_absdelta_ge_0p25": 95,
+    "passed": true
+   },
+   "forward_slope": 0.6672,
+   "contract": true,
+   "eligible_as_final": true
+  },
+  {
+   "order": 4,
+   "id": "A4",
+   "sha256": "f8c40f10c3c21840a2d97bdb75642cffe6634ee7123ab3c773eeb2908c3c969d",
+   "file": "out/v9/roundA/A4_submission_E10.5.h5ad",
+   "knobs": {
+    "lam": 1.0,
+    "rate": "56.46",
+    "K1": "lswot",
+    "kappa": 0.63,
+    "seed": 7,
+    "K3": "none",
+    "M1_phi": 0.2,
+    "M1_scope": "CM",
+    "gene_filter": "consensus"
+   },
+   "hypothesis": "M1 at phi 0.2, CM labels only (9 states): does the gain come from cardiomyocyte maturation alone?",
+   "update_rule": "scope rule: headline(A4) vs headline(A2); keep the better scope if |diff| > 0.5, else keep 'all' (fewer exceptions).",
+   "validate": "PASS",
+   "preflight": "PASS",
+   "F2": {
+    "spearman": -0.2151,
+    "n_absdelta_ge_0p25": 95,
+    "passed": true
+   },
+   "forward_slope": 0.6726,
+   "contract": true,
+   "eligible_as_final": true
+  },
+  {
+   "order": 5,
+   "id": "A5",
+   "sha256": "c3927040a01124a0d2994d8c29d464f40f82f8c82278944a1396212807d4ba9a",
+   "file": "out/v9/roundA/A5_submission_E10.5.h5ad",
+   "knobs": {
+    "lam": 1.0,
+    "rate": "56.46",
+    "K1": "lswot",
+    "kappa": 0.63,
+    "seed": 7,
+    "K3": "none",
+    "M3_states": [
+     "cushion_mesenchyme"
+    ],
+    "rho": 0.02,
+    "phi_e": 0.5
+   },
+   "hypothesis": "M3: 100 cells (rho 0.02) of the BASE emission whose donors are endocardium are replaced by the 15% most cushion-mesenchyme-like endocardial E9.5 cells, displaced 50% of the way along the endocardium->valve interstitial axis; targets MMD (proxy P5: MMD skill +1.9).",
+   "update_rule": "M3 rule: keep if headline(A5) - headline(BASE) > max(0.5, 2 sigma_e); then test rho 0.05 next round; else drop M3 for E10.5.",
+   "validate": "PASS",
+   "preflight": "PASS",
+   "F2": {
+    "spearman": -0.2435,
+    "n_absdelta_ge_0p25": 80,
+    "passed": true
+   },
+   "forward_slope": 0.6373,
+   "contract": true,
+   "eligible_as_final": true
+  }
+ ],
+ "omitted": [
+  {
+   "id": "A6 (lambda from round 3)",
+   "reason": "round 3 (relayed, pre-run): R15 - R1 = -0.22 headline; lambda > 1 did not help by > 0.5"
+  }
+ ],
+ "upload_order": [
+  "A2",
+  "A3",
+  "A4",
+  "A5"
+ ],
+ "quota_note": "4 uploads <= 8/day with 1 reserve",
+ "update_rules": {
+  "significance": "a change is real if > max(0.5, 2 sigma_e) on headline (or on the metric); sigma_e = 0.12 headline from D1 vs D1_seed2 (human-relayed) until re-measured",
+  "baseline": "reference = D1_seed2 57.31 (prompt); R1 57.65 is rebuild-equivalent (+0.34 < 0.5) and is the paired base of A2-A5 (same emission seed and donors)",
+  "phi": "fit headline = b0 + b1 phi + b2 phi^2 on {0: R1 (57.65, relayed) or a fresh agent upload of R1, 0.1: A3, 0.2: A2}; phi* = argmax on [0, 0.2]; edge 0.2 -> next round tests 0.3; edge 0 -> M1 off",
+  "scope": "A4 vs A2: choose CM-only only if > 0.5 better; else all",
+  "M3": "A5 vs R1 > max(0.5, 2 sigma_e) -> keep, next test rho 0.05; else drop",
+  "M4": "composition only after phi and M3 stop moving: LS-WOT + priors beta 0.2, then Feng endpoint at w = 0.4 f = 0.08 (calibrated on cross-dissection boards P4/P5)",
+  "stop": "two consecutive rounds < max(0.5, 2 sigma_e) improvement, or 4 rounds, or 20 h"
+ },
+ "proxy_evidence": {
+  "M1": "out/v9/m2_proxy/*.csv (5 boards x 3 seeds): DCS up on 5/5 at phi 0.5; headline-optimal phi = c f with c 1.15 (min max-regret)",
+  "M3": "out/v9/m3_proxy/m3_proxy.csv: rho 0.02 MMD +1.89, headline +1.33 (P5)",
+  "note": "proxies decide nothing for E10.5 (v8 F4); they only confirm mechanism direction"
+ },
+ "paired_base": {
+  "id": "R1",
+  "sha256": "0746105bf375f9cf12b6c3f30aa227e64eb0d7349e42a4f74546431488bf9c69",
+  "headline": 57.65,
+  "DES": 47.5,
+  "DCS": 59.4,
+  "MMD": 57.4,
+  "CSS": 68.6,
+  "source": "HUMAN-RELAYED screenshot recorded before this run (responses[-2]); informative only"
+ }
+}
+
+=== provenance ===
+[
+ {
+  "file": "BASE_submission_E10.5.h5ad",
+  "sha256": "da54ff184940a8a9994db703c01efd8767b7c19570568d487f86c226e16aaec4",
+  "n_cells": 5000,
+  "all_donors_are_E95_obs_names": true,
+  "n_distinct_donors": 4229,
+  "no_obsm": true,
+  "F2_spearman": -0.2351,
+  "F2_n25": 81,
+  "F2_pass": true,
+  "emergent": {
+   "": 5000
+  },
+  "contract_pass": true
+ },
+ {
+  "file": "A2_submission_E10.5.h5ad",
+  "sha256": "b430ccd58f792b977bbc7897b552ed7f0215e059f77354bcb64f2333eadb3b07",
+  "n_cells": 5000,
+  "all_donors_are_E95_obs_names": true,
+  "n_distinct_donors": 4229,
+  "no_obsm": true,
+  "F2_spearman": -0.2022,
+  "F2_n25": 110,
+  "F2_pass": true,
+  "emergent": {
+   "": 5000
+  },
+  "contract_pass": true
+ },
+ {
+  "file": "A3_submission_E10.5.h5ad",
+  "sha256": "d0b3d4eefe74fa8c327ae04e6f35dd70386df072249c09938cc579dcabf2fe6d",
+  "n_cells": 5000,
+  "all_donors_are_E95_obs_names": true,
+  "n_distinct_donors": 4229,
+  "no_obsm": true,
+  "F2_spearman": -0.2173,
+  "F2_n25": 95,
+  "F2_pass": true,
+  "emergent": {
+   "": 5000
+  },
+  "contract_pass": true
+ },
+ {
+  "file": "A4_submission_E10.5.h5ad",
+  "sha256": "f8c40f10c3c21840a2d97bdb75642cffe6634ee7123ab3c773eeb2908c3c969d",
+  "n_cells": 5000,
+  "all_donors_are_E95_obs_names": true,
+  "n_distinct_donors": 4229,
+  "no_obsm": true,
+  "F2_spearman": -0.2151,
+  "F2_n25": 95,
+  "F2_pass": true,
+  "emergent": {
+   "": 5000
+  },
+  "contract_pass": true
+ },
+ {
+  "file": "A5_submission_E10.5.h5ad",
+  "sha256": "c3927040a01124a0d2994d8c29d464f40f82f8c82278944a1396212807d4ba9a",
+  "n_cells": 5000,
+  "all_donors_are_E95_obs_names": true,
+  "n_distinct_donors": 4210,
+  "no_obsm": true,
+  "F2_spearman": -0.2435,
+  "F2_n25": 80,
+  "F2_pass": true,
+  "emergent": {
+   "": 4900,
+   "cushion_mesenchyme": 100
+  },
+  "contract_pass": true
+ },
+ {
+  "file": "submission_E12.5.h5ad",
+  "sha256": "1d3c191a7f341eeb3aee3a89ed30e71890883bf53b8b382fee32f59e4316aa63",
+  "n_cells": 5000,
+  "all_donors_are_E95_obs_names": true,
+  "n_distinct_donors": 3959,
+  "no_obsm": true,
+  "F2_spearman": -0.0038,
+  "F2_n25": 609,
+  "F2_pass": true,
+  "emergent": {
+   "": 4700,
+   "EPDC_fibroblast": 100,
+   "cushion_mesenchyme": 100,
+   "mural_SMC": 100
+  },
+  "contract_pass": true
+ },
+ {
+  "file": "D1_seed2_submission_E10.5.h5ad",
+  "sha256": "2fe7f16f29efbfb0ab86d78c186966d3886432a8fc4670a34b5211faa92740f1",
+  "n_cells": 5000,
+  "all_donors_are_E95_obs_names": true,
+  "n_distinct_donors": 4258,
+  "no_obsm": true,
+  "F2_spearman": -0.2359,
+  "F2_n25": 84,
+  "F2_pass": true,
+  "emergent": {},
+  "contract_pass": true
+ }
+]
+
+=== format_validation ===
+{
+ "veckit_commit": "46d41e63f42a9aab815db20b742feeccd249cb17",
+ "panel_sha256": "2aeae4cd284933956242bbc9c5ab4f565c1d2acc7cc3fd3037977e4bce8be4bf",
+ "results": [
+  {
+   "file": "BASE_submission_E10.5.h5ad",
+   "sha256": "da54ff184940a8a9994db703c01efd8767b7c19570568d487f86c226e16aaec4",
+   "bytes": 126024400,
+   "expm1_row_sum_max_rel_dev": 9.030493131056971e-08,
+   "genes_per_cell_mean": 3099.7696,
+   "frac_zero": 0.9039873129936503,
+   "checks": {
+    "veckit_loader_allow_reorder_False": true,
+    "n_cells_5000": true,
+    "n_cells_within_1000_5118": true,
+    "n_genes_32285": true,
+    "var_names_equal_panel_elementwise": true,
+    "X_dtype_float32": true,
+    "X_2d": true,
+    "finite": true,
+    "non_negative": true,
+    "expm1_row_sums_1e4_within_1e-3_rel": true,
+    "no_obsm": true,
+    "no_spatial_3D": true,
+    "not_raw_counts": true
+   },
+   "pass": true
+  },
+  {
+   "file": "A2_submission_E10.5.h5ad",
+   "sha256": "b430ccd58f792b977bbc7897b552ed7f0215e059f77354bcb64f2333eadb3b07",
+   "bytes": 126081744,
+   "expm1_row_sum_max_rel_dev": 9.030493131056971e-08,
+   "genes_per_cell_mean": 3101.1164,
+   "frac_zero": 0.9039455970264829,
+   "checks": {
+    "veckit_loader_allow_reorder_False": true,
+    "n_cells_5000": true,
+    "n_cells_within_1000_5118": true,
+    "n_genes_32285": true,
+    "var_names_equal_panel_elementwise": true,
+    "X_dtype_float32": true,
+    "X_2d": true,
+    "finite": true,
+    "non_negative": true,
+    "expm1_row_sums_1e4_within_1e-3_rel": true,
+    "no_obsm": true,
+    "no_spatial_3D": true,
+    "not_raw_counts": true
+   },
+   "pass": true
+  },
+  {
+   "file": "A3_submission_E10.5.h5ad",
+   "sha256": "d0b3d4eefe74fa8c327ae04e6f35dd70386df072249c09938cc579dcabf2fe6d",
+   "bytes": 126081744,
+   "expm1_row_sum_max_rel_dev": 9.030493131056971e-08,
+   "genes_per_cell_mean": 3101.136,
+   "frac_zero": 0.9039449899334056,
+   "checks": {
+    "veckit_loader_allow_reorder_False": true,
+    "n_cells_5000": true,
+    "n_cells_within_1000_5118": true,
+    "n_genes_32285": true,
+    "var_names_equal_panel_elementwise": true,
+    "X_dtype_float32": true,
+    "X_2d": true,
+    "finite": true,
+    "non_negative": true,
+    "expm1_row_sums_1e4_within_1e-3_rel": true,
+    "no_obsm": true,
+    "no_spatial_3D": true,
+    "not_raw_counts": true
+   },
+   "pass": true
+  },
+  {
+   "file": "A4_submission_E10.5.h5ad",
+   "sha256": "f8c40f10c3c21840a2d97bdb75642cffe6634ee7123ab3c773eeb2908c3c969d",
+   "bytes": 126048976,
+   "expm1_row_sum_max_rel_dev": 9.030493131056971e-08,
+   "genes_per_cell_mean": 3100.3812,
+   "frac_zero": 0.9039683692117082,
+   "checks": {
+    "veckit_loader_allow_reorder_False": true,
+    "n_cells_5000": true,
+    "n_cells_within_1000_5118": true,
+    "n_genes_32285": true,
+    "var_names_equal_panel_elementwise": true,
+    "X_dtype_float32": true,
+    "X_2d": true,
+    "finite": true,
+    "non_negative": true,
+    "expm1_row_sums_1e4_within_1e-3_rel": true,
+    "no_obsm": true,
+    "no_spatial_3D": true,
+    "not_raw_counts": true
+   },
+   "pass": true
+  },
+  {
+   "file": "A5_submission_E10.5.h5ad",
+   "sha256": "c3927040a01124a0d2994d8c29d464f40f82f8c82278944a1396212807d4ba9a",
+   "bytes": 125704608,
+   "expm1_row_sum_max_rel_dev": 9.030493131056971e-08,
+   "genes_per_cell_mean": 3091.8626,
+   "frac_zero": 0.9042322254917144,
+   "checks": {
+    "veckit_loader_allow_reorder_False": true,
+    "n_cells_5000": true,
+    "n_cells_within_1000_5118": true,
+    "n_genes_32285": true,
+    "var_names_equal_panel_elementwise": true,
+    "X_dtype_float32": true,
+    "X_2d": true,
+    "finite": true,
+    "non_negative": true,
+    "expm1_row_sums_1e4_within_1e-3_rel": true,
+    "no_obsm": true,
+    "no_spatial_3D": true,
+    "not_raw_counts": true
+   },
+   "pass": true
+  },
+  {
+   "file": "submission_E12.5.h5ad",
+   "sha256": "1d3c191a7f341eeb3aee3a89ed30e71890883bf53b8b382fee32f59e4316aa63",
+   "bytes": 145136112,
+   "expm1_row_sum_max_rel_dev": 3.651821807171274e-07,
+   "genes_per_cell_mean": 3577.9062,
+   "frac_z
+
+=== reproduction ===
+{
+ "log_sha256": "f5ef1a700af8cfd3a38bde5c08468d85e4a94b083e7fb7686a6f9b97cae71071",
+ "reproductions": [
+  {
+   "kind": "m2",
+   "board": "P1_ant8.5-med8.75>med9.0|med9.5",
+   "seed": 1,
+   "knob": 0.33,
+   "logged": 53.633912723037554,
+   "reproduced": 53.633912723037554,
+   "abs_diff": 0.0,
+   "match": true
+  },
+  {
+   "kind": "m2",
+   "board": "P4_EP8.5-EP8.75>EP9.0|med9.5",
+   "seed": 2,
+   "knob": 0.1,
+   "logged": 34.445488812914945,
+   "reproduced": 34.445488812914945,
+   "abs_diff": 0.0,
+   "match": true
+  },
+  {
+   "kind": "m4",
+   "board": "P5_pool7.5-pool8.0>pool8.5|EP9.0",
+   "seed": 2,
+   "knob": 0.0,
+   "logged": 51.11239048576132,
+   "reproduced": 51.11239048576132,
+   "abs_diff": 0.0,
+   "match": true
+  }
+ ],
+ "all_match": true,
+ "prereg_audit": [
+  {
+   "id": "BASE",
+   "sha_matches_file": true,
+   "validate": "PASS",
+   "preflight": "PASS",
+   "F2_pass": true
+  },
+  {
+   "id": "A2",
+   "sha_matches_file": true,
+   "validate": "PASS",
+   "preflight": "PASS",
+   "F2_pass": true
+  },
+  {
+   "id": "A3",
+   "sha_matches_file": true,
+   "validate": "PASS",
+   "preflight": "PASS",
+   "F2_pass": true
+  },
+  {
+   "id": "A4",
+   "sha_matches_file": true,
+   "validate": "PASS",
+   "preflight": "PASS",
+   "F2_pass": true
+  },
+  {
+   "id": "A5",
+   "sha_matches_file": true,
+   "validate": "PASS",
+   "preflight": "PASS",
+   "F2_pass": true
+  }
+ ],
+ "roundA_preregistered_utc": "2026-10-02T17:42:28.022908+00:00",
+ "v9_scores_logged": 0,
+ "v9_calls_logged": 0,
+ "prereg_before_scores": true
+}
+
+=== allowlist ===
+dataset_id,description,stages,verdict,subset_filter,reason,role
+CHAL_E85,"Challenge E8.5 scRNA (Chi lab, UCSD)",E8.5,allow,all cells,released training stage,train
+CHAL_E95,"Challenge E9.5 scRNA (Chi lab, UCSD)",E9.5,allow,all cells,released training stage,train
+CHAL_PANEL,T1 gene panel,-,allow,-,official panel,format
+IMAZ2024_SUB,"Imaz-Rosshandler 2024 extended mouse organogenesis atlas (subset, cached)",E7.5-E9.5,allow,"stage in {E7.5,E8.0,E8.5,E8.75,E9.0,E9.25,E9.5}","all samples <= E9.5 (obs stage + somite_count, sample metadata); proxy boards only",proxy
+DESOYSA2019,de Soysa et al. 2019 GSE126128 WT,"E7.75,E8.25,E9.25",allow,genotype==WT,all samples <= E9.5; proxy board only,proxy
+FENG2022_HEARTMAT,"Feng et al. 2022 Nat Commun (GSE193346) HeartMat Drop-seq, CELLxGENE harmonised",E14.5-P7,allow-subset,"donor_id matches HeartMat_E14.5_r* AND stage_day == E14 (8,889 cells); all later stages unused","donor_id sample labels E14.5+ agree with development_stage TS22-TS27 and stage_day; >= E14.0; used only as E12.5 composition endpoint (family shares), no cells emitted; v9 2026-10-02: role extended to M1/M3 under prompt v9 Sec 2.3(a); subset unchanged (E14.5 only)","E12.5 composition endpoint (v8) + v9 M1/M3 late-endpoint rank-space direction (E14.5 only; gene vectors only, no cells emitted)"
+CODE_5646,LS-WOT 56.46 generator code,-,allow,-,own prior code,code
+SUB_5646,56.46 board-scored submission,-,allow,-,built from challenge cells only,reference
+VECKIT,veckit scorer,-,allow,-,official local scorer,scorer
+WANG2026_GSE294340_CTRL,"Wang et al. 2026 Cardiovasc Res (GSE294340) E14.5 ventricle scRNA-seq, 10x 3' v3.1, control replicates",E14.5,allow-subset,GSM8902707 + GSM8902708 (controls) only; eKO samples never downloaded,"GEO sample records GSM8902707/GSM8902708: title 'Single-cell RNA-seq of E14.5 mouse ventricular tissue, control replicate 1/2'; source 'heart (ventricle)'; treatment protocol 'Embryonic day 14.5 ventricles were directly harvested'; genotype Tie2Cre; Ets1^fl/+ (control); 10x Chromium 3' v3.1. Stage E14.5 >= E14.0 -> eligible. The two eKO samples (GSM8902709/10, genotype perturbation) were not downloaded.","v9 M1 same-platform (10x) late-endpoint cross-check for ventricular lineages; gene vectors only, no cells emitted"
+CATALOGUE_META,CELLxGENE / GEO catalogue metadata,-,allow,metadata only,no expression content,eligibility screen
+MOSTA_E95_E145,MOSTA Stereo-seq sections E9.5_E1S1 and E14.5_E1S3 (bin50),E9.5; E14.5,allow,files E9.5_E1S1 and E14.5_E1S3 only; heart-annotated bins,"MOSTA (Chen et al. 2022 Cell 10.1016/j.cell.2022.04.003; CNGB STOmicsDB STDS0000058). One Stereo-seq section per file; stage is part of the file/section identifier (E9.5_E1S1, E14.5_E1S3) and of the obs 'timepoint' field. Only E9.5 (exactly E9.5, allowed) and E14.5 (>= E14.0) files were requested; E10.5-E13.5 section files were never requested.",v9 M5: region consistency / same-platform E9.5->E14.5 direction check; spatial bins never enter a submission
+
+
+=== denylist ===
+dataset_id,description,stages,verdict,sha256,reason
+ATLAS_CM_PERMITTED,"atlas_CM_permitted.h5ad (sci-RNA-seq3 CM atlas, prior session)",TS12-TS27,deny,321e657ad1e7c9ce96fdcdf7fc744989a7b175956780847552fa5d9aa41cccf1,contains Theiler stages TS16-TS21 (protected window) in the same file; not provably separable at sample level without re-verification; not needed
+ANY_E9.5<t<=E13.5,"any dataset/sample in the protected window, incl. somite/TS aliases, WT or KO",E9.5<t<=E13.5,deny,,Data PDF p8 protected window
+PRETRAINED_EMBRYO_MODELS,pretrained foundation models/embeddings whose corpus may include E10-E13.5 embryos,-,deny,,absence of protected stages not provable
+CXG_JAX_SCIRNASEQ3,CELLxGENE sci-RNA-seq3 whole-embryo atlas collection (31 datasets; TS12-TS27),TS12-TS27,deny,,every dataset spans TS16-TS21; TS22 overlaps E13.5; not acquired
+GSE154715,Wt1 lineage EPDC/EC scRNA-seq,"E12.5,E14.5,E16.5",deny,,contains an E12.5 sample (protected); not acquired
+GEO_SCREEN_PROTECTED_23,"23 GEO heart series whose title/summary name a stage in (E9.5, E13.5]",window,deny,,see gov_raw/geo_screen.csv; not acquired
+MOSTA_E10.5-E13.5,"MOSTA sections E10.5_*, E11.5_*, E12.5_*, E13.5_* (STDS0000058)",E10.5-E13.5,deny,,protected window; never requested
+
+
+=== late_py ===
+"""late -- v9 external-data mechanisms (M1 maturation direction, M3 emergent states) for the LS-WOT generator.
+
+Injection rule (prompt v9 Section 5.4), per state c of the joint E8.5/E9.5 partition:
+    Mt[c] = Q1[c] + lam * a[c] * dQ[c] + phi * dQ_late[c]
+followed by the unchanged LS-WOT emission (per-gene 1-D OT of REAL E9.5 donor cells onto Mt, CP10K
+renormalisation, unbiased stochastic count rounding) and K4 binomial thinning. No gene-wise rescaling of
+emitted values (K3) is ever applied.
+
+Harmonisation (Section 3). dQ_late is learned in within-dataset RANK space so that platform depth/capture
+differences (10x vs Drop-seq vs Stereo-seq) cancel:
+  1. For a matched group g (E9.5 cells of a released label  <->  late cells of the lineage counterpart), compute
+     per gene the mean relative abundance mu (mean CP10K) and the detection rate p in each dataset separately.
+  2. Eligible genes: p >= 0.05 in BOTH datasets (and not sex / mitochondrial / ribosomal / haemoglobin /
+     Malat1 -- platform- or ambient-dominated genes).
+  3. Within each dataset, rank log mu across the eligible genes; u_late = rank percentile in the late dataset.
+     The late profile is quantile-normalised onto the E9.5 profile: target log mu = Q_{E9.5}(u_late).
+     lfc_g = target - log mu_E9.5,g. Its mean over genes is 0 by construction (no global depth term).
+  4. Shrinkage toward 0 by detection reliability: w = n_eff / (n_eff + n0), n_eff = min(n1 p1, nL pL).
+  5. Translation into the state's quantile descriptor (12 quantiles + zero fraction) by the multiplicative
+     model of a relative-abundance change r = exp(lfc): nonzero quantiles q -> log1p(r * expm1(q)),
+     zero fraction z -> z ** r (sampling zeros). dQ_late = transformed - Q1.
+External cells and expression vectors never enter a submission: only the per-group gene vector lfc is used.
+"""
+from __future__ import annotations
+import re
+import numpy as np
+import scipy.sparse as sp
+import vemodel
+from data6 import to_log, SEX_GENES
+
+TECH_RE = re.compile(r"^(mt-|Rp[ls]\d|Rplp|Hb[ab]-|Malat1$|Gm\d+$)")
+
+# E9.5 released label -> late (E14.5 Feng 2022 CELLxGENE) counterpart cell types (lineage-true continuations).
+M1_COUNTERPART = {
+    "V-CM": ["regular ventricular cardiac myocyte"], "LV-CM": ["regular ventricular cardiac myocyte"],
+    "OFT/RV-CM": ["regular ventricular cardiac myocyte"], "RV-CM": ["regular ventricular cardiac myocyte"],
+    "AVC-CM": ["regular ventricular cardiac myocyte", "regular atrial cardiac myocyte"],
+    "SV-CM": ["regular atrial cardiac myocyte", "myocyte of sinoatrial node"],
+    "IFT-CM": ["regular atrial cardiac myocyte", "myocyte of sinoatrial node"],
+    "Endocardium": ["endocardial cell", "valve endothelial cell"],
+    "BEC": ["blood vessel endothelial cell", "endothelial cell of artery"],
+    "Endothelium": ["blood vessel endothelial cell", "endothelial cell of artery"],
+    "Proepicardium": ["mesothelial cell of epicardium"], "JCF": ["mesothelial cell of epicardium"],
+}
+CM_LABELS = {"V-CM", "LV-CM", "OFT/RV-CM", "RV-CM", "AVC-CM", "SV-CM", "IFT-CM"}
+# Emergent late states with no E9.5 counterpart (M3): name -> (E9.5 parent labels, late target cell types)
+M3_STATES = {
+    "cushion_mesenchyme": (["Endocardium"], ["valve interstitial cell"]),           # endocardial EMT (AVC/OFT)
+    "EPDC_fibroblast": (["Proepicardium", "JCF"], ["fibroblast of cardiac tissue"]),  # epicardial EMT
+    "mural_SMC": (["Proepicardium", "JCF"], ["vascular associated smooth muscle cell", "pericyte"]),
+}
+
+
+# Dissociation / immediate-early stress genes (van den Brink et al. 2017 Nat Methods 10.1038/nmeth.4437 core set)
+# and pseudogenes: protocol- or annotation-dominated when the late endpoint comes from another lab/platform.
+DISSOC = set("""Fos Fosb Jun Junb Jund Egr1 Egr2 Egr3 Atf3 Ier2 Ier3 Ier5 Nr4a1 Nr4a2 Nr4a3 Zfp36 Zfp36l1 Dusp1 Hspa1a
+Hspa1b Hsph1 Hspa8 Hspb1 Dnajb1 Klf2 Klf4 Klf6 Btg2 Ccn1 Ccn2 Cyr61 Ctgf Socs3 Nfkbia Mt1 Mt2 Gadd45b Gadd45g
+Ppp1r15a Rhob Sgk1 Cebpd Cebpb Maff Csrnp1 Kdm6b Sik1 Fosl2 Klf10 Sertad1 Hspe1 Hspd1 Hspa5 Cxcl1 Ier3""".split())
+PSEUDO_RE = re.compile(r".*-ps\d*$")
+
+
+def technical_mask(genes, cross_platform=False):
+    """True = excluded from M1/M3 learning. cross_platform=True adds dissociation/IEG genes and pseudogenes
+    (used for late endpoints from another lab/platform; the same-platform <= E9.5 proxy uses the base mask)."""
+    g = np.asarray(genes).astype(str)
+    m = np.array([bool(TECH_RE.match(x)) for x in g]) | np.isin(g, SEX_GENES)
+    if cross_platform:
+        m |= np.isin(g, list(DISSOC)) | np.array([bool(PSEUDO_RE.match(x)) for x in g])
+    return m
+
+
+def group_stats(C):
+    """C: counts (cells x genes). Returns mean CP10K, detection rate, n cells."""
+    C = sp.csr_matrix(C)
+    L = np.asarray(C.sum(1)).ravel()
+    N = sp.diags(1e4 / np.maximum(L, 1e-12)) @ C
+    mu = np.asarray(N.mean(0)).ravel()
+    p = np.asarray((C > 0).mean(0)).ravel()
+    return mu, p, C.shape[0]
+
+
+def harmonised_lfc(C1, CL, late_to_panel, G, tech=None, min_det=0.05, n0=20.0, clip=3.0):
+    """Rank-space late-minus-E9.5 log relative-abundance change, expressed in E9.5 (challenge) units.
+    C1: E9.5 group counts (panel genes, G columns). CL: late group counts (late genes). late_to_panel: index
+    into the panel for each late column (-1 = unmapped). Returns lfc (G,) and info."""
+    mu1, p1, n1 = group_stats(C1)
+    muLr, pLr, nL = group_stats(CL)
+    ok = late_to_panel >= 0
+    muL = np.zeros(G); pL = np.zeros(G)
+    muL[late_to_panel[ok]] = muLr[ok]; pL[late_to_panel[ok]] = pLr[ok]
+    mapped = np.zeros(G, bool); mapped[late_to_panel[ok]] = True
+    elig = mapped & (p1 >= min_det) & (pL >= min_det)
+    if tech is not None:
+        elig &= ~tech
+    lfc = np.zeros(G)
+    E = np.where(elig)[0]
+    if len(E) < 50:
+        return lfc, dict(n_elig=int(len(E)), n1=int(n1), nL=int(nL))
+    l1 = np.log(mu1[E]); lL = np.log(muL[E])
+    uL = (np.argsort(np.argsort(lL)) + 0.5) / len(E)
+    tgt = np.quantile(l1, uL)
+    raw = tgt - l1
+    neff = np.minimum(n1 * p1[E], nL * pL[E])
+    w = neff / (neff + n0)
+    lfc[E] = np.clip(raw * w, -clip, clip)
+    from scipy.stats import spearmanr
+    info = dict(n_elig=int(len(E)), n1=int(n1), nL=int(nL), mean_raw=float(raw.mean()), sd_lfc=float(lfc[E].std()),
+                n_abs_gt_1=int((np.abs(lfc) > 1).sum()),
+                rank_rho_mu=float(spearmanr(l1, lL).correlation))
+    return lfc, info
+
+
+def dq_from_lfc(Qc, lfc, nq):
+    """Qc: (nq+1, G) state descriptor (quantiles + zero fraction). Returns dQ_late (nq+1, G)."""
+    r = np.exp(lfc).astype(np.float32)[None, :]
+    Q = Qc[:nq]
+    Qn = np.where(Q > 0, np.log1p(np.expm1(Q) * r), 0.0)
+    z = np.clip(Qc[nq], 0.0, 1.0)
+    zn = np.power(np.clip(z, 1e-12, 1.0), r[0])
+    zn = np.where(z <= 0, 0.0, np.where(z >= 1, 1.0, zn))
+    out = np.empty_like(Qc)
+    out[:nq] = Qn - Q
+    out[nq] = zn - z
+    return out.astype(np.float32)
+
+
+def state_labels(fit, lab1):
+    """Majority released E9.5 label per state (states without E9.5 cells -> '')."""
+    out = []
+    for c in range(fit.K):
+        v = lab1[fit.s1 == c]
+        if len(v) == 0:
+            out.append(""); continue
+        vals, cnt = np.unique(v, return_counts=True)
+        out.append(str(vals[np.argmax(cnt)]))
+    return np.array(out)
+
+
+def build_dq_late(fit, lab1, C1, late_C, late_lab, late_to_panel, counterpart, scope_labels=None, tech=None,
+                  min_state_frac=0.5, n0=20.0):
+    """Per-state dQ_late (K, nq+1, G) float32 (zeros where no counterpart). Groups are released E9.5 labels;
+    a state receives its majority label's lfc if that label covers >= min_state_frac of the state's E9.5 cells."""
+    K, nq, G = fit.K, fit.nq, fit.G
+    st_lab = state_labels(fit, lab1)
+    lfcs, infos = {}, {}
+    for l1, lates in counterpart.items():
+        if scope_labels is not None and l1 not in scope_labels:
+            continue
+        i1 = np.where(lab1 == l1)[0]
+        iL = np.where(np.isin(late_lab, lates))[0]
+        if len(i1) < 30 or len(iL) < 30:
+            continue
+        lfc, info = harmonised_lfc(C1[i1], late_C[iL], late_to_panel, G, tech=tech, n0=n0)
+        lfcs[l1] = lfc; infos[l1] = dict(info, late_types=lates)
+    dQL = np.zeros((K, nq + 1, G), np.float32)
+    applied = {}
+    for c in range(K):
+        l = st_lab[c]
+        if l not in lfcs:
+            continue
+        frac = float((lab1[fit.s1 == c] == l).mean())
+        if frac < min_state_frac:
+            continue
+        dQL[c] = dq_from_lfc(fit.Q1[c], lfcs[l], nq)
+        applied[int(c)] = dict(label=l, frac=round(frac, 3), n=int((fit.s1 == c).sum()))
+    return dQL, lfcs, infos, applied
+
+
+def emit_x(fit, share, lam=1.0, h=1.0, n=5000, seed=7, damp=0.7, extra=None, donor_knn=4):
+    """t1v6.Fit.emit with the v9 additive quantile-descriptor term: Mt = Q1 + lam*a*dQ + extra[c].
+    With extra=None (or all zeros) this is bit-identical to Fit.emit (same RNG draw order)."""
+    import t1v6
+    a_state = t1v6.a_glob(h, damp) * fit.rate
+    plan = vemodel.build_plan(share, fit.avail, fit.ss.centroids_, knn=donor_knn)
+    rng = np.random.default_rng(seed)
+    fr = np.array([p[2] for p in plan]); fr /= fr.sum()
+    cnt = np.floor(fr * n).astype(int)
+    while cnt.sum() < n:
+        cnt[np.argmax(fr * n - cnt)] += 1
+    nq = fit.nq
+    blocks, st_c, st_d, donors = [], [], [], []
+    for (c, d, _), k in zip(plan, cnt):
+        if k == 0:
+            continue
+        pool = np.where(fit.s1 == d)[0]
+        if len(pool) == 0:
+            continue
+        pick = rng.choice(pool, k, replace=True)
+        Mt = fit.Q1[c] + lam * a_state[c] * fit.dQ[c]
+        if extra is not None:
+            Mt = Mt + extra[c]
+        Qt = np.maximum.accumulate(np.maximum(Mt[:nq], 0), axis=0)
+        Zt = np.clip(Mt[nq], 0.0, 1.0)
+        Xd = np.asarray(fit.X1[pick].todense(), dtype=np.float32)
+        Xo = vemodel.ot_transport_block(Xd, fit.Q1[d, :nq], Qt, t1v6.QG, lam=1.0, rng=rng, zt=Zt)
+        Xo = vemodel.renorm_log1p(Xo)
+        Cf = np.expm1(Xo.astype(np.float64)) / 1e4 * fit.L1[pick][:, None]
+        fl = np.floor(Cf)
+        Cr = fl + (rng.random(Cf.shape) < (Cf - fl))
+        Cr = np.where(Cf > 0, np.maximum(Cr, 1.0), 0.0)
+        blocks.append(sp.csr_matrix(Cr))
+        st_c.append(np.full(k, c)); st_d.append(np.full(k, d)); donors.append(pick)
+    M = sp.vstack(blocks).tocsr()
+    meta = dict(state=np.concatenate(st_c), donor_state=np.concatenate(st_d), donor=np.concatenate(donors), plan=plan)
+    L = np.asarray(M.sum(1)).ravel()
+    if (L <= 0).any():
+        M = M.tolil()
+        for i in np.where(L <= 0)[0]:
+            M[i] = fit.C1[meta["donor"][i]]
+        M = M.tocsr()
+    M.eliminate_zeros()
+    return M, meta
+
+
+def seed_emergent(fit, lab1, C1, Cbase, meta, late_C, late_lab, late_to_panel, states, rho, phi_e=0.5,
+                  n_total=5000, seed=0, pool_frac=0.15, tech=None, n0=20.0, table=None, cons=None):
+    """M3. For each emergent state: (1) lfc_e = harmonised change from the E9.5 parent label(s) to the late
+    target type(s); (2) donor pool = parent cells with the highest projection on lfc_e (most advanced along
+    the axis; top pool_frac, >= 60 cells); (3) the pool's own quantile descriptor is displaced by phi_e*dQ_e
+    and real pool cells are transported onto it (per-gene 1-D OT, same emission as LS-WOT); (4) round(rho*n)
+    cells of the BASE emission whose donor carries a parent label are replaced by these cells (all other
+    cells bit-identical). Returns new counts, new meta, report."""
+    import t1v6
+    rng = np.random.default_rng(10_000 + seed)
+    nq = fit.nq; QG = t1v6.QG
+    C = sp.csr_matrix(Cbase).tolil()
+    meta = {k: (v.copy() if isinstance(v, np.ndarray) else v) for k, v in meta.items()}
+    meta.setdefault("emergent", np.array([""] * C.shape[0], dtype=object))
+    rep = {}
+    used = np.zeros(C.shape[0], bool)
+    for name in states:
+        parents, lates = (table or M3_STATES)[name]
+        ip = np.where(np.isin(lab1, parents))[0]
+        iL = np.where(np.isin(late_lab, lates))[0]
+        if cons is not None:
+            lfc = cons(C1[ip], name, lates, WANG_COUNTERPART.get(name)); info = cons.log[name]
+        else:
+            lfc, info = harmonised_lfc(C1[ip], late_C[iL], late_to_panel, fit.G, tech=tech, n0=n0)
+        Xp = fit.X1[ip]
+        sel = np.where(np.abs(lfc) > 0.5)[0]
+        Xs = np.asarray(Xp[:, sel].todense(), np.float64)
+        score = (Xs - Xs.mean(0)) @ lfc[sel]
+        k_pool = max(60, int(pool_frac * len(ip)))
+        pool = ip[np.argsort(-score)[:k_pool]]
+        Xpool = np.asarray(fit.X1[pool].todense(), np.float32)
+        Qp = np.quantile(Xpool, QG, axis=0).astype(np.float32)
+        Zp = (Xpool <= 0).mean(0).astype(np.float32)
+        Qc = np.concatenate([Qp, Zp[None]], 0)
+        if cons is not None:
+            lfc_pool = cons(C1[pool], name + "_pool", lates, WANG_COUNTERPART.get(name)); info_pool = cons.log[name + "_pool"]
+        else:
+            lfc_pool, info_pool = harmonised_lfc(C1[pool], late_C[iL], late_to_panel, fit.G, tech=tech, n0=n0)
+        Mt = Qc + phi_e * dq_from_lfc(Qc, lfc_pool, nq)
+        Qt = np.maximum.accumulate(np.maximum(Mt[:nq], 0), axis=0); Zt = np.clip(Mt[nq], 0, 1)
+        n_e = int(round(rho * n_total))
+        pick = rng.choice(pool, n_e, replace=True)
+        Xd = np.asarray(fit.X1[pick].todense(), np.float32)
+        Xo = vemodel.ot_transport_block(Xd, Qp, Qt, QG, lam=1.0, rng=rng, zt=Zt)
+        Xo = vemodel.renorm_log1p(Xo)
+        Cf = np.expm1(Xo.astype(np.float64)) / 1e4 * fit.L1[pick][:, None]
+        fl = np.floor(Cf); Cr = fl + (rng.random(Cf.shape) < (Cf - fl)); Cr = np.where(Cf > 0, np.maximum(Cr, 1.0), 0.0)
+        # replace cells of the parent label(s) in the base emission
+        cand = np.where(np.isin(lab1[meta["donor"]], parents) & ~used)[0]
+        rep_idx = rng.choice(cand, n_e, replace=False)
+        used[rep_idx] = True
+        for j, i in enumerate(rep_idx):
+            C[i] = sp.csr_matrix(Cr[j:j + 1])
+        meta["donor"][rep_idx] = pick
+   

@@ -1,0 +1,95 @@
+{
+ "utc": "2026-10-30T17:47:38.062312+00:00",
+ "board": "T1:test",
+ "id": "T1-DN",
+ "file": "out_v17/T1_test/T1-DN.h5ad",
+ "sha256_this_run": "f454057edf13894514e834665c57c9c32d57eeaf91391537a7b03a8b831f11bd",
+ "sha256_rerun_in_review": "f454057edf13894514e834665c57c9c32d57eeaf91391537a7b03a8b831f11bd",
+ "frozen_sha256": "f454057edf13894514e834665c57c9c32d57eeaf91391537a7b03a8b831f11bd",
+ "frozen_path": "out_v16/T1_test/T1_lswot_l1_h1_k1_depthneutral.h5ad",
+ "verdict": "bit-identical",
+ "n_obs": 5000,
+ "n_vars": 32285,
+ "genes_sha16": "807549e15be01989",
+ "X": {
+  "dtype": "float32",
+  "finite": true,
+  "min": 0.0,
+  "max": 8.539346694946289,
+  "median_expm1_rowsum": 10000.0
+ },
+ "obs": {
+  "celltype": {
+   "dtype": "category",
+   "n_unique": 23,
+   "examples": [
+    "LV-CM",
+    "pPHM",
+    "Pericardium",
+    "Macrophage",
+    "OFT-CM",
+    "aPHM",
+    "Early VIC",
+    "Epicardium"
+   ]
+  },
+  "donor_index": {
+   "dtype": "int64",
+   "n_unique": 4504,
+   "examples": [
+    "24540",
+    "18285",
+    "19425",
+    "23593",
+    "17449",
+    "21382",
+    "22388",
+    "9206"
+   ]
+  }
+ },
+ "obs_index_examples": [
+  "pred_00000",
+  "pred_00001",
+  "pred_00002"
+ ],
+ "uns": {
+  "t1_build": {
+   "depth_neutral": true,
+   "depth_quantile": 1.0,
+   "depth_ratio": 0.606768953068592,
+   "h": 1.0,
+   "kappa": 1.0,
+   "lam": 1.0,
+   "n_cells": 5000,
+   "seed": 7,
+   "transport": true
+  }
+ },
+ "obsm": {},
+ "var_columns": [],
+ "identifying_text_hits": [],
+ "data_inputs_opened": {
+  "/Users/keerthi/Desktop/Virtual Embryo Challenge/E9.5_RNA.h5ad": true,
+  "/Users/keerthi/Desktop/Virtual Embryo Challenge/agent_run/cache/E9.5_counts.npz": true,
+  "/Users/keerthi/Desktop/Virtual Embryo Challenge/agent_run/cache_v15/counts/E10.5_counts.npz": true,
+  "/Users/keerthi/Desktop/Virtual Embryo Challenge/agent_run/data_p3/E10.5_RNA.h5ad": true,
+  "/Users/keerthi/Desktop/Virtual Embryo Challenge/agent_run/docs_p3/T1__test.genes.txt": true
+ },
+ "all_inputs_in_manifest": true,
+ "harness_code_opened": [],
+ "n_opened_total": 28,
+ "comparison_only_opened_post_build": [
+  "/Users/keerthi/Desktop/Virtual Embryo Challenge/agent_run/runB/FINAL_FILES_frozen_2026-10-30.json"
+ ],
+ "library_config_probes": {
+  "/Users/keerthi/.igraphrc": "python-igraph reads ~/.igraphrc at import (t1v6 -> igraph/leiden); configuration file, not a data input"
+ },
+ "harness_code_imported": [
+  "harness_v17/data6.py",
+  "harness_v17/lanes/__init__.py",
+  "harness_v17/lanes/t1_transport.py",
+  "harness_v17/t1v6.py",
+  "harness_v17/vemodel.py"
+ ]
+}

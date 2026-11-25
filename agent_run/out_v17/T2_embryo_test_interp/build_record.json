@@ -1,0 +1,15 @@
+{
+ "utc": "2026-10-30T17:47:07.670839Z",
+ "board": "T2:embryo:test_interp",
+ "id": "E-RM",
+ "file": "out_v17/T2_embryo_test_interp/E-RM.h5ad",
+ "sha256": "c979f9e8f3074c4c8bda32c0b2dd3ef5d80b5106b970f89b10c3a197835a3c30",
+ "frozen_sha256": "c979f9e8f3074c4c8bda32c0b2dd3ef5d80b5106b970f89b10c3a197835a3c30",
+ "frozen_path": "cache_v15/t2_embryo_runB/E7.75_E-RM_n1000.h5ad",
+ "sha_matches_frozen": true,
+ "n_obs": 1000,
+ "n_vars": 497,
+ "build_seconds": 1.6,
+ "uns": {},
+ "verdict": "bit-identical"
+}

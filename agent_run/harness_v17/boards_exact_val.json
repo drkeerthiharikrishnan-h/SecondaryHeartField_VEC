@@ -1,0 +1,182 @@
+{
+ "T1:val": {
+  "name": "X_T1val",
+  "task": "T1",
+  "reference_path": "/Users/keerthi/Desktop/Virtual Embryo Challenge/E9.5_RNA.h5ad",
+  "target_path": "/Users/keerthi/Desktop/Virtual Embryo Challenge/agent_run/data_p3/E10.5_RNA.h5ad",
+  "panel_genes_path": "/Users/keerthi/Desktop/Virtual Embryo Challenge/agent_run/docs/T1__val.genes.txt",
+  "published_anchors": {
+   "de_score": {
+    "floor": 0.0,
+    "ceiling": 0.8464
+   },
+   "de_direction": {
+    "floor": 0.0,
+    "ceiling": 0.7901
+   },
+   "mmd_u": {
+    "floor": 0.08359,
+    "ceiling": 0.00406
+   },
+   "variogram": {
+    "floor": 0.005219,
+    "ceiling": 0.000158
+   }
+  }
+ },
+ "T2:heart:val_extrap": {
+  "name": "X_Hext",
+  "task": "T2",
+  "reference_path": "/Users/keerthi/Desktop/Virtual Embryo Challenge/agent_run/data_t2/E9.5.h5ad",
+  "target_path": "/Users/keerthi/Desktop/Virtual Embryo Challenge/agent_run/data_p3/E10.5.h5ad",
+  "panel_genes_path": "/Users/keerthi/Desktop/Virtual Embryo Challenge/agent_run/docs/T2__heart__val_extrap.genes.txt",
+  "published_anchors": {
+   "de_score": {
+    "floor": 0.0,
+    "ceiling": 0.942
+   },
+   "de_direction": {
+    "floor": 0.0,
+    "ceiling": 0.9915
+   },
+   "mmd_u": {
+    "floor": 0.02455,
+    "ceiling": 0.00011
+   },
+   "variogram": {
+    "floor": 0.031712,
+    "ceiling": 0.000696
+   },
+   "d2_shape": {
+    "floor": 0.00933,
+    "ceiling": 0.00342
+   },
+   "occupancy_dice": {
+    "floor": 0.7747,
+    "ceiling": 0.9465
+   },
+   "scale_log_ratio": {
+    "floor": -0.268,
+    "ceiling": 0.0074
+   },
+   "neighborhood_mmd": {
+    "floor": 0.07184,
+    "ceiling": 0.0004
+   }
+  },
+  "setting": "heart"
+ },
+ "T2:heart:val_interp": {
+  "name": "X_Hint",
+  "task": "T2",
+  "reference_path": "/Users/keerthi/Desktop/Virtual Embryo Challenge/agent_run/data_t2/E8.25_late.h5ad",
+  "target_path": "/Users/keerthi/Desktop/Virtual Embryo Challenge/agent_run/data_p3/E8.5.h5ad",
+  "panel_genes_path": "/Users/keerthi/Desktop/Virtual Embryo Challenge/agent_run/docs/T2__heart__val_interp.genes.txt",
+  "published_anchors": {
+   "de_score": {
+    "floor": 0.0,
+    "ceiling": 0.8182
+   },
+   "de_direction": {
+    "floor": 0.0,
+    "ceiling": 0.9553
+   },
+   "mmd_u": {
+    "floor": 0.0207,
+    "ceiling": 0.00087
+   },
+   "variogram": {
+    "floor": 0.023828,
+    "ceiling": 0.001021
+   },
+   "d2_shape": {
+    "floor": 0.03079,
+    "ceiling": 0.00412
+   },
+   "occupancy_dice": {
+    "floor": 0.6748,
+    "ceiling": 0.8796
+   },
+   "scale_log_ratio": {
+    "floor": 0.3284,
+    "ceiling": -0.0119
+   },
+   "neighborhood_mmd": {
+    "floor": 0.05728,
+    "ceiling": 0.00432
+   }
+  },
+  "setting": "heart"
+ },
+ "T2:embryo:val_interp": {
+  "name": "X_Eint",
+  "task": "T2",
+  "reference_path": "/Users/keerthi/Desktop/Virtual Embryo Challenge/agent_run/data_t2/E7.25.h5ad",
+  "target_path": "/Users/keerthi/Desktop/Virtual Embryo Challenge/agent_run/cache_v15/stages/E7.5_valpanel498.h5ad",
+  "panel_genes_path": "/Users/keerthi/Desktop/Virtual Embryo Challenge/agent_run/docs/T2__embryo__val_interp.genes.txt",
+  "published_anchors": {
+   "de_score": {
+    "floor": 0.0,
+    "ceiling": 0.8413
+   },
+   "de_direction": {
+    "floor": 0.0,
+    "ceiling": 0.9185
+   },
+   "mmd_u": {
+    "floor": 0.08571,
+    "ceiling": 0.00307
+   },
+   "variogram": {
+    "floor": 0.053533,
+    "ceiling": 0.001264
+   },
+   "d2_shape": {
+    "floor": 0.05306,
+    "ceiling": 0.00268
+   },
+   "occupancy_dice": {
+    "floor": 0.7047,
+    "ceiling": 0.7661
+   },
+   "scale_log_ratio": {
+    "floor": -0.3063,
+    "ceiling": 0.0053
+   },
+   "neighborhood_mmd": {
+    "floor": 0.21105,
+    "ceiling": 0.01128
+   }
+  },
+  "setting": "embryo"
+ },
+ "T3:gata4": {
+  "name": "X_K1",
+  "task": "T3",
+  "reference_path": "/Users/keerthi/Desktop/Virtual Embryo Challenge/agent_run/data_t2/E8.75.h5ad",
+  "target_path": "/Users/keerthi/Desktop/Virtual Embryo Challenge/agent_run/data_p3/E8.75_gata4_ko_2.h5ad",
+  "panel_genes_path": "/Users/keerthi/Desktop/Virtual Embryo Challenge/agent_run/docs/T3__gata4.genes.txt",
+  "published_anchors": {
+   "de_score": {
+    "floor": 0.0,
+    "ceiling": 0.8696
+   },
+   "de_direction": {
+    "floor": 0.0,
+    "ceiling": 0.9247
+   },
+   "severity_slope": {
+    "floor": -6.9078,
+    "ceiling": -0.0088
+   },
+   "mmd_u": {
+    "floor": 0.03141,
+    "ceiling": 0.00039
+   },
+   "variogram": {
+    "floor": 0.032212,
+    "ceiling": 0.000737
+   }
+  }
+ }
+}

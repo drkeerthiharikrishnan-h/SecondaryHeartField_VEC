@@ -1,0 +1,12 @@
+{
+ "E85": "/Users/keerthi/Desktop/Virtual Embryo Challenge/E8.5_RNA.h5ad",
+ "E95": "/Users/keerthi/Desktop/Virtual Embryo Challenge/E9.5_RNA.h5ad",
+ "genes": "/Users/keerthi/Desktop/Virtual Embryo Challenge/agent_run/docs/T1__val.genes.txt",
+ "model_py": "/Users/keerthi/.claude-science/orgs/9d98e4f1-762e-4d86-a6ed-259cee8042d6/artifacts/proj_b3e831ddc2c1/942e016d-1a44-40c4-a04b-dd45a6510365/v7587efc5_model.py",
+ "vemodel_py": "/Users/keerthi/.claude-science/orgs/9d98e4f1-762e-4d86-a6ed-259cee8042d6/artifacts/proj_b3e831ddc2c1/179fce2f-865a-4cc8-81a9-92fb5784de2e/v9a61ccbd_vemodel.py",
+ "sub5646": "/Users/keerthi/.claude-science/orgs/9d98e4f1-762e-4d86-a6ed-259cee8042d6/artifacts/proj_b3e831ddc2c1/d4809dac-c52d-4845-810a-71dc02f4de10/vfccf00fb_submission_E10.5.h5ad",
+ "ext": "/Users/keerthi/.claude-science/orgs/9d98e4f1-762e-4d86-a6ed-259cee8042d6/artifacts/proj_b3e831ddc2c1/403ab752-b2dc-4cca-88ee-92ceef835615/vccb82afd_ext_boards_subset.h5ad",
+ "deSoysa2019_WT_panel.h5ad": "/Users/keerthi/.claude-science/orgs/9d98e4f1-762e-4d86-a6ed-259cee8042d6/artifacts/proj_b3e831ddc2c1/a5e2c274-b999-4267-9374-e40bcf13f160/v90b7c72e_deSoysa2019_WT_panel.h5ad",
+ "feng2022": "/Users/keerthi/.claude-science/orgs/9d98e4f1-762e-4d86-a6ed-259cee8042d6/artifacts/proj_b3e831ddc2c1/21da80cc-26db-4421-a45b-4bfd657d2eaa/v40d1999c_cxg_perinatal_heart_harmonized.h5ad",
+ "wang2026": "/Users/keerthi/.claude-science/orgs/9d98e4f1-762e-4d86-a6ed-259cee8042d6/workspaces/f473811b-6966-49d7-adf6-f113ddba4724/w/ext_raw/wang2026_E145_ctrl_panel.h5ad"
+}

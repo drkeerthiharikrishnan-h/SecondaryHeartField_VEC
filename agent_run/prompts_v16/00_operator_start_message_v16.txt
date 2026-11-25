@@ -1,0 +1,1 @@
+Read /Users/keerthi/Desktop/Virtual Embryo Challenge/agent_run/prompts_v16/virtual_embryo_prompt_v16.md and run_config_v16.yaml, then execute the run end to end. Nobody will answer; log everything live.

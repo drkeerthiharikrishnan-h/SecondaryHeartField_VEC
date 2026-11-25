@@ -1,0 +1,39 @@
+{
+ "pred_sha256": "1a98c484f180a1f3580308e9969cadd1416be08125bebf5a3cb47dbb27cc609f",
+ "pred_path": "/Users/keerthi/Desktop/Virtual Embryo Challenge/agent_run/submissions/R1_08.h5ad",
+ "board": "X_T1val-93aa2f81",
+ "seed": 2,
+ "task": "T1",
+ "veckit_commit": "46d41e63f42a9aab815db20b742feeccd249cb17",
+ "full_panel": false,
+ "emulation": {
+  "board": "X_T1val-93aa2f81",
+  "seed": 2,
+  "task": "T1",
+  "n_genes": 32285,
+  "n_ref": 1706,
+  "n_truth_half": 1249,
+  "n_ceiling_half": 1249,
+  "ref_idx_sha": "9dd48955de29",
+  "truth_idx_sha": "9943c9d0411e"
+ },
+ "raw": {
+  "de_score": -0.1154,
+  "de_direction": 0.2187,
+  "mmd_u": 0.054,
+  "variogram": 0.00348,
+  "energy_distance": 1.86593,
+  "pb_rel_err": 0.2138,
+  "library_size_ratio": 1.0,
+  "variance_ratio": 0.842,
+  "pseudobulk_pearson": 0.9749,
+  "_de_raw": 0.3256,
+  "_de_chance": 0.3953,
+  "_n_up": 74,
+  "_n_dn": 399,
+  "n_pred_cells": 5000,
+  "n_truth_half": 1249,
+  "n_ref": 1706
+ },
+ "wall_s": 2.9
+}

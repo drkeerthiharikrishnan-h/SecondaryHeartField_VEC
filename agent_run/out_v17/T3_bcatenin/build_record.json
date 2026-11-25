@@ -1,0 +1,25 @@
+{
+ "utc": "2026-10-30T17:47:06.439448Z",
+ "board": "T3:bcatenin",
+ "id": "K-2B",
+ "file": "out_v17/T3_bcatenin/K-2B.h5ad",
+ "sha256": "c9fa65c5fe12f53f1fbb07ef400c051c736c11a667f7385c1ad85aa2e169e0a9",
+ "frozen_sha256": "c9fa65c5fe12f53f1fbb07ef400c051c736c11a667f7385c1ad85aa2e169e0a9",
+ "frozen_path": "cache_v15/t3_runB/T3_split_mean_50pct_m3.h5ad",
+ "sha_matches_frozen": true,
+ "n_obs": 7000,
+ "n_vars": 500,
+ "build_seconds": 0.4,
+ "uns": {
+  "t3_build": {
+   "m": 3.0,
+   "frac": 0.5,
+   "n_cells": 7000,
+   "seed": 0,
+   "scope": "all",
+   "n_shifted": 3448,
+   "lineage_resolved": true
+  }
+ },
+ "verdict": "bit-identical"
+}

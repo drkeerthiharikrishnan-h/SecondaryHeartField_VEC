@@ -1,0 +1,81 @@
+{
+ "utc": "2026-10-30T17:47:07.676533+00:00",
+ "board": "T2:embryo:test_interp",
+ "id": "E-RM",
+ "file": "out_v17/T2_embryo_test_interp/E-RM.h5ad",
+ "sha256_this_run": "c979f9e8f3074c4c8bda32c0b2dd3ef5d80b5106b970f89b10c3a197835a3c30",
+ "sha256_rerun_in_review": "c979f9e8f3074c4c8bda32c0b2dd3ef5d80b5106b970f89b10c3a197835a3c30",
+ "frozen_sha256": "c979f9e8f3074c4c8bda32c0b2dd3ef5d80b5106b970f89b10c3a197835a3c30",
+ "frozen_path": "cache_v15/t2_embryo_runB/E7.75_E-RM_n1000.h5ad",
+ "verdict": "bit-identical",
+ "n_obs": 1000,
+ "n_vars": 497,
+ "genes_sha16": "68d63317ac18edac",
+ "X": {
+  "dtype": "float32",
+  "finite": true,
+  "min": 0.0,
+  "max": 8.320783615112305,
+  "median_expm1_rowsum": 6049.31884765625
+ },
+ "obs": {
+  "celltype": {
+   "dtype": "category",
+   "n_unique": 33,
+   "examples": [
+    "EXE-Endoderm",
+    "HEM-Endoth",
+    "ExEM-2",
+    "EXE-Endothlium",
+    "p-EXEM",
+    "ExEM-1",
+    "Allantois",
+    "Allantois Endothelium"
+   ]
+  }
+ },
+ "obs_index_examples": [
+  "c0",
+  "c1",
+  "c2"
+ ],
+ "uns": {},
+ "obsm": {
+  "spatial_3D": {
+   "shape": [
+    1000,
+    3
+   ],
+   "finite": true,
+   "min": [
+    -355.3258056640625,
+    -311.5025634765625,
+    -190.51876831054688
+   ],
+   "max": [
+    317.85284423828125,
+    339.1788330078125,
+    213.76419067382812
+   ]
+  }
+ },
+ "var_columns": [],
+ "identifying_text_hits": [],
+ "data_inputs_opened": {
+  "/Users/keerthi/Desktop/Virtual Embryo Challenge/agent_run/data_p3/E7.5.h5ad": true,
+  "/Users/keerthi/Desktop/Virtual Embryo Challenge/agent_run/data_t2/E8.0.h5ad": true,
+  "/Users/keerthi/Desktop/Virtual Embryo Challenge/agent_run/docs_p3/T2__embryo__test_interp.genes.txt": true
+ },
+ "all_inputs_in_manifest": true,
+ "harness_code_opened": [],
+ "n_opened_total": 27,
+ "comparison_only_opened_post_build": [
+  "/Users/keerthi/Desktop/Virtual Embryo Challenge/agent_run/runB/FINAL_FILES_frozen_2026-10-30.json"
+ ],
+ "harness_code_imported": [
+  "harness_v17/lanes/__init__.py",
+  "harness_v17/lanes/t2_embryo.py",
+  "harness_v17/veckit_pin/common/__init__.py",
+  "harness_v17/veckit_pin/common/shape_metrics.py"
+ ]
+}

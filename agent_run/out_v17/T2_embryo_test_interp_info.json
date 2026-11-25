@@ -1,0 +1,33 @@
+{
+ "mode": "realmix",
+ "n_vox_S": 164,
+ "n_from_primary": 523,
+ "n_from_other": 477,
+ "n_centre_fallback": 0,
+ "flip_dice_vs_primary": [
+  0.7323232323232324
+ ],
+ "t_occ": 0.4,
+ "n_half": 1000,
+ "cell_mix": [
+  0.5,
+  0.5
+ ],
+ "n_cells": 1000,
+ "rms_lo": 200.1391556899032,
+ "rms_hi": 326.56171232973924,
+ "rms_target": 255.65168762658914,
+ "t_frac": 0.5,
+ "coords": "hi",
+ "mix_weights": [
+  0.8,
+  0.2
+ ],
+ "w_expr": 0.5,
+ "seed": 0,
+ "lo": "/Users/keerthi/Desktop/Virtual Embryo Challenge/agent_run/data_p3/E7.5.h5ad",
+ "hi": "/Users/keerthi/Desktop/Virtual Embryo Challenge/agent_run/data_t2/E8.0.h5ad",
+ "xy_target": null,
+ "sd_xy_lo": 151.95555593726831,
+ "sd_xy_hi": 303.1099199946568
+}

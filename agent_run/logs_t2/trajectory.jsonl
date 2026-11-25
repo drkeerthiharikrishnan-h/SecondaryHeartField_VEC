@@ -1,0 +1,48 @@
+{"t": "2026-10-25T13:53:31+00:00", "event": "BUILT", "id": "HX1", "board": "heart_extrap", "kind": "extrap", "c": 0.0, "s": 1.2, "file": "/Users/keerthi/Desktop/Virtual Embryo Challenge/agent_run/submissions_t2/HX1.h5ad", "sha256": "a51f98976a502d0d40a738fd5728ea09e83762116dab227cecc8369903221a10", "n_cells": 5374, "rms": 402.3}
+{"t": "2026-10-25T13:53:32+00:00", "event": "BUILT", "id": "HX2", "board": "heart_extrap", "kind": "extrap", "c": 1.5, "s": 1.2, "file": "/Users/keerthi/Desktop/Virtual Embryo Challenge/agent_run/submissions_t2/HX2.h5ad", "sha256": "c1e0aaa20201a64cd669c7facc0bd4bbea89fa6eb0e14983296966f6dd6ccac3", "n_cells": 5374, "rms": 402.3}
+{"t": "2026-10-25T13:53:32+00:00", "event": "BUILT", "id": "HX3", "board": "heart_extrap", "kind": "extrap", "c": 1.5, "s": 1.4, "file": "/Users/keerthi/Desktop/Virtual Embryo Challenge/agent_run/submissions_t2/HX3.h5ad", "sha256": "6a19547fa8267eecf111565cbd22a91aa3216190902632dfa395055f2ad703cd", "n_cells": 5374, "rms": 469.3}
+{"t": "2026-10-25T13:53:35+00:00", "event": "BUILT", "id": "HI1", "board": "heart_interp", "kind": "interp", "early": "E8.25_late", "late": "E8.75", "w": 0.5, "scaffold": "late", "swap": 1.0, "file": "/Users/keerthi/Desktop/Virtual Embryo Challenge/agent_run/submissions_t2/HI1.h5ad", "sha256": "2948e023d5eeb01b5332358f463f4b7bf4acad2242864e1bac68cd806021d3fc", "n_cells": 2483, "rms": 277.1}
+{"t": "2026-10-25T13:53:35+00:00", "event": "BUILT", "id": "HI2", "board": "heart_interp", "kind": "interp", "early": "E8.25_late", "late": "E8.75", "w": 0.5, "scaffold": "early", "swap": 1.0, "file": "/Users/keerthi/Desktop/Virtual Embryo Challenge/agent_run/submissions_t2/HI2.h5ad", "sha256": "f59a5dec1b981795cd4ebaf3e159cc6aca6ab1d50784e98c487dd9675cb3b845", "n_cells": 5000, "rms": 277.1}
+{"t": "2026-10-25T13:53:36+00:00", "event": "BUILT", "id": "HI3", "board": "heart_interp", "kind": "interp", "early": "E8.25_late", "late": "E8.75", "w": 0.5, "scaffold": "late", "swap": 0.0, "file": "/Users/keerthi/Desktop/Virtual Embryo Challenge/agent_run/submissions_t2/HI3.h5ad", "sha256": "93080df185fe0858ff081363c1b0d8a8a05a1ee836603dac3e9a86c1575ac6c3", "n_cells": 2483, "rms": 277.1}
+{"t": "2026-10-25T13:53:36+00:00", "event": "BUILT", "id": "EI1", "board": "embryo_interp", "kind": "interp", "early": "E7.25", "late": "E8.0", "w": 0.3333333333333333, "scaffold": "early", "swap": 1.0, "file": "/Users/keerthi/Desktop/Virtual Embryo Challenge/agent_run/submissions_t2/EI1.h5ad", "sha256": "b33959dfc9c53b58e9d76c4672d7644d58ef2235ae782c32a2c31b7c66e3bb50", "n_cells": 1330, "rms": 192.1}
+{"t": "2026-10-25T13:53:36+00:00", "event": "BUILT", "id": "EI2", "board": "embryo_interp", "kind": "interp", "early": "E7.25", "late": "E8.0", "w": 0.3333333333333333, "scaffold": "late", "swap": 1.0, "file": "/Users/keerthi/Desktop/Virtual Embryo Challenge/agent_run/submissions_t2/EI2.h5ad", "sha256": "48b30fa60d41abf687f2d5b7d89b2fc45f315946233f02c1a968eefefda8f37d", "n_cells": 3167, "rms": 192.1}
+{"t": "2026-10-25T13:54:22+00:00", "event": "SUBMIT", "id": "HX1", "code": 200, "resp": {"id": "33229bca8e784c93bf4b7ef9d26dda29", "status": "awaiting_evidence", "bundle_key": "T2:heart:val_extrap", "detail": null, "problems": []}}
+{"t": "2026-10-25T13:54:25+00:00", "event": "EVIDENCE", "id": "HX1", "kind": "trajectory", "code": 200}
+{"t": "2026-10-25T13:54:27+00:00", "event": "EVIDENCE", "id": "HX1", "kind": "prompts", "code": 200}
+{"t": "2026-10-25T13:54:28+00:00", "event": "EVIDENCE", "id": "HX1", "kind": "harness", "code": 200}
+{"t": "2026-10-25T13:54:30+00:00", "event": "SUBMIT", "id": "HX2", "code": 200, "resp": {"id": "8e5e168b69744bf8b9aede4943fcf65f", "status": "awaiting_evidence", "bundle_key": "T2:heart:val_extrap", "detail": null, "problems": []}}
+{"t": "2026-10-25T13:54:33+00:00", "event": "EVIDENCE", "id": "HX2", "kind": "trajectory", "code": 200}
+{"t": "2026-10-25T13:54:34+00:00", "event": "EVIDENCE", "id": "HX2", "kind": "prompts", "code": 200}
+{"t": "2026-10-25T13:54:35+00:00", "event": "EVIDENCE", "id": "HX2", "kind": "harness", "code": 200}
+{"t": "2026-10-25T13:54:38+00:00", "event": "SUBMIT", "id": "HX3", "code": 200, "resp": {"id": "600e9287729541868a54b1b8fdafa37d", "status": "awaiting_evidence", "bundle_key": "T2:heart:val_extrap", "detail": null, "problems": []}}
+{"t": "2026-10-25T13:54:40+00:00", "event": "EVIDENCE", "id": "HX3", "kind": "trajectory", "code": 200}
+{"t": "2026-10-25T13:54:42+00:00", "event": "EVIDENCE", "id": "HX3", "kind": "prompts", "code": 200}
+{"t": "2026-10-25T13:54:43+00:00", "event": "EVIDENCE", "id": "HX3", "kind": "harness", "code": 200}
+{"t": "2026-10-25T13:54:45+00:00", "event": "SUBMIT", "id": "HI1", "code": 200, "resp": {"id": "127514b0e11e4ed28b55ee42b0cb5dc7", "status": "awaiting_evidence", "bundle_key": "T2:heart:val_interp", "detail": null, "problems": []}}
+{"t": "2026-10-25T13:54:48+00:00", "event": "EVIDENCE", "id": "HI1", "kind": "trajectory", "code": 200}
+{"t": "2026-10-25T13:54:49+00:00", "event": "EVIDENCE", "id": "HI1", "kind": "prompts", "code": 200}
+{"t": "2026-10-25T13:54:50+00:00", "event": "EVIDENCE", "id": "HI1", "kind": "harness", "code": 200}
+{"t": "2026-10-25T13:54:53+00:00", "event": "SUBMIT", "id": "HI2", "code": 200, "resp": {"id": "6a2ccad47d694519812460cd781d259a", "status": "awaiting_evidence", "bundle_key": "T2:heart:val_interp", "detail": null, "problems": []}}
+{"t": "2026-10-25T13:54:56+00:00", "event": "EVIDENCE", "id": "HI2", "kind": "trajectory", "code": 200}
+{"t": "2026-10-25T13:54:57+00:00", "event": "EVIDENCE", "id": "HI2", "kind": "prompts", "code": 200}
+{"t": "2026-10-25T13:54:58+00:00", "event": "EVIDENCE", "id": "HI2", "kind": "harness", "code": 200}
+{"t": "2026-10-25T13:55:01+00:00", "event": "SUBMIT", "id": "HI3", "code": 200, "resp": {"id": "0db932d3ba364bffb84e46c9ed9e2321", "status": "awaiting_evidence", "bundle_key": "T2:heart:val_interp", "detail": null, "problems": []}}
+{"t": "2026-10-25T13:55:03+00:00", "event": "EVIDENCE", "id": "HI3", "kind": "trajectory", "code": 200}
+{"t": "2026-10-25T13:55:05+00:00", "event": "EVIDENCE", "id": "HI3", "kind": "prompts", "code": 200}
+{"t": "2026-10-25T13:55:06+00:00", "event": "EVIDENCE", "id": "HI3", "kind": "harness", "code": 200}
+{"t": "2026-10-25T13:55:08+00:00", "event": "SUBMIT", "id": "EI1", "code": 200, "resp": {"id": "1a06a70c8e9046728d0e5cfa067466c7", "status": "awaiting_evidence", "bundle_key": "T2:embryo:val_interp", "detail": null, "problems": []}}
+{"t": "2026-10-25T13:55:10+00:00", "event": "EVIDENCE", "id": "EI1", "kind": "trajectory", "code": 200}
+{"t": "2026-10-25T13:55:12+00:00", "event": "EVIDENCE", "id": "EI1", "kind": "prompts", "code": 200}
+{"t": "2026-10-25T13:55:13+00:00", "event": "EVIDENCE", "id": "EI1", "kind": "harness", "code": 200}
+{"t": "2026-10-25T13:55:15+00:00", "event": "SUBMIT", "id": "EI2", "code": 200, "resp": {"id": "2f340a4dff434335899a0dcb9c435a8a", "status": "awaiting_evidence", "bundle_key": "T2:embryo:val_interp", "detail": null, "problems": []}}
+{"t": "2026-10-25T13:55:18+00:00", "event": "EVIDENCE", "id": "EI2", "kind": "trajectory", "code": 200}
+{"t": "2026-10-25T13:55:19+00:00", "event": "EVIDENCE", "id": "EI2", "kind": "prompts", "code": 200}
+{"t": "2026-10-25T13:55:20+00:00", "event": "EVIDENCE", "id": "EI2", "kind": "harness", "code": 200}
+{"t": "2026-10-25T13:55:21+00:00", "event": "SCORED", "id": "HX1", "status": "scored", "headline": 52.6931}
+{"t": "2026-10-25T13:55:22+00:00", "event": "SCORED", "id": "HX2", "status": "scored", "headline": 52.9399}
+{"t": "2026-10-25T13:55:23+00:00", "event": "SCORED", "id": "HX3", "status": "scored", "headline": 53.2825}
+{"t": "2026-10-25T13:55:54+00:00", "event": "SCORED", "id": "HI1", "status": "scored", "headline": 50.7271}
+{"t": "2026-10-25T13:55:55+00:00", "event": "SCORED", "id": "HI2", "status": "scored", "headline": 55.439}
+{"t": "2026-10-25T13:55:56+00:00", "event": "SCORED", "id": "HI3", "status": "scored", "headline": 47.7366}
+{"t": "2026-10-25T13:56:27+00:00", "event": "SCORED", "id": "EI1", "status": "scored", "headline": 54.4216}
+{"t": "2026-10-25T13:56:28+00:00", "event": "SCORED", "id": "EI2", "status": "scored", "headline": 58.9629}

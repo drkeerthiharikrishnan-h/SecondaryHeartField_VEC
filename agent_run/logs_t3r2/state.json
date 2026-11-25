@@ -1,0 +1,107 @@
+{
+ "round": 1,
+ "candidates": [
+  {
+   "id": "G9",
+   "set": "covar",
+   "mag": 1.0,
+   "k": 50,
+   "sign": -1,
+   "board": "gata4",
+   "file": "/Users/keerthi/Desktop/Virtual Embryo Challenge/agent_run/submissions_t3r2/G9.h5ad",
+   "sha256": "8cca1b0a1b4673beb87002af156198c92d73f64258a7fb5dbcc31e9404f79b62",
+   "n_cells": 2483,
+   "status": "built"
+  },
+  {
+   "id": "G10",
+   "set": "covar",
+   "mag": 0.5,
+   "k": 50,
+   "sign": -1,
+   "board": "gata4",
+   "file": "/Users/keerthi/Desktop/Virtual Embryo Challenge/agent_run/submissions_t3r2/G10.h5ad",
+   "sha256": "a9af28bd97e7ecf1610d5091e544650864146644f302831a4f6720aae4d7480c",
+   "n_cells": 2483,
+   "status": "built"
+  },
+  {
+   "id": "G11",
+   "set": "covar",
+   "mag": 2.0,
+   "k": 50,
+   "sign": -1,
+   "board": "gata4",
+   "file": "/Users/keerthi/Desktop/Virtual Embryo Challenge/agent_run/submissions_t3r2/G11.h5ad",
+   "sha256": "0cbc726ee40087079a77cccbc1298edba075bc32c0f8c997b15a1b1b0b5bb973",
+   "n_cells": 2483,
+   "status": "built"
+  },
+  {
+   "id": "G12",
+   "set": "covar",
+   "mag": 1.0,
+   "k": 100,
+   "sign": -1,
+   "board": "gata4",
+   "file": "/Users/keerthi/Desktop/Virtual Embryo Challenge/agent_run/submissions_t3r2/G12.h5ad",
+   "sha256": "5faf09045a32ee16f1d012a8cc6352f64be5093da02e0ff18736ee4fdd2c0915",
+   "n_cells": 2483,
+   "status": "built"
+  },
+  {
+   "id": "G13",
+   "set": "covar",
+   "mag": 1.0,
+   "k": 25,
+   "sign": -1,
+   "board": "gata4",
+   "file": "/Users/keerthi/Desktop/Virtual Embryo Challenge/agent_run/submissions_t3r2/G13.h5ad",
+   "sha256": "6fc293ed6b53caeb74d8952b7b1341ed8b5cc6865ee88c883494640604c24256",
+   "n_cells": 2483,
+   "status": "built"
+  },
+  {
+   "id": "G14",
+   "set": "lineage",
+   "mag": 1.0,
+   "k": 50,
+   "sign": -1,
+   "board": "gata4",
+   "file": "/Users/keerthi/Desktop/Virtual Embryo Challenge/agent_run/submissions_t3r2/G14.h5ad",
+   "sha256": "86bda644d6499ecf939560096bca32b8147aaa84b8bf2197dd4534aa101b8aca",
+   "n_cells": 2483,
+   "status": "built"
+  },
+  {
+   "id": "G15",
+   "set": "covar",
+   "mag": 1.0,
+   "k": 50,
+   "sign": -1,
+   "gata6": false,
+   "board": "gata4",
+   "file": "/Users/keerthi/Desktop/Virtual Embryo Challenge/agent_run/submissions_t3r2/G15.h5ad",
+   "sha256": "ddd96816f6008baa368848bd815a53af83fa2b914b9bafe23c32c5cd0ec42954",
+   "n_cells": 2483,
+   "status": "built"
+  },
+  {
+   "id": "G16",
+   "set": "none",
+   "mag": 0.0,
+   "k": 0,
+   "gata4_level": 0.3,
+   "board": "gata4",
+   "file": "/Users/keerthi/Desktop/Virtual Embryo Challenge/agent_run/submissions_t3r2/G16.h5ad",
+   "sha256": "55096439704634b13731a1b86a0de92d710ef57400b5a32246d37de59d996e3a",
+   "n_cells": 2483,
+   "status": "built"
+  }
+ ],
+ "template": {
+  "frac_moved": 0.2092,
+  "q50": 0.4979475736618042,
+  "q90": 1.269199252128601
+ }
+}

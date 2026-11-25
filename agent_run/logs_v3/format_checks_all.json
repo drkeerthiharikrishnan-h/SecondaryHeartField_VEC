@@ -1,0 +1,242 @@
+{
+ "submissions_v3/R1_01.h5ad": {
+  "format_only": true,
+  "ok": true,
+  "task": "T1",
+  "bundle_key": "T1:val",
+  "bytes": 119958765,
+  "sha256": "70ef013eeae3dfd20679284665048d39dcfbaedeee431a70aabcb6158642ba6a",
+  "problems": [],
+  "note": "Format only \u2014 nothing was scored and no official attempt was used. Structural checks the scorer would apply are not all reproducible here; a clean result is not a guarantee."
+ },
+ "submissions_v3/R1_02.h5ad": {
+  "format_only": true,
+  "ok": true,
+  "task": "T1",
+  "bundle_key": "T1:val",
+  "bytes": 120024301,
+  "sha256": "6c21ffac532087b4cc1a40af1fdd5128fe384b06eaa6513996d25e72a94ea44a",
+  "problems": [],
+  "note": "Format only \u2014 nothing was scored and no official attempt was used. Structural checks the scorer would apply are not all reproducible here; a clean result is not a guarantee."
+ },
+ "submissions_v3/R1_03.h5ad": {
+  "format_only": true,
+  "ok": true,
+  "task": "T1",
+  "bundle_key": "T1:val",
+  "bytes": 119942381,
+  "sha256": "164b9d6540c5e9ce3731ea815ff43774a31cb0b48e9fdfef016784a7925c206c",
+  "problems": [],
+  "note": "Format only \u2014 nothing was scored and no official attempt was used. Structural checks the scorer would apply are not all reproducible here; a clean result is not a guarantee."
+ },
+ "submissions_v3/R1_04.h5ad": {
+  "format_only": true,
+  "ok": true,
+  "task": "T1",
+  "bundle_key": "T1:val",
+  "bytes": 116148413,
+  "sha256": "af813755b00519929243b10d3e0aad04a82cc72eba7a235e9d2fdcd4922f7dab",
+  "problems": [],
+  "note": "Format only \u2014 nothing was scored and no official attempt was used. Structural checks the scorer would apply are not all reproducible here; a clean result is not a guarantee."
+ },
+ "submissions_v3/R1_05.h5ad": {
+  "format_only": true,
+  "ok": true,
+  "task": "T1",
+  "bundle_key": "T1:val",
+  "bytes": 110933853,
+  "sha256": "18d700c61a0f05546146dc035e8e6e03e967871bc13d5282aaa3a0eddca32e0b",
+  "problems": [],
+  "note": "Format only \u2014 nothing was scored and no official attempt was used. Structural checks the scorer would apply are not all reproducible here; a clean result is not a guarantee."
+ },
+ "submissions_v3/R1_06.h5ad": {
+  "format_only": true,
+  "ok": true,
+  "task": "T1",
+  "bundle_key": "T1:val",
+  "bytes": 122070509,
+  "sha256": "070b69c3aa7f3c29f6d15f124ea264b411d403fbc4446307022c434eb690822d",
+  "problems": [],
+  "note": "Format only \u2014 nothing was scored and no official attempt was used. Structural checks the scorer would apply are not all reproducible here; a clean result is not a guarantee."
+ },
+ "submissions_v3/R1_07.h5ad": {
+  "format_only": true,
+  "ok": true,
+  "task": "T1",
+  "bundle_key": "T1:val",
+  "bytes": 118623469,
+  "sha256": "e3f18c736c5235b3a0b459258deee6390c0ef8ef02912c0a4a2c683667be064e",
+  "problems": [],
+  "note": "Format only \u2014 nothing was scored and no official attempt was used. Structural checks the scorer would apply are not all reproducible here; a clean result is not a guarantee."
+ },
+ "submissions_v3/R1_08.h5ad": {
+  "format_only": true,
+  "ok": true,
+  "task": "T1",
+  "bundle_key": "T1:val",
+  "bytes": 105008365,
+  "sha256": "4b94e42fa0cf0dcf6987acf082ed8ae6c9c7b9f064b03da11cfae14ea86eba23",
+  "problems": [],
+  "note": "Format only \u2014 nothing was scored and no official attempt was used. Structural checks the scorer would apply are not all reproducible here; a clean result is not a guarantee."
+ },
+ "submissions_t2v2/EI3.h5ad": {
+  "format_only": true,
+  "ok": true,
+  "task": "T2",
+  "bundle_key": "T2:embryo:val_interp",
+  "bytes": 323196,
+  "sha256": "7d45f77e8e1e091bace4b5e08a9237e11371553c8a9e1847cc5cb037043150e5",
+  "problems": [],
+  "note": "Format only \u2014 nothing was scored and no official attempt was used. Structural checks the scorer would apply are not all reproducible here; a clean result is not a guarantee."
+ },
+ "submissions_t2v2/EI4.h5ad": {
+  "format_only": true,
+  "ok": true,
+  "task": "T2",
+  "bundle_key": "T2:embryo:val_interp",
+  "bytes": 324220,
+  "sha256": "7e9c1cb08be2d20f69e82465876c153abbd135cdb31a8943d77f29dca7bc4861",
+  "problems": [],
+  "note": "Format only \u2014 nothing was scored and no official attempt was used. Structural checks the scorer would apply are not all reproducible here; a clean result is not a guarantee."
+ },
+ "submissions_t2v2/HI4.h5ad": {
+  "format_only": true,
+  "ok": true,
+  "task": "T2",
+  "bundle_key": "T2:heart:val_interp",
+  "bytes": 2882664,
+  "sha256": "80217f393cd99f7c6b44a7e7bb4895e7b6f57feb9d8692f670032cba07b2d616",
+  "problems": [],
+  "note": "Format only \u2014 nothing was scored and no official attempt was used. Structural checks the scorer would apply are not all reproducible here; a clean result is not a guarantee."
+ },
+ "submissions_t2v2/HI5.h5ad": {
+  "format_only": true,
+  "ok": true,
+  "task": "T2",
+  "bundle_key": "T2:heart:val_interp",
+  "bytes": 2804328,
+  "sha256": "0ca73479ed3fc5b517a2ae46aaf19fdd1cc8d876bb54d7991273b8ea2ab5b0e1",
+  "problems": [],
+  "note": "Format only \u2014 nothing was scored and no official attempt was used. Structural checks the scorer would apply are not all reproducible here; a clean result is not a guarantee."
+ },
+ "submissions_t2v2/HI6.h5ad": {
+  "format_only": true,
+  "ok": true,
+  "task": "T2",
+  "bundle_key": "T2:heart:val_interp",
+  "bytes": 2775144,
+  "sha256": "40772a8bcd326457bec0c5493fd574a176f472f43cd5f48ba9c7565ee7db6559",
+  "problems": [],
+  "note": "Format only \u2014 nothing was scored and no official attempt was used. Structural checks the scorer would apply are not all reproducible here; a clean result is not a guarantee."
+ },
+ "submissions_t2v2/HX4.h5ad": {
+  "format_only": true,
+  "ok": true,
+  "task": "T2",
+  "bundle_key": "T2:heart:val_extrap",
+  "bytes": 1909918,
+  "sha256": "e01dec51fd99e2a5a0737aee9b6103e63eb60e81a6da2b9c0db97d9a4a630a15",
+  "problems": [],
+  "note": "Format only \u2014 nothing was scored and no official attempt was used. Structural checks the scorer would apply are not all reproducible here; a clean result is not a guarantee."
+ },
+ "submissions_t2v2/HX5.h5ad": {
+  "format_only": true,
+  "ok": true,
+  "task": "T2",
+  "bundle_key": "T2:heart:val_extrap",
+  "bytes": 1875102,
+  "sha256": "9e4521badd8d9ac8f1472da1d1b7cc07b0795a02ba7404c60506449be8256dd6",
+  "problems": [],
+  "note": "Format only \u2014 nothing was scored and no official attempt was used. Structural checks the scorer would apply are not all reproducible here; a clean result is not a guarantee."
+ },
+ "submissions_t2v2/HX6.h5ad": {
+  "format_only": true,
+  "ok": true,
+  "task": "T2",
+  "bundle_key": "T2:heart:val_extrap",
+  "bytes": 2010782,
+  "sha256": "4db3c477a892d0b98e67c03c814da3606edb32f68077f61e9554de1473eafb7e",
+  "problems": [],
+  "note": "Format only \u2014 nothing was scored and no official attempt was used. Structural checks the scorer would apply are not all reproducible here; a clean result is not a guarantee."
+ },
+ "submissions_t3/G1.h5ad": {
+  "format_only": true,
+  "ok": true,
+  "task": "T3",
+  "bundle_key": "T3:gata4",
+  "bytes": 1164271,
+  "sha256": "b93051e71aeada0882fb5329b8e736adbf9d9c0695fc34ebb409829dad008190",
+  "problems": [],
+  "note": "Format only \u2014 nothing was scored and no official attempt was used. Structural checks the scorer would apply are not all reproducible here; a clean result is not a guarantee."
+ },
+ "submissions_t3/G2.h5ad": {
+  "format_only": true,
+  "ok": true,
+  "task": "T3",
+  "bundle_key": "T3:gata4",
+  "bytes": 1187823,
+  "sha256": "91670c1dd9d088df28d1e28b4f6c82388b94c2d5760358e06b2dc85c5fbe49a4",
+  "problems": [],
+  "note": "Format only \u2014 nothing was scored and no official attempt was used. Structural checks the scorer would apply are not all reproducible here; a clean result is not a guarantee."
+ },
+ "submissions_t3/G3.h5ad": {
+  "format_only": true,
+  "ok": true,
+  "task": "T3",
+  "bundle_key": "T3:gata4",
+  "bytes": 1124335,
+  "sha256": "26db72c1186bd6bba03ff9c94dfd13719aa9525162e75de4392d2dbd3ed50a88",
+  "problems": [],
+  "note": "Format only \u2014 nothing was scored and no official attempt was used. Structural checks the scorer would apply are not all reproducible here; a clean result is not a guarantee."
+ },
+ "submissions_t3/G4.h5ad": {
+  "format_only": true,
+  "ok": true,
+  "task": "T3",
+  "bundle_key": "T3:gata4",
+  "bytes": 1183215,
+  "sha256": "26aac5b369e91667fb9d24d436cb2a7c68cfdac3e3eab0a328d4f979ee2bd56f",
+  "problems": [],
+  "note": "Format only \u2014 nothing was scored and no official attempt was used. Structural checks the scorer would apply are not all reproducible here; a clean result is not a guarantee."
+ },
+ "submissions_t3/G5.h5ad": {
+  "format_only": true,
+  "ok": true,
+  "task": "T3",
+  "bundle_key": "T3:gata4",
+  "bytes": 1189615,
+  "sha256": "aa9ea3ad8d393c527dc6f83069fa7dc93f013fdb499cc80cf115d92477e024a8",
+  "problems": [],
+  "note": "Format only \u2014 nothing was scored and no official attempt was used. Structural checks the scorer would apply are not all reproducible here; a clean result is not a guarantee."
+ },
+ "submissions_t3/G6.h5ad": {
+  "format_only": true,
+  "ok": true,
+  "task": "T3",
+  "bundle_key": "T3:gata4",
+  "bytes": 1140719,
+  "sha256": "efa9bc67deb45390193ceb314504a8f30f05e58ae820c5c7a1581a0736f240f3",
+  "problems": [],
+  "note": "Format only \u2014 nothing was scored and no official attempt was used. Structural checks the scorer would apply are not all reproducible here; a clean result is not a guarantee."
+ },
+ "submissions_t3/G7.h5ad": {
+  "format_only": true,
+  "ok": true,
+  "task": "T3",
+  "bundle_key": "T3:gata4",
+  "bytes": 1214959,
+  "sha256": "4152f3beae37194c7af0801f2efac87ebd24808f02fffbe8c414911d80eb5359",
+  "problems": [],
+  "note": "Format only \u2014 nothing was scored and no official attempt was used. Structural checks the scorer would apply are not all reproducible here; a clean result is not a guarantee."
+ },
+ "submissions_t3/G8.h5ad": {
+  "format_only": true,
+  "ok": true,
+  "task": "T3",
+  "bundle_key": "T3:gata4",
+  "bytes": 1176303,
+  "sha256": "88ef30d5ce98ce8ffcf618faa3d114f80e1882cfc2714b37c902773a8777e3bc",
+  "problems": [],
+  "note": "Format only \u2014 nothing was scored and no official attempt was used. Structural checks the scorer would apply are not all reproducible here; a clean result is not a guarantee."
+ }
+}

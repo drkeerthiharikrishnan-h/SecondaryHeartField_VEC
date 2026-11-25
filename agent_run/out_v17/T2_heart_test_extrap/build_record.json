@@ -1,0 +1,24 @@
+{
+ "utc": "2026-10-30T17:47:06.166601Z",
+ "board": "T2:heart:test_extrap",
+ "id": "H-2A",
+ "file": "out_v17/T2_heart_test_extrap/H-2A.h5ad",
+ "sha256": "68c3eff7c0891e2b38669b5d85530f1e2c217cca532c982c357f30691eb18efc",
+ "frozen_sha256": "68c3eff7c0891e2b38669b5d85530f1e2c217cca532c982c357f30691eb18efc",
+ "frozen_path": "cache_v15/t2_heart_runB/T2_heart_E12.5_fromE9.5_s2.00_n20000_seed0_v17.h5ad",
+ "sha_matches_frozen": true,
+ "n_obs": 20000,
+ "n_vars": 500,
+ "build_seconds": 0.1,
+ "uns": {
+  "t2_heart_build": {
+   "donor": "data_t2/E9.5.h5ad",
+   "scale": 2.0,
+   "n_cells": 20000,
+   "seed": 0,
+   "comp_weights": null,
+   "expression_edits": "none"
+  }
+ },
+ "verdict": "bit-identical"
+}

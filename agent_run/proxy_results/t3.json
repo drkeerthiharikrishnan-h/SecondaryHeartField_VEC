@@ -1,0 +1,68 @@
+{
+ "board": "T3 proxy: WT E9.5 -> Mab21l2 KO E9.5",
+ "results": [
+  {
+   "candidate": "knockdown_only",
+   "headline": 53.4,
+   "de": 49.3,
+   "dir": 50.4,
+   "sev": 64.2,
+   "mmd": 48.5,
+   "vario": 51.4
+  },
+  {
+   "candidate": "covar_follow",
+   "headline": 49.8,
+   "de": 51.1,
+   "dir": 51.9,
+   "sev": 50.0,
+   "mmd": 42.0,
+   "vario": 47.9
+  },
+  {
+   "candidate": "covar_opposite",
+   "headline": 55.2,
+   "de": 52.7,
+   "dir": 50.9,
+   "sev": 66.6,
+   "mmd": 48.0,
+   "vario": 51.8
+  },
+  {
+   "candidate": "covar_follow_100",
+   "headline": 49.4,
+   "de": 50.7,
+   "dir": 51.4,
+   "sev": 50.0,
+   "mmd": 41.8,
+   "vario": 46.4
+  },
+  {
+   "candidate": "composition_30",
+   "headline": 48.0,
+   "de": 48.6,
+   "dir": 45.6,
+   "sev": 50.0,
+   "mmd": 46.4,
+   "vario": 48.7
+  },
+  {
+   "candidate": "composition_60",
+   "headline": 47.0,
+   "de": 48.6,
+   "dir": 46.1,
+   "sev": 50.0,
+   "mmd": 39.5,
+   "vario": 44.9
+  },
+  {
+   "candidate": "covar_opp+comp30",
+   "headline": 47.7,
+   "de": 47.9,
+   "dir": 46.3,
+   "sev": 50.0,
+   "mmd": 44.2,
+   "vario": 48.6
+  }
+ ]
+}

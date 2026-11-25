@@ -1,0 +1,197 @@
+[
+ {
+  "board": "heart interp: E8.75 from E8.25+E9.5",
+  "results": [
+   {
+    "candidate": "early scaffold, swapped 40%",
+    "headline": 55.1,
+    "de": 58.6,
+    "dir": 61.4,
+    "mmd": 56.1,
+    "vario": 61.6,
+    "d2": 50.0,
+    "dice": 50.0,
+    "scale": 51.0,
+    "nbr": 51.1
+   },
+   {
+    "candidate": "early scaffold, swapped 70%",
+    "headline": 55.3,
+    "de": 59.4,
+    "dir": 61.9,
+    "mmd": 56.7,
+    "vario": 65.4,
+    "d2": 50.0,
+    "dice": 50.0,
+    "scale": 51.0,
+    "nbr": 49.2
+   },
+   {
+    "candidate": "early scaffold, swapped 85%",
+    "headline": 54.5,
+    "de": 59.0,
+    "dir": 61.7,
+    "mmd": 55.1,
+    "vario": 64.8,
+    "d2": 50.0,
+    "dice": 50.0,
+    "scale": 51.0,
+    "nbr": 47.2
+   },
+   {
+    "candidate": "late scaffold, swapped 60%",
+    "headline": 55.6,
+    "de": 63.6,
+    "dir": 69.1,
+    "mmd": 54.8,
+    "vario": 59.3,
+    "d2": 45.1,
+    "dice": 56.2,
+    "scale": 51.0,
+    "nbr": 48.4
+   },
+   {
+    "candidate": "late scaffold, swapped 0%",
+    "headline": 51.6,
+    "de": 61.2,
+    "dir": 68.1,
+    "mmd": 45.1,
+    "vario": 49.1,
+    "d2": 45.1,
+    "dice": 56.2,
+    "scale": 51.0,
+    "nbr": 44.0
+   }
+  ]
+ },
+ {
+  "board": "embryo interp: E7.25 from E6.75+E8.0",
+  "results": [
+   {
+    "candidate": "early scaffold, swapped 40%",
+    "headline": 48.1,
+    "de": 54.7,
+    "dir": 53.8,
+    "mmd": 46.1,
+    "vario": 44.5,
+    "d2": 50.0,
+    "dice": 50.0,
+    "scale": 43.9,
+    "nbr": 45.0
+   },
+   {
+    "candidate": "early scaffold, swapped 70%",
+    "headline": 44.7,
+    "de": 53.7,
+    "dir": 56.4,
+    "mmd": 38.2,
+    "vario": 31.4,
+    "d2": 50.0,
+    "dice": 50.0,
+    "scale": 43.9,
+    "nbr": 41.1
+   },
+   {
+    "candidate": "early scaffold, swapped 85%",
+    "headline": 42.8,
+    "de": 56.9,
+    "dir": 55.4,
+    "mmd": 32.9,
+    "vario": 25.6,
+    "d2": 50.0,
+    "dice": 50.0,
+    "scale": 43.9,
+    "nbr": 37.9
+   },
+   {
+    "candidate": "late scaffold, swapped 60%",
+    "headline": 47.5,
+    "de": 60.4,
+    "dir": 67.1,
+    "mmd": 38.3,
+    "vario": 14.7,
+    "d2": 69.7,
+    "dice": 48.2,
+    "scale": 43.9,
+    "nbr": 46.0
+   },
+   {
+    "candidate": "late scaffold, swapped 0%",
+    "headline": 40.9,
+    "de": 63.0,
+    "dir": 68.0,
+    "mmd": 19.9,
+    "vario": 4.0,
+    "d2": 69.7,
+    "dice": 48.2,
+    "scale": 43.9,
+    "nbr": 32.1
+   }
+  ]
+ },
+ {
+  "board": "heart extrap: E9.5 from E8.25+E8.75",
+  "results": [
+   {
+    "candidate": "c 0.0, grown x1.0",
+    "headline": 50.0,
+    "de": 50.0,
+    "dir": 50.0,
+    "mmd": 50.0,
+    "vario": 50.0,
+    "d2": 50.0,
+    "dice": 50.0,
+    "scale": 50.0,
+    "nbr": 50.0
+   },
+   {
+    "candidate": "c 0.0, grown x1.3",
+    "headline": 51.8,
+    "de": 50.0,
+    "dir": 50.0,
+    "mmd": 50.0,
+    "vario": 50.0,
+    "d2": 50.0,
+    "dice": 50.0,
+    "scale": 71.8,
+    "nbr": 50.0
+   },
+   {
+    "candidate": "c 1.5, grown x1.3",
+    "headline": 54.3,
+    "de": 52.3,
+    "dir": 53.5,
+    "mmd": 50.4,
+    "vario": 56.8,
+    "d2": 50.0,
+    "dice": 50.0,
+    "scale": 71.8,
+    "nbr": 53.5
+   },
+   {
+    "candidate": "c 3.0, grown x1.3",
+    "headline": 50.1,
+    "de": 51.1,
+    "dir": 53.1,
+    "mmd": 39.3,
+    "vario": 52.1,
+    "d2": 50.0,
+    "dice": 50.0,
+    "scale": 71.8,
+    "nbr": 45.2
+   },
+   {
+    "candidate": "c 1.5, grown x1.6",
+    "headline": 55.8,
+    "de": 51.1,
+    "dir": 53.1,
+    "mmd": 50.2,
+    "vario": 56.8,
+    "d2": 50.0,
+    "dice": 50.0,
+    "scale": 92.5,
+    "nbr": 53.4
+   }
+  ]
+ }
+]

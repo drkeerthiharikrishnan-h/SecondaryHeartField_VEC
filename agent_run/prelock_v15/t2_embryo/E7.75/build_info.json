@@ -1,0 +1,109 @@
+{
+ "T2_embryo_E7.75_primary_n1000_mix80_20": {
+  "path": "prelock_v15/t2_embryo/E7.75/T2_embryo_E7.75_primary_n1000_mix80_20.h5ad",
+  "n_vox_S": 189,
+  "n_vox_primary_full": 202,
+  "flip_dice_vs_primary": [
+   0.7323232323232324
+  ],
+  "m_min_eff": 2,
+  "t_occ": 0.4,
+  "mode": "centre",
+  "spread": 0.25,
+  "n_half": 1000,
+  "expr_pick": "voxel",
+  "n_distinct_expr_sources": 981,
+  "partner_same_celltype_frac": 0.624174882126018,
+  "n_cells": 1000,
+  "rms_lo": 200.1391556899032,
+  "rms_hi": 326.56171232973924,
+  "rms_target": 255.65168762658914,
+  "t_frac": 0.5,
+  "coords": "lo",
+  "mix_weights": [
+   0.8,
+   0.2
+  ],
+  "w_expr": 0.5,
+  "seed": 0,
+  "lo": "data_p3/E7.5.h5ad",
+  "hi": "data_t2/E8.0.h5ad"
+ },
+ "T2_embryo_E7.75_hedge_n1000_mix67_33": {
+  "path": "prelock_v15/t2_embryo/E7.75/T2_embryo_E7.75_hedge_n1000_mix67_33.h5ad",
+  "n_vox_S": 183,
+  "n_vox_primary_full": 202,
+  "flip_dice_vs_primary": [
+   0.7323232323232324
+  ],
+  "m_min_eff": 2,
+  "t_occ": 0.4,
+  "mode": "centre",
+  "spread": 0.25,
+  "n_half": 1000,
+  "expr_pick": "voxel",
+  "n_distinct_expr_sources": 961,
+  "partner_same_celltype_frac": 0.624174882126018,
+  "n_cells": 1000,
+  "rms_lo": 200.1391556899032,
+  "rms_hi": 326.56171232973924,
+  "rms_target": 255.65168762658914,
+  "t_frac": 0.5,
+  "coords": "lo",
+  "mix_weights": [
+   0.6666666666666666,
+   0.3333333333333333
+  ],
+  "w_expr": 0.5,
+  "seed": 0,
+  "lo": "data_p3/E7.5.h5ad",
+  "hi": "data_t2/E8.0.h5ad"
+ },
+ "T2_embryo_E7.75_pure_n1000_E7.5shape": {
+  "path": "prelock_v15/t2_embryo/E7.75/T2_embryo_E7.75_pure_n1000_E7.5shape.h5ad",
+  "n_vox_S": 181,
+  "n_vox_primary_full": 202,
+  "flip_dice_vs_primary": [],
+  "m_min_eff": 2,
+  "t_occ": 0.4,
+  "mode": "centre",
+  "spread": 0.25,
+  "n_half": 1000,
+  "expr_pick": "voxel",
+  "n_distinct_expr_sources": 985,
+  "partner_same_celltype_frac": 0.624174882126018,
+  "n_cells": 1000,
+  "rms_lo": 200.1391556899032,
+  "rms_hi": 326.56171232973924,
+  "rms_target": 255.65168762658914,
+  "t_frac": 0.5,
+  "coords": "lo",
+  "mix_weights": [
+   1.0,
+   0.0
+  ],
+  "w_expr": 0.5,
+  "seed": 0,
+  "lo": "data_p3/E7.5.h5ad",
+  "hi": "data_t2/E8.0.h5ad"
+ },
+ "T2_embryo_E7.75_baseline_plain_n1000": {
+  "path": "prelock_v15/t2_embryo/E7.75/T2_embryo_E7.75_baseline_plain_n1000.h5ad",
+  "mode": "plain",
+  "partner_same_celltype_frac": 0.624174882126018,
+  "n_cells": 1000,
+  "rms_lo": 200.1391556899032,
+  "rms_hi": 326.56171232973924,
+  "rms_target": 255.65168762658914,
+  "t_frac": 0.5,
+  "coords": "lo",
+  "mix_weights": [
+   1.0,
+   0.0
+  ],
+  "w_expr": 0.5,
+  "seed": 0,
+  "lo": "data_p3/E7.5.h5ad",
+  "hi": "data_t2/E8.0.h5ad"
+ }
+}

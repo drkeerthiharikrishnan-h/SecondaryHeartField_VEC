@@ -1,0 +1,223 @@
+[
+ {
+  "role": "primary",
+  "board": "T3:bcatenin",
+  "file": "predictions/T3__bcatenin/T3_bcatenin_shot2_K-2A_pan30pct_m3.h5ad",
+  "label": "K-2A pan-mean, 30 % cells, magnitude 3, 7,000 cells",
+  "source": "cache_v15/t3_runB/T3_pan_mean_30pct_m3.h5ad",
+  "sha256": "2452e72418379d1d471990f52e6000fe1082b52926eb0b7273b6d9ffe7b03699",
+  "sha16": "2452e72418379d1d",
+  "bytes": 5509200,
+  "n_cells": 7000,
+  "cells_range": "[1000, 7449]",
+  "gate": "PASS",
+  "gate_fails": [],
+  "gate_warns": [],
+  "expected": "56\u201357",
+  "decision": "PENDING Sprint 3 (C1/C2): adopt only if replica gain >= +1.5 over shot-1 recipe with variogram >= 45; otherwise HOLD (do not spend the shot)"
+ },
+ {
+  "role": "primary",
+  "board": "T2:heart:test_extrap",
+  "file": "predictions/T2__heart__test_extrap/T2_heart_test_extrap_shot2_E9.5cells_x2.00_n20000.h5ad",
+  "label": "E9.5 cells scaled x2.0, 20,000 cells",
+  "source": "cache_v15/t2_heart_runB/T2_heart_E12.5_fromE9.5_s2.00_n20000_seed0.h5ad",
+  "sha256": "b2f5c4a41f9f07e867e4a7eb771299794a82d9bb46f5d8e5648742f65214cfb0",
+  "sha16": "b2f5c4a41f9f07e8",
+  "bytes": 7625608,
+  "n_cells": 20000,
+  "cells_range": "[1000, 34641]",
+  "gate": "PASS",
+  "gate_fails": [],
+  "gate_warns": [],
+  "expected": "52\u201355 (floor 50 guaranteed by E9.5 cells + scale)",
+  "decision": "RECOMMENDED (D1: confirm x2.0 from ladder + atlas only; never from shot-1 skills)"
+ },
+ {
+  "role": "alternative",
+  "board": "T2:heart:test_extrap",
+  "file": "predictions/T2__heart__test_extrap/alternatives/ALT_T2_heart_E9.5cells_x1.00_n20000.h5ad",
+  "label": "E9.5 cells unscaled (pure floor)",
+  "source": "cache_v15/t2_heart_runB/T2_heart_E12.5_fromE9.5_s1.00_n20000_seed0.h5ad",
+  "sha256": "4333a93c0376c908536466191486e3da814e12e182c5c18ada6d6cb6e92f9db8",
+  "sha16": "4333a93c0376c908",
+  "bytes": 7625608,
+  "n_cells": 20000,
+  "cells_range": "[1000, 34641]",
+  "gate": "PASS",
+  "gate_fails": [],
+  "gate_warns": []
+ },
+ {
+  "role": "primary",
+  "board": "T2:embryo:test_interp",
+  "file": "predictions/T2__embryo__test_interp/T2_embryo_test_interp_shot2_E-2A_E8.0primary_80_20_n1000.h5ad",
+  "label": "E-2A E8.0-primary 80:20, 1,000 cells",
+  "source": "cache_v15/t2_embryo_runB/E7.75_hiprimary_mix80_20_n1000.h5ad",
+  "sha256": "3ece281881b04be15fb10a96abdd8291e71d83ba61e14d0346ecaf6ecb3cffab",
+  "sha16": "3ece281881b04be1",
+  "bytes": 2080816,
+  "n_cells": 1000,
+  "cells_range": "[1000, 5000]",
+  "gate": "PASS",
+  "gate_fails": [],
+  "gate_warns": [],
+  "expected": "~71 if E7.75 is E8.0-shaped, else 63 stands (high-variance bet)",
+  "decision": "PENDING Sprint 2 (B1\u2013B3): choose between E-2A / E-2B / E-2C / E-B / union / plain mixture"
+ },
+ {
+  "role": "alternative",
+  "board": "T2:embryo:test_interp",
+  "file": "predictions/T2__embryo__test_interp/alternatives/ALT_T2_embryo_E-2B_E8.0primary_67_33_n1000.h5ad",
+  "label": "E-2B E8.0-primary 67:33",
+  "source": "cache_v15/t2_embryo_runB/E7.75_hiprimary_mix67_33_n1000.h5ad",
+  "sha256": "5def3fda3904e63f16e16ded003d17fa467d322dc8eabea9fc3b14b210e11bbc",
+  "sha16": "5def3fda3904e63f",
+  "bytes": 2080816,
+  "n_cells": 1000,
+  "cells_range": "[1000, 5000]",
+  "gate": "PASS",
+  "gate_fails": [],
+  "gate_warns": []
+ },
+ {
+  "role": "alternative",
+  "board": "T2:embryo:test_interp",
+  "file": "predictions/T2__embryo__test_interp/alternatives/ALT_T2_embryo_E-2C_E8.0pure_n1000.h5ad",
+  "label": "E-2C E8.0 pure",
+  "source": "cache_v15/t2_embryo_runB/E7.75_hiprimary_pure_n1000.h5ad",
+  "sha256": "bd6b5c0c9e1c5cc848b31346d3fd92fb8de4337b99ab4f2e85956c258113bf62",
+  "sha16": "bd6b5c0c9e1c5cc8",
+  "bytes": 2080816,
+  "n_cells": 1000,
+  "cells_range": "[1000, 5000]",
+  "gate": "PASS",
+  "gate_fails": [],
+  "gate_warns": []
+ },
+ {
+  "role": "alternative",
+  "board": "T2:embryo:test_interp",
+  "file": "predictions/T2__embryo__test_interp/alternatives/ALT_T2_embryo_E-B_E7.5primary_67_33_n1000.h5ad",
+  "label": "E-B E7.5-primary 67:33",
+  "source": "cache_v15/t2_embryo_runB/E7.75_loprimary_mix67_33_n1000.h5ad",
+  "sha256": "59837b4b0ece1228eb8cbaa070578bfbd8b3a58e5db3c668a53194663ef8a681",
+  "sha16": "59837b4b0ece1228",
+  "bytes": 2080816,
+  "n_cells": 1000,
+  "cells_range": "[1000, 5000]",
+  "gate": "PASS",
+  "gate_fails": [],
+  "gate_warns": []
+ },
+ {
+  "role": "primary",
+  "board": "T1:test",
+  "file": "predictions/T1__test/T1_test_shot2_T1-DN_depthneutral_l1_h1_k1.h5ad",
+  "label": "T1-DN depth-neutral transport \u03bb1 h1 \u03ba1, 5,000 cells",
+  "source": "out_v16/T1_test/T1_lswot_l1_h1_k1_depthneutral.h5ad",
+  "sha256": "f454057edf13894514e834665c57c9c32d57eeaf91391537a7b03a8b831f11bd",
+  "sha16": "f454057edf138945",
+  "bytes": 121978584,
+  "n_cells": 5000,
+  "cells_range": "[638, 5118]",
+  "gate": "PASS",
+  "gate_fails": [],
+  "gate_warns": [],
+  "expected": "71\u201372 (falsifier: < 69.4)",
+  "decision": "RECOMMENDED (A1\u2013A5 closed 29 Oct: anchor, deep pool, \u03bb/h all failed to beat it)"
+ },
+ {
+  "role": "alternative",
+  "board": "T1:test",
+  "file": "predictions/T1__test/alternatives/ALT_T1_test_T1-0_E10.5_verbatim.h5ad",
+  "label": "T1-0 E10.5 cells verbatim (~69.4)",
+  "source": "out_v16/T1_test/T1_0_E10.5_verbatim_k1.h5ad",
+  "sha256": "fef91458e1c2d701d4ec1082498fdab734b63ee687b55d3d6c77d337536fb5ae",
+  "sha16": "fef91458e1c2d701",
+  "bytes": 119241472,
+  "n_cells": 5000,
+  "cells_range": "[638, 5118]",
+  "gate": "PASS",
+  "gate_fails": [],
+  "gate_warns": []
+ },
+ {
+  "role": "evidence_runA",
+  "file": "evidence/trajectory_v16_runA.tar.xz",
+  "sha256": "fcf6b188af535f53b5365e19d2964d2aa932e0505bcdf704e765eef93ed37689",
+  "bytes": 528988
+ },
+ {
+  "role": "evidence_runA",
+  "file": "evidence/prompts_v16_runA.zip",
+  "sha256": "c025e941d206071a7dd76936b57bdf01b74c46aeaa5309d0e855bfd593cae75b",
+  "bytes": 18364
+ },
+ {
+  "role": "evidence_runA",
+  "file": "evidence/harness_v16_runA.zip",
+  "sha256": "0f281cb02c8389e6eee6020eb225b3a6fdd08737578d6da32c94a4946bfc8348",
+  "bytes": 113240
+ },
+ {
+  "role": "evidence_runB_supplement",
+  "file": "evidence/runB_supplement_2026-10-29.zip",
+  "sha256": "8c425a2bbb3705092aef5fa82951728610484ce9a706fae9f07a1819762cb092",
+  "bytes": 1972056
+ },
+ {
+  "role": "doc",
+  "file": "docs/method_summary.md",
+  "sha256": "2aa7a860781d53087e4752a4f3d0829e14ce688308f0c3c43d8cfae6f432a6aa",
+  "bytes": 6069
+ },
+ {
+  "role": "doc",
+  "file": "docs/DATA_SOURCES.md",
+  "sha256": "78137b956f4fd7284e4b80c398e8cf3a45dd95a40726964ee465b09b05bb1ba9",
+  "bytes": 4400
+ },
+ {
+  "role": "doc",
+  "file": "docs/RUNB_REVIEW.md",
+  "sha256": "a86dbe70223a3b6bf177a63de1fb2ea4a566c4d94a5660749615e51f8f602ccb",
+  "bytes": 7941
+ },
+ {
+  "role": "doc",
+  "file": "docs/TODO_remaining_tasks.md",
+  "sha256": "518c9a36ab4839ca65d7a2d509bdcdd9431d5da93e280563a3624dec3c959244",
+  "bytes": 5815
+ },
+ {
+  "role": "doc",
+  "file": "docs/CONTINUATION_2026-10-29.md",
+  "sha256": "1860e2ce8c65758d4d197fc9197783b7a8a40f0e7abc617a7a63bf798bc401e9",
+  "bytes": 7679
+ },
+ {
+  "role": "doc",
+  "file": "docs/A1_A2_anchor_REPORT.md",
+  "sha256": "f0e6fda278cb5836ce1954de87bbff153a74e02a881ec9ece38d6ba4b6c74279",
+  "bytes": 4364
+ },
+ {
+  "role": "doc",
+  "file": "docs/A3_A4_depth_REPORT.md",
+  "sha256": "06aad512d6f038b771c593ce4956d6c923a7767766d70092b466517d9c1699d1",
+  "bytes": 3352
+ },
+ {
+  "role": "doc",
+  "file": "docs/REPORT_v16.md",
+  "sha256": "060ddc7e1f0e3653919255d0489b15581ea5c749862df52a20cc08fc0e30fc0a",
+  "bytes": 8806
+ },
+ {
+  "role": "doc",
+  "file": "docs/HANDOFF.md",
+  "sha256": "9a4a7761833a13f979e34834bc7aebc54953fbfda95c5d6a52dc633b77c02b2d",
+  "bytes": 2079
+ }
+]

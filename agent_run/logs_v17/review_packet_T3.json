@@ -1,0 +1,89 @@
+{
+ "utc": "2026-10-30T17:47:06.451230+00:00",
+ "board": "T3:bcatenin",
+ "id": "K-2B",
+ "file": "out_v17/T3_bcatenin/K-2B.h5ad",
+ "sha256_this_run": "c9fa65c5fe12f53f1fbb07ef400c051c736c11a667f7385c1ad85aa2e169e0a9",
+ "sha256_rerun_in_review": "c9fa65c5fe12f53f1fbb07ef400c051c736c11a667f7385c1ad85aa2e169e0a9",
+ "frozen_sha256": "c9fa65c5fe12f53f1fbb07ef400c051c736c11a667f7385c1ad85aa2e169e0a9",
+ "frozen_path": "cache_v15/t3_runB/T3_split_mean_50pct_m3.h5ad",
+ "verdict": "bit-identical",
+ "n_obs": 7000,
+ "n_vars": 500,
+ "genes_sha16": "a9a553108e19acb6",
+ "X": {
+  "dtype": "float32",
+  "finite": true,
+  "min": 0.0,
+  "max": 13.240034103393555,
+  "median_expm1_rowsum": 10000.0
+ },
+ "obs": {
+  "celltype": {
+   "dtype": "category",
+   "n_unique": 33,
+   "examples": [
+    "NCC",
+    "V-CSE",
+    "Allantois",
+    "d-CSE",
+    "Unknown",
+    "a-FG",
+    "HEM-Endoth",
+    "PAM-4"
+   ]
+  }
+ },
+ "obs_index_examples": [
+  "E8.75_20830008",
+  "E8.75_20830018",
+  "E8.75_20830024"
+ ],
+ "uns": {
+  "t3_build": {
+   "frac": 0.5,
+   "lineage_resolved": true,
+   "m": 3.0,
+   "n_cells": 7000,
+   "n_shifted": 3448,
+   "scope": "all",
+   "seed": 0
+  }
+ },
+ "obsm": {
+  "spatial_3D": {
+   "shape": [
+    7000,
+    3
+   ],
+   "finite": true,
+   "min": [
+    -234.8794708251953,
+    -338.6716003417969,
+    -240.47393798828125
+   ],
+   "max": [
+    228.06678771972656,
+    232.34339904785156,
+    235.52606201171875
+   ]
+  }
+ },
+ "var_columns": [],
+ "identifying_text_hits": [],
+ "data_inputs_opened": {
+  "/Users/keerthi/Desktop/Virtual Embryo Challenge/agent_run/data_p3/E8.75_gata4_ko_1.h5ad": true,
+  "/Users/keerthi/Desktop/Virtual Embryo Challenge/agent_run/data_p3/E8.75_gata4_ko_2.h5ad": true,
+  "/Users/keerthi/Desktop/Virtual Embryo Challenge/agent_run/data_t2/E8.75.h5ad": true
+ },
+ "all_inputs_in_manifest": true,
+ "harness_code_opened": [],
+ "n_opened_total": 46,
+ "comparison_only_opened_post_build": [
+  "/Users/keerthi/Desktop/Virtual Embryo Challenge/agent_run/runB/FINAL_FILES_frozen_2026-10-30.json"
+ ],
+ "harness_code_imported": [
+  "harness_v17/lanes/__init__.py",
+  "harness_v17/lanes/t3_delta.py"
+ ]
+}

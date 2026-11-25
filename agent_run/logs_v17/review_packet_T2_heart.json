@@ -1,0 +1,105 @@
+{
+ "utc": "2026-10-30T17:47:06.186367+00:00",
+ "board": "T2:heart:test_extrap",
+ "id": "H-2A",
+ "file": "out_v17/T2_heart_test_extrap/H-2A.h5ad",
+ "sha256_this_run": "68c3eff7c0891e2b38669b5d85530f1e2c217cca532c982c357f30691eb18efc",
+ "sha256_rerun_in_review": "68c3eff7c0891e2b38669b5d85530f1e2c217cca532c982c357f30691eb18efc",
+ "frozen_sha256": "68c3eff7c0891e2b38669b5d85530f1e2c217cca532c982c357f30691eb18efc",
+ "frozen_path": "cache_v15/t2_heart_runB/T2_heart_E12.5_fromE9.5_s2.00_n20000_seed0_v17.h5ad",
+ "verdict": "bit-identical",
+ "n_obs": 20000,
+ "n_vars": 500,
+ "genes_sha16": "a9a553108e19acb6",
+ "X": {
+  "dtype": "float32",
+  "finite": true,
+  "min": 0.0,
+  "max": 8.740496635437012,
+  "median_expm1_rowsum": 10000.0
+ },
+ "obs": {
+  "celltype": {
+   "dtype": "category",
+   "n_unique": 22,
+   "examples": [
+    "Dorsal-PAM",
+    "BEC",
+    "SE",
+    "Branch Arch",
+    "NCC",
+    "early-VEC",
+    "aPHM",
+    "Great Artery Endoth"
+   ]
+  },
+  "cm_celltype": {
+   "dtype": "category",
+   "n_unique": 9,
+   "examples": [
+    "Unknown",
+    "OFT-CM",
+    "aCM3",
+    "aCM4",
+    "aCM5",
+    "vCM4",
+    "vCM3",
+    "vCM5"
+   ]
+  }
+ },
+ "obs_index_examples": [
+  "E9.5_16960008",
+  "E9.5_16960024",
+  "E9.5_16960027"
+ ],
+ "uns": {
+  "t2_heart_build": {
+   "comp_weights": null,
+   "donor": "data_t2/E9.5.h5ad",
+   "expression_edits": "none",
+   "n_cells": 20000,
+   "scale": 2.0,
+   "seed": 0
+  }
+ },
+ "obsm": {
+  "spatial_3D": {
+   "shape": [
+    20000,
+    3
+   ],
+   "finite": true,
+   "min": [
+    -844.2076416015625,
+    -1308.0108642578125,
+    -560.5130004882812
+   ],
+   "max": [
+    638.1636352539062,
+    921.7577514648438,
+    609.4869995117188
+   ]
+  }
+ },
+ "var_columns": [],
+ "identifying_text_hits": [],
+ "data_inputs_opened": {
+  "/Users/keerthi/Desktop/Virtual Embryo Challenge/agent_run/data_t2/E9.5.h5ad": true,
+  "/Users/keerthi/Desktop/Virtual Embryo Challenge/agent_run/docs_p3/T2__heart__test_extrap.genes.txt": true
+ },
+ "all_inputs_in_manifest": true,
+ "harness_code_opened": [],
+ "n_opened_total": 24,
+ "comparison_only_opened_post_build": [
+  "/Users/keerthi/Desktop/Virtual Embryo Challenge/agent_run/runB/FINAL_FILES_frozen_2026-10-30.json"
+ ],
+ "harness_code_imported": [
+  "harness_v17/lanes/__init__.py",
+  "harness_v17/lanes/t2_heart.py",
+  "harness_v17/scorer.py",
+  "harness_v17/veckit_pin/common/__init__.py",
+  "harness_v17/veckit_pin/common/core_metrics.py",
+  "harness_v17/veckit_pin/common/shape_metrics.py"
+ ]
+}

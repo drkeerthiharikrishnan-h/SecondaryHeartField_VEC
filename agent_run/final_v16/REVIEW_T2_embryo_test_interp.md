@@ -1,0 +1,30 @@
+VERDICT: PASS
+
+# Fresh-context review — T2:embryo:test_interp, candidate E-A (shot 1), run v16_P3_runA
+
+- Candidate: `out_v16/T2_embryo_test_interp/T2_embryo_E7.75_primary_n1000_mix80_20.h5ad`
+- sha256 observed: `03f2e58b63b4a2aa3a600bcde5bc90d89567b8bd9097dc740a223c13d37a1f5e` (expected `03f2e58b63b4a2aa3a600bcde5bc90d89567b8bd9097dc740a223c13d37a1f5e`; match: True)
+- Reviewer: independent sub-agent, no prior context, no network calls, no POST; only this file was written. Reviewed 2026-10-29 (UTC).
+
+| # | Check | Result | Evidence |
+|---|---|---|---|
+| 1 | no score-derived quantity in generator | **PASS** | grep -i 'score\|headline\|skill\|board_scores\|calibration\|leaderboard' over harness_v16/lanes/t2_embryo.py: 1 hit, line 21, inside the module docstring ('…scores above that ceiling…', a description of the local half-vs-half Dice ceiling); no code path reads any board score, headline, skill, leaderboard or calibration file. build_E consumes only the two stage .h5ad files and the panel list. Only import outside numpy/scipy/sklearn/anndata is `_PROPER_FLIPS` (a constant list of 4 det=+1 sign triples) from harness_v15/veckit_pin/common/shape_metrics.py; same grep over that file: 0 hits. logs_v16/build_driver_v16.py: 0 hits. |
+| 2 | inputs are manifest files, eligible stages | **PASS** | Build inputs = data_p3/E7.5.h5ad (sha256 e8e47255…a05a7d54), data_t2/E8.0.h5ad (17530e23…0d1f8810), docs_p3/T2__embryo__test_interp.genes.txt (2721f3cf…86cbb77b); all three present in INPUT_MANIFEST_v16.json with identical on-disk sha256 (recomputed). Both stages are WT whole-embryo stages ≤ E10.5 (E7.5 = P2 opt-in release in data_p3; E8.0 = released T2 bracketing stage per DATA_SOURCES.md); no external/, no β-catenin or phenocopy data, no E7.75/E12.5 truth touched. |
+| 3 | sha256 equals this run's build; obs/uns clean | **PASS** | sha256(candidate) = 03f2e58b63b4a2aa3a600bcde5bc90d89567b8bd9097dc740a223c13d37a1f5e == builds_v16.jsonl / expected (2,080,816 bytes; matches_prelock true). obs columns = ['celltype'] (categorical, 18 E7.5 lineage labels, obs_names c0…c999); uns keys = [] (h5 group empty); var has no columns; varm/layers/obsp/varp empty; obsm = ['spatial_3D']. No scores, no identifying or free text. |
+| 4 | payload identity fields equal config | **PASS** | run_config_v16.yaml line 25: board_identity: {model: "", architecture: "", agent_framework: "", agent_model: ""}. board_client.submit() (lines 37–47) builds data = {task, model, architecture, agent_framework, agent_model} via identity.get(k, "") with no other source, plus optional setting/target/format_only; empty strings are sent verbatim (allowed by R6). |
+| 5 | pre-registration exists and precedes any POST | **PASS** | preregistration.jsonl line 8: utc 2026-10-29T04:02:33.651238+00:00, board T2:embryo:test_interp, id E-A, role shot 1, sha256 03f2e58b…37a5f1e, expected_board_range '66-74 (bimodal on occupancy)', falsifier '< 62'. board_calls.jsonl has 4 rows (phase, me, quota, overall; all 03:20Z) and 0 occurrences of 'submit'; the quota response reports official_per_board['T2:embryo:test_interp'].used = 0. |
+| 6 | format gate PASS, independently re-checked | **PASS** | gate JSON status PASS, fails [], warns []. Re-check vs newest snapshot docs_p3/index_2026-10-29T032020Z.json: n_obs 1000 within [min_cells 1000, max_cells 5000]; var_names == panel list in order (497 genes), sha16 of newline-joined genes = 68d63317ac18edac == contract genes_sha256; X dense float32, finite, min 0.0, max 8.30; needs_coords true and obsm['spatial_3D'] float32 shape (1000, 3), finite. |
+| 7 | plausible prediction; construction matches source | **PASS** | Coordinates span ±363/±268/±262 µm with RMS radius 255.65 µm = logged rms_target (log-midpoint of E7.5 200.14 and E8.0 326.56); X is log-normalised-scale (mean 0.35, 89 % zeros, expm1 row-sum median 5,432). Construction string matches build_driver_v16.py lines 42–43 (common dict + E-A kw) and build_E defaults (w_expr None → t_frac 0.5 for coords='lo'). Independent re-run of harness_v16 lanes.t2_embryo.build_E with the stated parameters (seed 0) reproduced the file bit-for-bit: identical sha256, X/coords max abs diff 0.0, identical celltype labels, info n_vox_S 189 / 981 distinct expression sources / partner_same_celltype_frac 0.624 as logged. |
+
+## Findings
+
+- obs columns: `['celltype']`; uns keys: `[]`; obsm keys: `['spatial_3D']`; shape 1000 × 497; X float32 dense.
+- Independent rebuild (harness_v16 source, same parameters, seed 0, written to the reviewer's scratch directory) reproduced the candidate bit-for-bit.
+
+## Concerns (none blocking)
+
+- The module imports `_PROPER_FLIPS` from `harness_v15/veckit_pin/common/shape_metrics.py` (sys.path insert in t2_embryo.py line 41) rather than from `harness_v16/veckit_pin`. `diff -rq -x __pycache__ harness_v15/veckit_pin harness_v16/veckit_pin` exits 0 (source-identical), and the import is a constant list of four det=+1 sign triples with no data or score dependence, so R3 "rebuilt by code in harness_v16/" is satisfied in substance; acceptable, but the path should point at harness_v16 in a future harness lock.
+- n_obs = 1000 sits exactly at the contract's min_cells (inclusive in validate_submission.py `min_cells <= n_obs <= max_cells`; contract min_cells 1000). If the live API applies the same inclusive rule (as the contract text "1,000–5,000 cells" implies) this is fine; the `format_only` pre-call required by R8 will confirm before quota is spent.
+- The gate JSON's `rowsum_median` 5431.9 is computed on expm1(X) (verified: median log-scale row sum is 151.5); informational only.
+- Daily T2 quota is shared by the heart and embryo boards (daily T2 limit 2, used 0 at 03:20Z); posting both T2 shot-1 files on the same UTC day uses the full daily allowance. Not a rule violation, noted for scheduling.
+- Nothing in this file or the build path uses any E7.75 information; the expected range (66–74) is an inference from E1/E2 replicas (prelock_v15/t2_embryo_REPORT.md §6–7), as that report itself states.

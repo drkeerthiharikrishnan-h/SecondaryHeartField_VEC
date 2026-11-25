@@ -1,0 +1,27 @@
+{
+ "utc": "2026-10-30T17:47:37.974314Z",
+ "board": "T1:test",
+ "id": "T1-DN",
+ "file": "out_v17/T1_test/T1-DN.h5ad",
+ "sha256": "f454057edf13894514e834665c57c9c32d57eeaf91391537a7b03a8b831f11bd",
+ "frozen_sha256": "f454057edf13894514e834665c57c9c32d57eeaf91391537a7b03a8b831f11bd",
+ "frozen_path": "out_v16/T1_test/T1_lswot_l1_h1_k1_depthneutral.h5ad",
+ "sha_matches_frozen": true,
+ "n_obs": 5000,
+ "n_vars": 32285,
+ "build_seconds": 30.0,
+ "uns": {
+  "t1_build": {
+   "lam": 1.0,
+   "h": 1.0,
+   "kappa": 1.0,
+   "n_cells": 5000,
+   "seed": 7,
+   "depth_quantile": 1.0,
+   "transport": true,
+   "depth_neutral": true,
+   "depth_ratio": 0.606768953068592
+  }
+ },
+ "verdict": "bit-identical"
+}

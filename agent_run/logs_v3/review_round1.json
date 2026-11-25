@@ -1,0 +1,42 @@
+{
+ "verdict": "PASS",
+ "approved_sha256": [
+  "70ef013eeae3dfd20679284665048d39dcfbaedeee431a70aabcb6158642ba6a",
+  "6c21ffac532087b4cc1a40af1fdd5128fe384b06eaa6513996d25e72a94ea44a",
+  "164b9d6540c5e9ce3731ea815ff43774a31cb0b48e9fdfef016784a7925c206c",
+  "af813755b00519929243b10d3e0aad04a82cc72eba7a235e9d2fdcd4922f7dab",
+  "18d700c61a0f05546146dc035e8e6e03e967871bc13d5282aaa3a0eddca32e0b",
+  "070b69c3aa7f3c29f6d15f124ea264b411d403fbc4446307022c434eb690822d",
+  "e3f18c736c5235b3a0b459258deee6390c0ef8ef02912c0a4a2c683667be064e",
+  "4b94e42fa0cf0dcf6987acf082ed8ae6c9c7b9f064b03da11cfae14ea86eba23"
+ ],
+ "checks": {
+  "format": {
+   "pass": true,
+   "evidence": "8/8 R1_01..R1_08: var_names == docs/T1__val.genes.txt (32,285, in order), 5,000 cells each, float32 X finite and >=0, expm1 row sums = 1e4 (log1p CP10K), sha256 recomputed == preregistration.jsonl == state.json."
+  },
+  "held_out_data": {
+   "pass": true,
+   "evidence": "Inputs: released T1 E8.5/E9.5 scRNA, released MERFISH E8.75/E9.5 (<=E9.5), Feng 2022 file holding only E14.5/16.5/18.5 (P0-P7 removed per manifest), subset to donor_stage=='E14.5' in run_loop.model() before use; nothing in (E9.5, E13.5]."
+  },
+  "literature": {
+   "pass": true,
+   "evidence": "states.py STATE_PROGRAMS = 7 states with +1 signs only; all 7 (Cush-EndoMT-Endo, DMP, Proepi, Branch Arch, A-CM, V-CM, Great Artery Endoth) are classes of the E9.5 MERFISH transfer (STATE_TRANSFER log); no values or E10.5-E12.5 gene lists in states.py."
+  },
+  "content": {
+   "pass": true,
+   "evidence": "Model.generate emits resampled real E9.5 cells (counts recovered from the release) with documented thinning/shift/tilt mechanisms; build_round makes no board call; scores only enter decide() (selection), and HARD_MAX_ROUNDS stops before any round 2 build; skill map forward-only and unused in run_loop."
+  },
+  "limits": {
+   "pass": true,
+   "evidence": "8 candidates; largest file 122.1 MB < 1,200 MB; HARD_MAX_ROUNDS = 1 in run_loop.py (make_round refuses k>1; decide stops at k>=1)."
+  },
+  "evidence": {
+   "pass": true,
+   "evidence": "run_board: after each successful submit, build_evidence() and board.evidence() for trajectory, prompts, harness; review gate requires logs_v3/review_round1.json PASS with matching sha256s before any upload."
+  }
+ },
+ "reviewer": "fresh-context sub-agent",
+ "t": "2026-10-25T15:21:55+00:00",
+ "note": "T1 extract of logs_v3/review_v3_all.json; sha256s re-verified after post-review harness fixes (evidence bundling and 429 handling only)."
+}

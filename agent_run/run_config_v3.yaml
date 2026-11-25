@@ -1,0 +1,45 @@
+# Configuration for the v3 Task 1 round (last P2 day, 26 Oct 2026 UTC), operator-reviewed before upload. The base comes from the
+# completed round-1 trial run (pre-lock development, Rules s9): within-type continuation c=2, depth
+# kappa=0.63, maturation tilt 0.5 and composition held at E9.5 each beat the round-1 base.
+run_id: t1-shared-heart-v3
+board: "T1:val"
+n_cells: 5000
+seed: 0
+threshold: 0.5
+max_rounds: 1                # P2 ends 27 Oct: one round of 8, the run selects its own best
+per_round: 8
+stop_after_flat_rounds: 1
+
+identity:
+  model: "Shared heart donor-transport v3 (T1)"
+  architecture: "Real-cell donor transport with lineage-family composition and emergent-state tilts"
+  framework: "Claude Code"
+  agent_model: "claude-opus-5-5"
+
+grids:
+  a:         [-0.5, 0.0, 0.5, 1.0]
+  kappa:     [1.0, 0.8, 0.63, 0.5, 0.4]
+  prog_beta: [0.0, 0.5, 1.0, 1.5, 2.0]
+  mat_beta:  [0.0, 0.5, 1.0, 1.5]
+  c:         [0.0, 1.0, 2.0, 3.0]
+  phi:       [0.0, 0.15, 0.3, 0.6, 1.0]
+  state_beta: [0.0, 0.5, 1.0, 1.5]       # MERFISH-transferred emergent states (literature signs)
+  m_sp:      [0.0, 0.5, 1.0, 1.5]        # same-lab MERFISH heart composition ladder  # fraction of the platform-corrected E9.5 -> E14.5 lineage maturation
+
+base: {a: 0.0, kappa: 0.63, prog_beta: 0.5, mat_beta: 0.5, c: 2.0, phi: 0.0, state_beta: 0.0, m_sp: 0.0}
+
+round1:
+  - {}
+  - {phi: 0.3}
+  - {phi: 1.0}
+  - {prog_beta: 0.0, state_beta: 0.5}
+  - {prog_beta: 0.0, state_beta: 1.0}
+  - {m_sp: 1.0}
+  - {c: 3.0}
+  - {kappa: 0.5}
+
+e12:
+  steps: 3
+  c_scale: 2.19
+  prog_scale: 1.5
+

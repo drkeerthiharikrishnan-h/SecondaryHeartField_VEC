@@ -1,0 +1,42 @@
+# run_config_v11.yaml -- written by the OPERATOR before the configuration lock (Rules s9). Never edited after the lock.
+# The run's lock record (logs/lock.json) stores this file's sha256; a changed config = a NEW run.
+run_id: "<operator: e.g. vec-v11-final-01>"
+mode: "<DEV | FINAL>"              # DEV = phase P1/P2 validation boards; FINAL = phase P3 (validation answers released)
+phase: "<P1 | P2 | P3>"            # exported to the board client as VEC_PHASE
+prompt_file: virtual_embryo_prompt_v11.md
+prompt_sha256: "<operator>"
+harness_zip_version_id: "<operator: harness_v4 version id>"
+harness_sha256: "<operator>"
+input_manifest: INPUT_MANIFEST_v11.json
+final_val_answers:                 # FINAL mode only: operator registers the released validation answers as artifacts
+  T1_E10.5: "<version id or null>"
+  T2_heart_E8.5: "<version id or null>"
+  T2_heart_E10.5: "<version id or null>"
+  T2_embryo_E7.5: "<version id or null>"
+  T3_gata4_E8.75: "<version id or null>"
+tasks_enabled: [T1, T2, T3]
+boards_enabled:                     # confirmed at preflight from the submissions page; P3 test boards in FINAL mode
+  DEV: ["T1:val", "T2:heart:val_interp", "T2:heart:val_extrap", "T2:embryo:val_interp", "T3:gata4"]
+  FINAL: ["<T1 test>", "<T2 heart extrap test>", "<T2 embryo interp test>", "<T3 test>"]
+budget:
+  wall_clock_hours: 72
+  board_submissions_per_task_per_day: {P1: 19, P2: 7, P3: 2}   # one P1/P2 slot per task per day held in reserve
+  evidence_mb_team_remaining: "<operator: 600 minus evidence already uploaded by the team>"
+  evidence_mb_this_run: "<operator: <= remaining - 50>"
+  effort_split: {T1: 0.35, T2: 0.40, T3: 0.25}
+organiser_answers:                  # operator copies the organisers' written answers here BEFORE the lock (Q1-Q6)
+  Q1_level_knob_allowed: false      # default false until answered
+  Q2_final_phase_val_answers_as_training: null
+  Q3_feng_TS22_E14_allowed: null
+  Q4_T1_E8.5_scRNA_in_T2: false     # default: excluded from Task 2
+  Q5_framework_model_fields: null
+  Q6_cross_task_final_phase: null
+board_identity:                     # free-text fields for the submission form; OPERATOR-supplied, passed through verbatim
+  model_name_prefix: "DEQT"
+  architecture: "Donor-emission quantile transport (shared across tasks)"
+  framework: "<operator>"
+  model: "<operator>"
+permissions_preapproved:            # approved by the operator at t=0, before any data or score is read
+  credentials: [VEC_BOARD, OpenAlex]
+  domains: [virtualembryo.ai, api.openalex.org, ftp.ncbi.nlm.nih.gov, ftp.cngb.org]
+seeds: {emission: 7, depth: 1007, board_sampling: [0, 1, 2, 3, 4]}

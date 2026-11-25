@@ -1,0 +1,329 @@
+{
+ "run_id": "t1-shared-heart-v3",
+ "rounds": [
+  {
+   "k": 1,
+   "base": {
+    "a": 0.0,
+    "kappa": 0.63,
+    "prog_beta": 0.5,
+    "mat_beta": 0.5,
+    "c": 2.0,
+    "phi": 0.0,
+    "state_beta": 0.0,
+    "m_sp": 0.0
+   },
+   "candidates": [
+    {
+     "id": "R1_01",
+     "cfg": {
+      "a": 0.0,
+      "kappa": 0.63,
+      "prog_beta": 0.5,
+      "mat_beta": 0.5,
+      "c": 2.0,
+      "phi": 0.0,
+      "state_beta": 0.0,
+      "m_sp": 0.0
+     },
+     "diff": {},
+     "seed": 0,
+     "status": "pending",
+     "file": "/Users/keerthi/Desktop/Virtual Embryo Challenge/agent_run/submissions_v3/R1_01.h5ad",
+     "sha256": "70ef013eeae3dfd20679284665048d39dcfbaedeee431a70aabcb6158642ba6a",
+     "diag": {
+      "rho_delta_ref": -0.7756846425689331,
+      "n_abs_ge_0.25": 181,
+      "n_up": 23,
+      "n_dn": 158,
+      "n_cells": 5000,
+      "family_shares": {
+       "BLOOD": 0.0125,
+       "CM": 0.3086,
+       "ECTO": 0.0325,
+       "ENDO": 0.1071,
+       "ENDODERM": 0.1345,
+       "EPI": 0.1033,
+       "NCC": 0.0392,
+       "PERI": 0.0526,
+       "SHF": 0.2099
+      }
+     }
+    },
+    {
+     "id": "R1_02",
+     "cfg": {
+      "a": 0.0,
+      "kappa": 0.63,
+      "prog_beta": 0.5,
+      "mat_beta": 0.5,
+      "c": 2.0,
+      "phi": 0.3,
+      "state_beta": 0.0,
+      "m_sp": 0.0
+     },
+     "diff": {
+      "phi": 0.3
+     },
+     "seed": 0,
+     "status": "pending",
+     "file": "/Users/keerthi/Desktop/Virtual Embryo Challenge/agent_run/submissions_v3/R1_02.h5ad",
+     "sha256": "6c21ffac532087b4cc1a40af1fdd5128fe384b06eaa6513996d25e72a94ea44a",
+     "diag": {
+      "rho_delta_ref": -0.7667038300318317,
+      "n_abs_ge_0.25": 181,
+      "n_up": 22,
+      "n_dn": 159,
+      "n_cells": 5000,
+      "family_shares": {
+       "BLOOD": 0.0125,
+       "CM": 0.3086,
+       "ECTO": 0.0325,
+       "ENDO": 0.1071,
+       "ENDODERM": 0.1345,
+       "EPI": 0.1033,
+       "NCC": 0.0392,
+       "PERI": 0.0526,
+       "SHF": 0.2099
+      }
+     }
+    },
+    {
+     "id": "R1_03",
+     "cfg": {
+      "a": 0.0,
+      "kappa": 0.63,
+      "prog_beta": 0.5,
+      "mat_beta": 0.5,
+      "c": 2.0,
+      "phi": 1.0,
+      "state_beta": 0.0,
+      "m_sp": 0.0
+     },
+     "diff": {
+      "phi": 1.0
+     },
+     "seed": 0,
+     "status": "pending",
+     "file": "/Users/keerthi/Desktop/Virtual Embryo Challenge/agent_run/submissions_v3/R1_03.h5ad",
+     "sha256": "164b9d6540c5e9ce3731ea815ff43774a31cb0b48e9fdfef016784a7925c206c",
+     "diag": {
+      "rho_delta_ref": -0.7694121953974159,
+      "n_abs_ge_0.25": 219,
+      "n_up": 29,
+      "n_dn": 190,
+      "n_cells": 5000,
+      "family_shares": {
+       "BLOOD": 0.0125,
+       "CM": 0.3086,
+       "ECTO": 0.0325,
+       "ENDO": 0.1071,
+       "ENDODERM": 0.1345,
+       "EPI": 0.1033,
+       "NCC": 0.0392,
+       "PERI": 0.0526,
+       "SHF": 0.2099
+      }
+     }
+    },
+    {
+     "id": "R1_04",
+     "cfg": {
+      "a": 0.0,
+      "kappa": 0.63,
+      "prog_beta": 0.0,
+      "mat_beta": 0.5,
+      "c": 2.0,
+      "phi": 0.0,
+      "state_beta": 0.5,
+      "m_sp": 0.0
+     },
+     "diff": {
+      "prog_beta": 0.0,
+      "state_beta": 0.5
+     },
+     "seed": 0,
+     "status": "pending",
+     "file": "/Users/keerthi/Desktop/Virtual Embryo Challenge/agent_run/submissions_v3/R1_04.h5ad",
+     "sha256": "af813755b00519929243b10d3e0aad04a82cc72eba7a235e9d2fdcd4922f7dab",
+     "diag": {
+      "rho_delta_ref": -0.7865152606385528,
+      "n_abs_ge_0.25": 213,
+      "n_up": 23,
+      "n_dn": 190,
+      "n_cells": 5000,
+      "family_shares": {
+       "BLOOD": 0.0125,
+       "CM": 0.3086,
+       "ECTO": 0.0325,
+       "ENDO": 0.1071,
+       "ENDODERM": 0.1345,
+       "EPI": 0.1033,
+       "NCC": 0.0392,
+       "PERI": 0.0526,
+       "SHF": 0.2099
+      }
+     }
+    },
+    {
+     "id": "R1_05",
+     "cfg": {
+      "a": 0.0,
+      "kappa": 0.63,
+      "prog_beta": 0.0,
+      "mat_beta": 0.5,
+      "c": 2.0,
+      "phi": 0.0,
+      "state_beta": 1.0,
+      "m_sp": 0.0
+     },
+     "diff": {
+      "prog_beta": 0.0,
+      "state_beta": 1.0
+     },
+     "seed": 0,
+     "status": "pending",
+     "file": "/Users/keerthi/Desktop/Virtual Embryo Challenge/agent_run/submissions_v3/R1_05.h5ad",
+     "sha256": "18d700c61a0f05546146dc035e8e6e03e967871bc13d5282aaa3a0eddca32e0b",
+     "diag": {
+      "rho_delta_ref": -0.7917039850142819,
+      "n_abs_ge_0.25": 271,
+      "n_up": 26,
+      "n_dn": 245,
+      "n_cells": 5000,
+      "family_shares": {
+       "BLOOD": 0.0125,
+       "CM": 0.3086,
+       "ECTO": 0.0325,
+       "ENDO": 0.1071,
+       "ENDODERM": 0.1345,
+       "EPI": 0.1033,
+       "NCC": 0.0392,
+       "PERI": 0.0526,
+       "SHF": 0.2099
+      }
+     }
+    },
+    {
+     "id": "R1_06",
+     "cfg": {
+      "a": 0.0,
+      "kappa": 0.63,
+      "prog_beta": 0.5,
+      "mat_beta": 0.5,
+      "c": 2.0,
+      "phi": 0.0,
+      "state_beta": 0.0,
+      "m_sp": 1.0
+     },
+     "diff": {
+      "m_sp": 1.0
+     },
+     "seed": 0,
+     "status": "pending",
+     "file": "/Users/keerthi/Desktop/Virtual Embryo Challenge/agent_run/submissions_v3/R1_06.h5ad",
+     "sha256": "070b69c3aa7f3c29f6d15f124ea264b411d403fbc4446307022c434eb690822d",
+     "diag": {
+      "rho_delta_ref": -0.6699006442791106,
+      "n_abs_ge_0.25": 252,
+      "n_up": 48,
+      "n_dn": 204,
+      "n_cells": 5000,
+      "family_shares": {
+       "BLOOD": 0.0072,
+       "CM": 0.3658,
+       "ECTO": 0.0033,
+       "ENDO": 0.0847,
+       "ENDODERM": 0.0399,
+       "EPI": 0.2034,
+       "NCC": 0.0157,
+       "PERI": 0.1882,
+       "SHF": 0.0917
+      }
+     }
+    },
+    {
+     "id": "R1_07",
+     "cfg": {
+      "a": 0.0,
+      "kappa": 0.63,
+      "prog_beta": 0.5,
+      "mat_beta": 0.5,
+      "c": 3.0,
+      "phi": 0.0,
+      "state_beta": 0.0,
+      "m_sp": 0.0
+     },
+     "diff": {
+      "c": 3.0
+     },
+     "seed": 0,
+     "status": "pending",
+     "file": "/Users/keerthi/Desktop/Virtual Embryo Challenge/agent_run/submissions_v3/R1_07.h5ad",
+     "sha256": "e3f18c736c5235b3a0b459258deee6390c0ef8ef02912c0a4a2c683667be064e",
+     "diag": {
+      "rho_delta_ref": -0.8087588149243004,
+      "n_abs_ge_0.25": 459,
+      "n_up": 39,
+      "n_dn": 420,
+      "n_cells": 5000,
+      "family_shares": {
+       "BLOOD": 0.0125,
+       "CM": 0.3086,
+       "ECTO": 0.0325,
+       "ENDO": 0.1071,
+       "ENDODERM": 0.1345,
+       "EPI": 0.1033,
+       "NCC": 0.0392,
+       "PERI": 0.0526,
+       "SHF": 0.2099
+      }
+     }
+    },
+    {
+     "id": "R1_08",
+     "cfg": {
+      "a": 0.0,
+      "kappa": 0.5,
+      "prog_beta": 0.5,
+      "mat_beta": 0.5,
+      "c": 2.0,
+      "phi": 0.0,
+      "state_beta": 0.0,
+      "m_sp": 0.0
+     },
+     "diff": {
+      "kappa": 0.5
+     },
+     "seed": 0,
+     "status": "pending",
+     "file": "/Users/keerthi/Desktop/Virtual Embryo Challenge/agent_run/submissions_v3/R1_08.h5ad",
+     "sha256": "4b94e42fa0cf0dcf6987acf082ed8ae6c9c7b9f064b03da11cfae14ea86eba23",
+     "diag": {
+      "rho_delta_ref": -0.8337362673838572,
+      "n_abs_ge_0.25": 251,
+      "n_up": 22,
+      "n_dn": 229,
+      "n_cells": 5000,
+      "family_shares": {
+       "BLOOD": 0.0125,
+       "CM": 0.3086,
+       "ECTO": 0.0325,
+       "ENDO": 0.1071,
+       "ENDODERM": 0.1345,
+       "EPI": 0.1033,
+       "NCC": 0.0392,
+       "PERI": 0.0526,
+       "SHF": 0.2099
+      }
+     }
+    }
+   ],
+   "built": true,
+   "decided": false
+  }
+ ],
+ "best": null,
+ "flat_rounds": 0,
+ "done": false
+}

@@ -1,0 +1,16 @@
+{
+ "CM_VENT": 1.0,
+ "CM_OFT_RV": 0.0,
+ "CM_INFLOW": 0.3,
+ "CM_AVC": 0.0,
+ "SHF_ANT": -0.6,
+ "SHF_POST": -0.6,
+ "ENDOTHELIAL": 0.0,
+ "EPICARDIAL": 1.0,
+ "MESENCHYME": 0.15,
+ "NEURAL_CREST": 0.3,
+ "ENDODERM": -0.3,
+ "ECTODERM": -0.3,
+ "PERICARDIUM": 0.0,
+ "BLOOD": 0.0
+}

@@ -1,0 +1,176 @@
+{
+ "run_id": "v17_P3_runB_lock",
+ "generated_utc": "2026-10-30T18:02:40.440891Z",
+ "nothing_uploaded": true,
+ "posts_made": 0,
+ "phase_at_t0": "p3",
+ "quota_official_per_board_at_t0": {
+  "T1:test": {
+   "used": 1,
+   "limit": 2
+  },
+  "T2:heart:test_extrap": {
+   "used": 1,
+   "limit": 2
+  },
+  "T2:embryo:test_interp": {
+   "used": 1,
+   "limit": 2
+  },
+  "T3:bcatenin": {
+   "used": 1,
+   "limit": 2
+  }
+ },
+ "board_identity_verbatim": {
+  "model": "SHF-donor-transport-v17",
+  "architecture": "Real-cell donor transport with lineage-family composition and within-state change",
+  "agent_framework": "",
+  "agent_model": ""
+ },
+ "upload_order": [
+  "T3:bcatenin",
+  "T2:heart:test_extrap",
+  "T2:embryo:test_interp",
+  "T1:test"
+ ],
+ "boards": {
+  "T1:test": {
+   "id": "T1-DN",
+   "website": {
+    "phase_board": "Final test (P3)",
+    "task": "T1",
+    "setting": null,
+    "mode": null,
+    "target": null,
+    "model": "SHF-donor-transport-v17",
+    "architecture": "Real-cell donor transport with lineage-family composition and within-state change",
+    "agent_framework": "",
+    "agent_model": ""
+   },
+   "file_rebuilt": "out_v17/T1_test/T1-DN.h5ad",
+   "file_delivered": "final_v17/T1_shot2.h5ad",
+   "sha256": "f454057edf13894514e834665c57c9c32d57eeaf91391537a7b03a8b831f11bd",
+   "sha_matches_frozen": true,
+   "frozen_path": "out_v16/T1_test/T1_lswot_l1_h1_k1_depthneutral.h5ad",
+   "n_cells": 5000,
+   "n_genes": 32285,
+   "gate": "PASS",
+   "gate_warns": [],
+   "review": "PASS",
+   "review_file": "final_v17/REVIEW_T1.md",
+   "expected": "71-72",
+   "falsifier": "< 69.4",
+   "shots_left": 1,
+   "construction": "lanes/t1_transport.build_T1(prev=E9.5, donor=E10.5, panel=docs_p3/T1__test.genes.txt, lam=1.0, h=1.0, kappa=1.0, n_cells=5000, seed=7, depth_quantile=1.0, transport=True, depth_neutral=True)"
+  },
+  "T2:heart:test_extrap": {
+   "id": "H-2A",
+   "website": {
+    "phase_board": "Final test (P3)",
+    "task": "T2",
+    "setting": "heart",
+    "mode": "extrap",
+    "target": null,
+    "model": "SHF-donor-transport-v17",
+    "architecture": "Real-cell donor transport with lineage-family composition and within-state change",
+    "agent_framework": "",
+    "agent_model": ""
+   },
+   "file_rebuilt": "out_v17/T2_heart_test_extrap/H-2A.h5ad",
+   "file_delivered": null,
+   "sha256": "68c3eff7c0891e2b38669b5d85530f1e2c217cca532c982c357f30691eb18efc",
+   "sha_matches_frozen": true,
+   "frozen_path": "cache_v15/t2_heart_runB/T2_heart_E12.5_fromE9.5_s2.00_n20000_seed0_v17.h5ad",
+   "n_cells": 20000,
+   "n_genes": 500,
+   "gate": "WARN",
+   "gate_warns": [
+    "contract cells [1000, 34641] differ from the scorer's real limits [500, 25179] (observed rejection 29 Oct)"
+   ],
+   "review": "FAIL",
+   "review_file": "final_v17/REVIEW_T2_heart.md",
+   "expected": "52-55",
+   "falsifier": "< 50.0",
+   "shots_left": 1,
+   "construction": "lanes/t2_heart.build_H(donor_path=data_t2/E9.5.h5ad, scale=2.0, n_cells=20000, comp_weights=None, seed=0, panel_genes=docs_p3/T2__heart__test_extrap.genes.txt)"
+  },
+  "T2:embryo:test_interp": {
+   "id": "E-RM",
+   "website": {
+    "phase_board": "Final test (P3)",
+    "task": "T2",
+    "setting": "embryo",
+    "mode": "interp",
+    "target": null,
+    "model": "SHF-donor-transport-v17",
+    "architecture": "Real-cell donor transport with lineage-family composition and within-state change",
+    "agent_framework": "",
+    "agent_model": ""
+   },
+   "file_rebuilt": "out_v17/T2_embryo_test_interp/E-RM.h5ad",
+   "file_delivered": "final_v17/T2_embryo_shot2.h5ad",
+   "sha256": "c979f9e8f3074c4c8bda32c0b2dd3ef5d80b5106b970f89b10c3a197835a3c30",
+   "sha_matches_frozen": true,
+   "frozen_path": "cache_v15/t2_embryo_runB/E7.75_E-RM_n1000.h5ad",
+   "n_cells": 1000,
+   "n_genes": 497,
+   "gate": "PASS",
+   "gate_warns": [],
+   "review": "PASS",
+   "review_file": "final_v17/REVIEW_T2_embryo.md",
+   "expected": "65.5-74 (~71)",
+   "falsifier": "< 63.4",
+   "shots_left": 1,
+   "construction": "lanes/t2_embryo.build_E(lo=data_p3/E7.5.h5ad, hi=data_t2/E8.0.h5ad, t_frac=0.5, panel=docs_p3/T2__embryo__test_interp.genes.txt, n_cells=1000, n_half=1000, coords='hi', mix_weights=(0.8,0.2), mode='realmix', t_occ=0.4, spread=0.25, m_min=2, w_expr=0.5, seed=0, expr_pick='voxel', xy_target=None, cell_mix=(0.5,0.5))"
+  },
+  "T3:bcatenin": {
+   "id": "K-2B",
+   "website": {
+    "phase_board": "Final test (P3)",
+    "task": "T3",
+    "setting": null,
+    "mode": null,
+    "target": "bcatenin",
+    "model": "SHF-donor-transport-v17",
+    "architecture": "Real-cell donor transport with lineage-family composition and within-state change",
+    "agent_framework": "",
+    "agent_model": ""
+   },
+   "file_rebuilt": "out_v17/T3_bcatenin/K-2B.h5ad",
+   "file_delivered": "final_v17/T3_shot2.h5ad",
+   "sha256": "c9fa65c5fe12f53f1fbb07ef400c051c736c11a667f7385c1ad85aa2e169e0a9",
+   "sha_matches_frozen": true,
+   "frozen_path": "cache_v15/t3_runB/T3_split_mean_50pct_m3.h5ad",
+   "n_cells": 7000,
+   "n_genes": 500,
+   "gate": "PASS",
+   "gate_warns": [],
+   "review": "PASS",
+   "review_file": "final_v17/REVIEW_T3.md",
+   "expected": "~62 if the Gata4 cardiac direction transfers, else 55.1 stands",
+   "falsifier": "< 55.07",
+   "shots_left": 1,
+   "construction": "lanes/t3_delta.apply_delta_frac(wt=data_t2/E8.75.h5ad, delta=mean pan_tissue of extract_response(wt, ko_1), extract_response(wt, ko_2); delta_card=mean lineage; m=3.0, frac=0.5, n_cells=7000, seed=0)"
+  }
+ },
+ "evidence": {
+  "harness_v17_runB.zip": {
+   "path": "evidence_v17/harness_v17_runB.zip",
+   "bytes": 128973,
+   "sha256": "3beb483d4e6e4a7fdf4a8d4a9ebe9af0635801d700ebeda9582b22dc46653158"
+  },
+  "prompts_v17_runB.zip": {
+   "path": "evidence_v17/prompts_v17_runB.zip",
+   "bytes": 141754,
+   "sha256": "8faccfb0bf2cb4a3284d58e2fdf31331e01de8c80ba4853fc11dc0cb5f5ba600"
+  },
+  "trajectory_v17_runB.tar.xz": {
+   "path": "evidence_v17/trajectory_v17_runB.tar.xz",
+   "bytes": 57172,
+   "sha256": "84c5698708d36f33926ce83fcf154d2787adf86ecead01d2c6de4f06adc432d8"
+  }
+ },
+ "report": "final_v17/REPORT_v17.md",
+ "handoff": "final_v17/HANDOFF.md"
+}

@@ -1,0 +1,97 @@
+run_id: v17_P3_runB_lock
+lock:
+  prompt: prompts_v17/virtual_embryo_prompt_v17.md
+  harness: harness_v17.zip
+  config: prompts_v17/run_config_v17.yaml
+  locked_at_utc: '2026-10-30T17:30:38.814143Z'
+paths:
+  root: /Users/keerthi/Desktop/Virtual Embryo Challenge
+  agent_run: /Users/keerthi/Desktop/Virtual Embryo Challenge/agent_run
+  harness: agent_run/harness_v17
+  data_p3: agent_run/data_p3
+  docs_p3: agent_run/docs_p3
+  counts_cache:
+  - agent_run/cache/E8.5_counts.npz
+  - agent_run/cache/E9.5_counts.npz
+  - agent_run/cache_v15/counts/E10.5_counts.npz
+  secrets: agent_run/.secrets/vec_api_key
+  logs: agent_run/logs_v17
+  out: agent_run/out_v17
+  final: agent_run/final_v17
+  frozen_targets: agent_run/runB/FINAL_FILES_frozen_2026-10-30.json
+board:
+  api_base: https://kg.virtualembryo.ai
+  public_base: https://api.virtualembryo.ai
+  contract_url: https://virtualembryo.ai/challenge/panels/index.json
+  boards:
+    T1: T1:test
+    T2_heart: T2:heart:test_extrap
+    T2_embryo: T2:embryo:test_interp
+    T3: T3:bcatenin
+  official_shots_per_board: 2
+  shots_this_run: 0
+  allowed_calls:
+  - phase
+  - quota
+  - me
+  - overall
+  - GET contract
+  deadline_utc: 2026-12-02 23:59:00+00:00
+  no_post_within_hours_of_deadline: 48
+board_identity:
+  model: SHF-donor-transport-v17
+  architecture: Real-cell donor transport with lineage-family composition and within-state change
+  agent_framework: ''
+  agent_model: ''
+time_boxes_hours:
+  wall: 8
+  preflight: 1
+  rebuild: 4
+scorer:
+  veckit_commit: 46d41e63f42a9aab815db20b742feeccd249cb17
+  veckit_version: 0.1.1
+  subsample_fraction: 0.1
+  seeds:
+  - 0
+  - 1
+  - 2
+  - 3
+  - 4
+gate0_recheck:
+  t1_tol: 0.75
+  other_tol: 1.6
+shot2:
+  T1:
+    id: T1-DN
+    sha256: f454057edf13894514e834665c57c9c32d57eeaf91391537a7b03a8b831f11bd
+    build: lanes/t1_transport.build_T1(prev=E9.5, donor=E10.5, panel=docs_p3/T1__test.genes.txt, lam=1.0, h=1.0, kappa=1.0, n_cells=5000, seed=7, depth_quantile=1.0, transport=True, depth_neutral=True)
+    expected: 71-72
+    falsifier: < 69.4
+  T2_heart:
+    id: H-2A
+    sha256: 68c3eff7c0891e2b38669b5d85530f1e2c217cca532c982c357f30691eb18efc
+    build: lanes/t2_heart.build_H(donor_path=data_t2/E9.5.h5ad, scale=2.0, n_cells=20000, comp_weights=None, seed=0, panel_genes=docs_p3/T2__heart__test_extrap.genes.txt)
+    expected: 52-55
+    falsifier: < 50.0
+  T2_embryo:
+    id: E-RM
+    sha256: c979f9e8f3074c4c8bda32c0b2dd3ef5d80b5106b970f89b10c3a197835a3c30
+    build: lanes/t2_embryo.build_E(lo=data_p3/E7.5.h5ad, hi=data_t2/E8.0.h5ad, t_frac=0.5, panel=docs_p3/T2__embryo__test_interp.genes.txt, n_cells=1000, n_half=1000, coords='hi', mix_weights=(0.8,0.2),
+      mode='realmix', t_occ=0.4, spread=0.25, m_min=2, w_expr=0.5, seed=0, expr_pick='voxel', xy_target=None, cell_mix=(0.5,0.5))
+    expected: 65.5-74 (~71)
+    falsifier: < 63.4
+  T3:
+    id: K-2B
+    sha256: c9fa65c5fe12f53f1fbb07ef400c051c736c11a667f7385c1ad85aa2e169e0a9
+    build: lanes/t3_delta.apply_delta_frac(wt=data_t2/E8.75.h5ad, delta=mean pan_tissue of extract_response(wt, ko_1), extract_response(wt, ko_2); delta_card=mean lineage; m=3.0, frac=0.5, n_cells=7000,
+      seed=0)
+    expected: ~62 if the Gata4 cardiac direction transfers, else 55.1 stands
+    falsifier: < 55.07
+evidence:
+  per_file_cap_mb: 200
+  team_cap_mb: 600
+  attach_within_min: 10
+  kinds:
+  - trajectory
+  - prompts
+  - harness

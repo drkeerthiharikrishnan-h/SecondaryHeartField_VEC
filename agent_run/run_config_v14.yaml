@@ -1,0 +1,20 @@
+# run_config_v14.yaml — fill board_identity before launching; nothing else needs editing.
+run_id: v14_T1_oneshot_2026-10-26
+mode: DEV_BOARD            # P2, T1:val board scored; agent reads its own scores and selects
+phase_expected: p2
+deadline_last_T1_submission_utc: "2026-10-26T23:00:00Z"
+wall_clock_hours: 10
+t1_slots_max: 5
+t3_lane: optional          # set to "off" to disable
+t3_slots_max: 3
+t2: off
+api_base: https://kg.virtualembryo.ai
+public_api_base: https://api.virtualembryo.ai
+api_key_file: agent_run/.secrets/vec_api_key
+network_preapproved: [kg.virtualembryo.ai, api.virtualembryo.ai, virtualembryo.ai]
+r1_expected_sha256: 0746105bf375f9cf12b6c3f30aa227e64eb0d7349e42a4f74546431488bf9c69
+board_identity:            # sent verbatim in every submission; the operator fills these
+  model: ""                # e.g. SHF-v14
+  architecture: ""         # reuse the architecture name already declared for T1/T2/T3
+  agent_framework: ""
+  agent_model: ""

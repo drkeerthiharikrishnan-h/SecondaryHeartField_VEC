@@ -1,0 +1,17 @@
+[
+ {
+  "file": "../out_v17/T2_heart_test_extrap/H-2A.h5ad",
+  "board": "T2:heart:test_extrap",
+  "status": "WARN",
+  "n_cells": 20000,
+  "cells_range": "[1000, 34641]",
+  "genes": "match (500 genes, sha a9a553108e19acb6, T2__heart__val_extrap.genes.txt)",
+  "X": "csr_matrix float32 finite=True min=2.51",
+  "rowsum_median": 10000.0,
+  "coords": "spatial_3D(20000, 3)",
+  "fails": [],
+  "warns": [
+   "contract cells [1000, 34641] differ from the scorer's real limits [500, 25179] (observed rejection 29 Oct)"
+  ]
+ }
+]

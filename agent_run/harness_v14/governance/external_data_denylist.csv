@@ -1,0 +1,8 @@
+dataset_id,description,stages,verdict,sha256,reason
+ATLAS_CM_PERMITTED,"atlas_CM_permitted.h5ad (sci-RNA-seq3 CM atlas, prior session)",TS12-TS27,deny,321e657ad1e7c9ce96fdcdf7fc744989a7b175956780847552fa5d9aa41cccf1,contains Theiler stages TS16-TS21 (protected window) in the same file; not provably separable at sample level without re-verification; not needed
+ANY_E9.5<t<=E13.5,"any dataset/sample in the protected window, incl. somite/TS aliases, WT or KO",E9.5<t<=E13.5,deny,,Data PDF p8 protected window
+PRETRAINED_EMBRYO_MODELS,pretrained foundation models/embeddings whose corpus may include E10-E13.5 embryos,-,deny,,absence of protected stages not provable
+CXG_JAX_SCIRNASEQ3,CELLxGENE sci-RNA-seq3 whole-embryo atlas collection (31 datasets; TS12-TS27),TS12-TS27,deny,,every dataset spans TS16-TS21; TS22 overlaps E13.5; not acquired
+GSE154715,Wt1 lineage EPDC/EC scRNA-seq,"E12.5,E14.5,E16.5",deny,,contains an E12.5 sample (protected); not acquired
+GEO_SCREEN_PROTECTED_23,"23 GEO heart series whose title/summary name a stage in (E9.5, E13.5]",window,deny,,see gov_raw/geo_screen.csv; not acquired
+MOSTA_E10.5-E13.5,"MOSTA sections E10.5_*, E11.5_*, E12.5_*, E13.5_* (STDS0000058)",E10.5-E13.5,deny,,protected window; never requested

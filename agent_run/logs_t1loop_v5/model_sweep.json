@@ -1,0 +1,382 @@
+[
+  {
+    "cfg": {
+      "m": 0.0,
+      "c": 1.0,
+      "kappa": 1.0,
+      "prior_beta": 0.0,
+      "prog_beta": 0.0,
+      "mat_beta": 0.0,
+      "state_beta": 0.0,
+      "phi": 0.0,
+      "steps": 1.0
+    },
+    "metrics": {
+      "rho_continuation": 0.25070992217558835,
+      "n_de_genes": 11.25,
+      "mean_abs_delta": 0.004923490574583411,
+      "var_ratio": 0.4309098646044731
+    }
+  },
+  {
+    "cfg": {
+      "m": 0.0,
+      "c": 1.5,
+      "kappa": 1.0,
+      "prior_beta": 0.0,
+      "prog_beta": 0.0,
+      "mat_beta": 0.0,
+      "state_beta": 0.0,
+      "phi": 0.0,
+      "steps": 1.0
+    },
+    "metrics": {
+      "rho_continuation": 0.21894514187271363,
+      "n_de_genes": 42.25,
+      "mean_abs_delta": 0.007489102543331683,
+      "var_ratio": 0.43369752913713455
+    }
+  },
+  {
+    "cfg": {
+      "m": 0.0,
+      "c": 0.5,
+      "kappa": 1.0,
+      "prior_beta": 0.0,
+      "prog_beta": 0.0,
+      "mat_beta": 0.0,
+      "state_beta": 0.0,
+      "phi": 0.0,
+      "steps": 1.0
+    },
+    "metrics": {
+      "rho_continuation": 0.21517068408149373,
+      "n_de_genes": 1.0,
+      "mean_abs_delta": 0.002909892238676548,
+      "var_ratio": 0.4257614016532898
+    }
+  },
+  {
+    "cfg": {
+      "m": 0.0,
+      "c": 2.0,
+      "kappa": 1.0,
+      "prior_beta": 0.0,
+      "prog_beta": 0.0,
+      "mat_beta": 0.0,
+      "state_beta": 0.0,
+      "phi": 0.0,
+      "steps": 1.0
+    },
+    "metrics": {
+      "rho_continuation": 0.17085139457455742,
+      "n_de_genes": 105.5,
+      "mean_abs_delta": 0.010675175581127405,
+      "var_ratio": 0.433417446911335
+    }
+  },
+  {
+    "cfg": {
+      "m": 0.0,
+      "c": 1.5,
+      "kappa": 0.8,
+      "prior_beta": 0.0,
+      "prog_beta": 0.0,
+      "mat_beta": 0.0,
+      "state_beta": 0.0,
+      "phi": 0.0,
+      "steps": 1.0
+    },
+    "metrics": {
+      "rho_continuation": 0.11647284281992372,
+      "n_de_genes": 49.0,
+      "mean_abs_delta": 0.010207806015387177,
+      "var_ratio": 0.47005560994148254
+    }
+  },
+  {
+    "cfg": {
+      "m": 0.0,
+      "c": 2.0,
+      "kappa": 0.8,
+      "prior_beta": 0.0,
+      "prog_beta": 0.0,
+      "mat_beta": 0.0,
+      "state_beta": 0.0,
+      "phi": 0.0,
+      "steps": 1.0
+    },
+    "metrics": {
+      "rho_continuation": 0.10909157367150445,
+      "n_de_genes": 121.25,
+      "mean_abs_delta": 0.013394755311310291,
+      "var_ratio": 0.4676728621125221
+    }
+  },
+  {
+    "cfg": {
+      "m": 0.0,
+      "c": 1.0,
+      "kappa": 0.8,
+      "prior_beta": 0.0,
+      "prog_beta": 0.0,
+      "mat_beta": 0.0,
+      "state_beta": 0.0,
+      "phi": 0.0,
+      "steps": 1.0
+    },
+    "metrics": {
+      "rho_continuation": 0.10764497957851832,
+      "n_de_genes": 12.0,
+      "mean_abs_delta": 0.007577856187708676,
+      "var_ratio": 0.46902377903461456
+    }
+  },
+  {
+    "cfg": {
+      "m": 0.0,
+      "c": 3.0,
+      "kappa": 1.0,
+      "prior_beta": 0.0,
+      "prog_beta": 0.0,
+      "mat_beta": 0.0,
+      "state_beta": 0.0,
+      "phi": 0.0,
+      "steps": 1.0
+    },
+    "metrics": {
+      "rho_continuation": 0.10045859527627685,
+      "n_de_genes": 315.75,
+      "mean_abs_delta": 0.01916452683508396,
+      "var_ratio": 0.42118413001298904
+    }
+  },
+  {
+    "cfg": {
+      "m": 0.0,
+      "c": 3.0,
+      "kappa": 0.8,
+      "prior_beta": 0.0,
+      "prog_beta": 0.0,
+      "mat_beta": 0.0,
+      "state_beta": 0.0,
+      "phi": 0.0,
+      "steps": 1.0
+    },
+    "metrics": {
+      "rho_continuation": 0.0808245815614732,
+      "n_de_genes": 346.5,
+      "mean_abs_delta": 0.021647769957780838,
+      "var_ratio": 0.45006901025772095
+    }
+  },
+  {
+    "cfg": {
+      "m": 0.0,
+      "c": 2.0,
+      "kappa": 0.63,
+      "prior_beta": 0.0,
+      "prog_beta": 0.0,
+      "mat_beta": 0.0,
+      "state_beta": 0.0,
+      "phi": 0.0,
+      "steps": 1.0
+    },
+    "metrics": {
+      "rho_continuation": 0.07130639348843527,
+      "n_de_genes": 151.75,
+      "mean_abs_delta": 0.016987966373562813,
+      "var_ratio": 0.506974458694458
+    }
+  },
+  {
+    "cfg": {
+      "m": 0.0,
+      "c": 0.5,
+      "kappa": 0.8,
+      "prior_beta": 0.0,
+      "prog_beta": 0.0,
+      "mat_beta": 0.0,
+      "state_beta": 0.0,
+      "phi": 0.0,
+      "steps": 1.0
+    },
+    "metrics": {
+      "rho_continuation": 0.07041458391930679,
+      "n_de_genes": 1.25,
+      "mean_abs_delta": 0.005497937556356192,
+      "var_ratio": 0.4652814492583275
+    }
+  },
+  {
+    "cfg": {
+      "m": 0.0,
+      "c": 1.5,
+      "kappa": 0.63,
+      "prior_beta": 0.0,
+      "prog_beta": 0.0,
+      "mat_beta": 0.0,
+      "state_beta": 0.0,
+      "phi": 0.0,
+      "steps": 1.0
+    },
+    "metrics": {
+      "rho_continuation": 0.06312750902026093,
+      "n_de_genes": 59.75,
+      "mean_abs_delta": 0.014021862298250198,
+      "var_ratio": 0.511708527803421
+    }
+  },
+  {
+    "cfg": {
+      "m": 0.0,
+      "c": 3.0,
+      "kappa": 0.63,
+      "prior_beta": 0.0,
+      "prog_beta": 0.0,
+      "mat_beta": 0.0,
+      "state_beta": 0.0,
+      "phi": 0.0,
+      "steps": 1.0
+    },
+    "metrics": {
+      "rho_continuation": 0.0616461376607422,
+      "n_de_genes": 407.0,
+      "mean_abs_delta": 0.024779842235147953,
+      "var_ratio": 0.4836685061454773
+    }
+  },
+  {
+    "cfg": {
+      "m": 0.0,
+      "c": 1.0,
+      "kappa": 0.63,
+      "prior_beta": 0.0,
+      "prog_beta": 0.0,
+      "mat_beta": 0.0,
+      "state_beta": 0.0,
+      "phi": 0.0,
+      "steps": 1.0
+    },
+    "metrics": {
+      "rho_continuation": 0.04426074913446848,
+      "n_de_genes": 15.75,
+      "mean_abs_delta": 0.011636578477919102,
+      "var_ratio": 0.5125661790370941
+    }
+  },
+  {
+    "cfg": {
+      "m": 0.0,
+      "c": 0.5,
+      "kappa": 0.63,
+      "prior_beta": 0.0,
+      "prog_beta": 0.0,
+      "mat_beta": 0.0,
+      "state_beta": 0.0,
+      "phi": 0.0,
+      "steps": 1.0
+    },
+    "metrics": {
+      "rho_continuation": 0.009271833417275565,
+      "n_de_genes": 2.0,
+      "mean_abs_delta": 0.009884938364848495,
+      "var_ratio": 0.5102059096097946
+    }
+  },
+  {
+    "cfg": {
+      "m": 0.25,
+      "c": 0.0,
+      "kappa": 0.8,
+      "prior_beta": 0.0,
+      "prog_beta": 0.0,
+      "mat_beta": 0.0,
+      "state_beta": 0.0,
+      "phi": 0.0,
+      "steps": 1.0
+    },
+    "metrics": {
+      "rho_continuation": 0.005392628473999515,
+      "n_de_genes": 0.0,
+      "mean_abs_delta": 0.0041172432247549295,
+      "var_ratio": 0.4578377977013588
+    }
+  },
+  {
+    "cfg": {
+      "m": 0.0,
+      "c": 0.0,
+      "kappa": 1.0,
+      "prior_beta": 0.0,
+      "prog_beta": 0.0,
+      "mat_beta": 0.0,
+      "state_beta": 0.0,
+      "phi": 0.0,
+      "steps": 1.0
+    },
+    "metrics": {
+      "rho_continuation": -0.019167895038770286,
+      "n_de_genes": 0.0,
+      "mean_abs_delta": 0.001717944018309936,
+      "var_ratio": 0.4188696965575218
+    }
+  },
+  {
+    "cfg": {
+      "m": 0.25,
+      "c": 0.0,
+      "kappa": 0.63,
+      "prior_beta": 0.0,
+      "prog_beta": 0.0,
+      "mat_beta": 0.0,
+      "state_beta": 0.0,
+      "phi": 0.0,
+      "steps": 1.0
+    },
+    "metrics": {
+      "rho_continuation": -0.02368592980890956,
+      "n_de_genes": 0.0,
+      "mean_abs_delta": 0.008735529845580459,
+      "var_ratio": 0.5039672702550888
+    }
+  },
+  {
+    "cfg": {
+      "m": 0.0,
+      "c": 0.0,
+      "kappa": 0.8,
+      "prior_beta": 0.0,
+      "prog_beta": 0.0,
+      "mat_beta": 0.0,
+      "state_beta": 0.0,
+      "phi": 0.0,
+      "steps": 1.0
+    },
+    "metrics": {
+      "rho_continuation": -0.030741216709002865,
+      "n_de_genes": 0.0,
+      "mean_abs_delta": 0.00421653687953949,
+      "var_ratio": 0.4594263359904289
+    }
+  },
+  {
+    "cfg": {
+      "m": 0.0,
+      "c": 0.0,
+      "kappa": 0.63,
+      "prior_beta": 0.0,
+      "prog_beta": 0.0,
+      "mat_beta": 0.0,
+      "state_beta": 0.0,
+      "phi": 0.0,
+      "steps": 1.0
+    },
+    "metrics": {
+      "rho_continuation": -0.038658337632923846,
+      "n_de_genes": 0.0,
+      "mean_abs_delta": 0.008879356551915407,
+      "var_ratio": 0.5055840164422989
+    }
+  }
+]

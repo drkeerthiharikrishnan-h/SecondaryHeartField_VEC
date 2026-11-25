@@ -1,0 +1,49 @@
+{"t": "2026-10-25T15:13:25+00:00", "event": "T3_TEMPLATE", "frac_moved": 0.2092, "q50": 0.4979475736618042, "q90": 1.269199252128601, "top_covarying": {"Wnt2": 0.177, "Gata5": 0.17, "Sfrp5": 0.141, "Tbx5": 0.135, "Prdm6": 0.135, "Cacna2d2": 0.133, "Myl7": 0.133, "Hcn4": 0.13, "Myl4": 0.129, "Arhgap31": 0.122, "Rbm24": 0.116, "Fbxo32": 0.113, "Nebl": 0.113, "Mab21l2": 0.112, "Hand2": 0.107, "Acta2": 0.107, "Homer2": 0.107, "Map1b": 0.106, "Ankrd1": 0.105, "Col5a1": 0.104}}
+{"t": "2026-10-25T15:13:25+00:00", "event": "BUILT", "id": "G1", "set": "covar", "mag": 1.0, "k": 50, "file": "/Users/keerthi/Desktop/Virtual Embryo Challenge/agent_run/submissions_t3/G1.h5ad", "sha256": "b93051e71aeada0882fb5329b8e736adbf9d9c0695fc34ebb409829dad008190", "n_cells": 2483}
+{"t": "2026-10-25T15:13:25+00:00", "event": "BUILT", "id": "G2", "set": "covar", "mag": 0.5, "k": 50, "file": "/Users/keerthi/Desktop/Virtual Embryo Challenge/agent_run/submissions_t3/G2.h5ad", "sha256": "91670c1dd9d088df28d1e28b4f6c82388b94c2d5760358e06b2dc85c5fbe49a4", "n_cells": 2483}
+{"t": "2026-10-25T15:13:25+00:00", "event": "BUILT", "id": "G3", "set": "covar", "mag": 2.0, "k": 50, "file": "/Users/keerthi/Desktop/Virtual Embryo Challenge/agent_run/submissions_t3/G3.h5ad", "sha256": "26db72c1186bd6bba03ff9c94dfd13719aa9525162e75de4392d2dbd3ed50a88", "n_cells": 2483}
+{"t": "2026-10-25T15:13:25+00:00", "event": "BUILT", "id": "G4", "set": "lineage", "mag": 1.0, "k": 50, "file": "/Users/keerthi/Desktop/Virtual Embryo Challenge/agent_run/submissions_t3/G4.h5ad", "sha256": "26aac5b369e91667fb9d24d436cb2a7c68cfdac3e3eab0a328d4f979ee2bd56f", "n_cells": 2483}
+{"t": "2026-10-25T15:13:25+00:00", "event": "BUILT", "id": "G5", "set": "covar", "mag": 1.0, "k": 25, "file": "/Users/keerthi/Desktop/Virtual Embryo Challenge/agent_run/submissions_t3/G5.h5ad", "sha256": "aa9ea3ad8d393c527dc6f83069fa7dc93f013fdb499cc80cf115d92477e024a8", "n_cells": 2483}
+{"t": "2026-10-25T15:13:25+00:00", "event": "BUILT", "id": "G6", "set": "covar", "mag": 1.0, "k": 100, "file": "/Users/keerthi/Desktop/Virtual Embryo Challenge/agent_run/submissions_t3/G6.h5ad", "sha256": "efa9bc67deb45390193ceb314504a8f30f05e58ae820c5c7a1581a0736f240f3", "n_cells": 2483}
+{"t": "2026-10-25T15:13:25+00:00", "event": "BUILT", "id": "G7", "set": "none", "mag": 0.0, "k": 0, "file": "/Users/keerthi/Desktop/Virtual Embryo Challenge/agent_run/submissions_t3/G7.h5ad", "sha256": "4152f3beae37194c7af0801f2efac87ebd24808f02fffbe8c414911d80eb5359", "n_cells": 2483}
+{"t": "2026-10-25T15:13:25+00:00", "event": "BUILT", "id": "G8", "set": "covar", "mag": 1.0, "k": 50, "down_weight": 0.2, "file": "/Users/keerthi/Desktop/Virtual Embryo Challenge/agent_run/submissions_t3/G8.h5ad", "sha256": "88ef30d5ce98ce8ffcf618faa3d114f80e1882cfc2714b37c902773a8777e3bc", "n_cells": 2483}
+{"t": "2026-10-25T15:45:09+00:00", "event": "SUBMIT", "id": "G1", "code": 200, "resp": {"id": "a75eed90a30f4c90b9fc1ad7bd344da7", "status": "awaiting_evidence", "bundle_key": "T3:gata4", "detail": null}}
+{"t": "2026-10-25T15:45:12+00:00", "event": "EVIDENCE", "id": "G1", "kind": "trajectory", "code": 200}
+{"t": "2026-10-25T15:45:13+00:00", "event": "EVIDENCE", "id": "G1", "kind": "prompts", "code": 200}
+{"t": "2026-10-25T15:45:15+00:00", "event": "EVIDENCE", "id": "G1", "kind": "harness", "code": 200}
+{"t": "2026-10-25T15:45:17+00:00", "event": "SUBMIT", "id": "G2", "code": 200, "resp": {"id": "f9d144ca95a24de7ae1d84883a3bd2f0", "status": "awaiting_evidence", "bundle_key": "T3:gata4", "detail": null}}
+{"t": "2026-10-25T15:45:20+00:00", "event": "EVIDENCE", "id": "G2", "kind": "trajectory", "code": 200}
+{"t": "2026-10-25T15:45:21+00:00", "event": "EVIDENCE", "id": "G2", "kind": "prompts", "code": 200}
+{"t": "2026-10-25T15:45:22+00:00", "event": "EVIDENCE", "id": "G2", "kind": "harness", "code": 200}
+{"t": "2026-10-25T15:45:25+00:00", "event": "SUBMIT", "id": "G3", "code": 200, "resp": {"id": "741f811b815540e287df5ed726350073", "status": "awaiting_evidence", "bundle_key": "T3:gata4", "detail": null}}
+{"t": "2026-10-25T15:45:28+00:00", "event": "EVIDENCE", "id": "G3", "kind": "trajectory", "code": 200}
+{"t": "2026-10-25T15:45:30+00:00", "event": "EVIDENCE", "id": "G3", "kind": "prompts", "code": 200}
+{"t": "2026-10-25T15:45:31+00:00", "event": "EVIDENCE", "id": "G3", "kind": "harness", "code": 200}
+{"t": "2026-10-25T15:45:37+00:00", "event": "SUBMIT", "id": "G4", "code": 200, "resp": {"id": "0ea90511228f47a2b86cf3fc3ed22300", "status": "awaiting_evidence", "bundle_key": "T3:gata4", "detail": null}}
+{"t": "2026-10-25T15:45:41+00:00", "event": "EVIDENCE", "id": "G4", "kind": "trajectory", "code": 200}
+{"t": "2026-10-25T15:45:42+00:00", "event": "EVIDENCE", "id": "G4", "kind": "prompts", "code": 200}
+{"t": "2026-10-25T15:45:43+00:00", "event": "EVIDENCE", "id": "G4", "kind": "harness", "code": 200}
+{"t": "2026-10-25T15:45:45+00:00", "event": "SUBMIT", "id": "G5", "code": 200, "resp": {"id": "73941db067024635907c660b25e35525", "status": "awaiting_evidence", "bundle_key": "T3:gata4", "detail": null}}
+{"t": "2026-10-25T15:45:49+00:00", "event": "EVIDENCE", "id": "G5", "kind": "trajectory", "code": 200}
+{"t": "2026-10-25T15:45:50+00:00", "event": "EVIDENCE", "id": "G5", "kind": "prompts", "code": 200}
+{"t": "2026-10-25T15:45:51+00:00", "event": "EVIDENCE", "id": "G5", "kind": "harness", "code": 200}
+{"t": "2026-10-25T15:45:55+00:00", "event": "SUBMIT", "id": "G6", "code": 200, "resp": {"id": "5d4cd087a7054118b8dddc29ce4c0ffc", "status": "awaiting_evidence", "bundle_key": "T3:gata4", "detail": null}}
+{"t": "2026-10-25T15:45:58+00:00", "event": "EVIDENCE", "id": "G6", "kind": "trajectory", "code": 200}
+{"t": "2026-10-25T15:45:59+00:00", "event": "EVIDENCE", "id": "G6", "kind": "prompts", "code": 200}
+{"t": "2026-10-25T15:46:00+00:00", "event": "EVIDENCE", "id": "G6", "kind": "harness", "code": 200}
+{"t": "2026-10-25T15:46:03+00:00", "event": "SUBMIT", "id": "G7", "code": 200, "resp": {"id": "6ce88dbcdc514d828ed0fb4bdeeeffa1", "status": "awaiting_evidence", "bundle_key": "T3:gata4", "detail": null}}
+{"t": "2026-10-25T15:46:06+00:00", "event": "EVIDENCE", "id": "G7", "kind": "trajectory", "code": 200}
+{"t": "2026-10-25T15:46:07+00:00", "event": "EVIDENCE", "id": "G7", "kind": "prompts", "code": 200}
+{"t": "2026-10-25T15:46:08+00:00", "event": "EVIDENCE", "id": "G7", "kind": "harness", "code": 200}
+{"t": "2026-10-25T15:46:11+00:00", "event": "SUBMIT", "id": "G8", "code": 200, "resp": {"id": "6e6bee1a74c740cfa4515edb656f3aff", "status": "awaiting_evidence", "bundle_key": "T3:gata4", "detail": null}}
+{"t": "2026-10-25T15:46:15+00:00", "event": "EVIDENCE", "id": "G8", "kind": "trajectory", "code": 200}
+{"t": "2026-10-25T15:46:16+00:00", "event": "EVIDENCE", "id": "G8", "kind": "prompts", "code": 200}
+{"t": "2026-10-25T15:46:17+00:00", "event": "EVIDENCE", "id": "G8", "kind": "harness", "code": 200}
+{"t": "2026-10-25T15:46:18+00:00", "event": "SCORED", "id": "G1", "status": "scored", "headline": 48.3638}
+{"t": "2026-10-25T15:46:19+00:00", "event": "SCORED", "id": "G2", "status": "scored", "headline": 47.9388}
+{"t": "2026-10-25T15:46:20+00:00", "event": "SCORED", "id": "G3", "status": "scored", "headline": 48.5227}
+{"t": "2026-10-25T15:46:21+00:00", "event": "SCORED", "id": "G4", "status": "scored", "headline": 48.4089}
+{"t": "2026-10-25T15:46:22+00:00", "event": "SCORED", "id": "G5", "status": "scored", "headline": 46.2425}
+{"t": "2026-10-25T15:46:54+00:00", "event": "SCORED", "id": "G6", "status": "scored", "headline": 48.1527}
+{"t": "2026-10-25T15:46:55+00:00", "event": "SCORED", "id": "G7", "status": "scored", "headline": 45.9931}
+{"t": "2026-10-25T15:46:55+00:00", "event": "SCORED", "id": "G8", "status": "scored", "headline": 47.9529}

@@ -1,0 +1,11 @@
+{"t": "2026-10-26T02:58:03Z", "event": "BOARD", "board": "MF", "n_ref": 2482, "n_true": 5374, "n_up": 35, "n_dn": 101, "chance": 0.456, "ceiling_full": {"des": 0.96, "dcs": 0.99, "mmd": 0.0, "css": 0.0}}
+{"t": "2026-10-26T02:58:07Z", "event": "BOARD", "board": "DS", "n_ref": 968, "n_true": 1602, "n_up": 25, "n_dn": 33, "chance": 0.034, "ceiling_full": {"des": 0.89, "dcs": 0.85, "mmd": 0.0, "css": 0.0}}
+{"t": "2026-10-26T02:59:09Z", "event": "DE_SEARCH", "top3": [{"w": {"pb": -1.0, "within": 1.0, "comp": 1.0, "clock": 1.0, "level": -0.5, "lit": 1.0}, "per_board": {"MF": 0.1588, "DS": 0.14795}, "min": 0.14795, "mean": 0.15337499999999998}, {"w": {"pb": -1.0, "within": 1.0, "comp": 1.0, "clock": 0.5, "level": -0.5, "lit": 0.5}, "per_board": {"MF": 0.1545, "DS": 0.1479}, "min": 0.1479, "mean": 0.1512}, {"w": {"pb": -1.0, "within": 1.0, "comp": 1.0, "clock": 0.5, "level": -0.5, "lit": 1.0}, "per_board": {"MF": 0.1508, "DS": 0.1479}, "min": 0.1479, "mean": 0.14934999999999998}]}
+{"t": "2026-10-26T03:00:18Z", "event": "POP_BASE", "cfg": {"w": {"pb": -1.0, "within": 1.0, "comp": 1.0, "clock": 1.0, "level": -0.5, "lit": 1.0}, "c": 1.0, "lam": 0.0, "m": 0.0, "kappa": 1.0, "k": 20}, "per_board": {"MF": {"headline": 50.86, "sd": 0.43, "des": 50.0, "dcs": 51.1, "mmd": 51.6, "css": 50.5}, "DS": {"headline": 55.06, "sd": 0.56, "des": 54.9, "dcs": 56.9, "mmd": 56.7, "css": 50.5}}, "mean": 52.96}
+{"t": "2026-10-26T03:06:28Z", "event": "REJECT", "gen": 1, "flat": 1}
+{"t": "2026-10-26T03:11:08Z", "event": "REJECT", "gen": 2, "flat": 2}
+{"t": "2026-10-26T03:39:49Z", "event": "REJECT", "gen": 3, "flat": 3}
+{"t": "2026-10-26T03:43:32Z", "event": "REJECT", "gen": 4, "flat": 4}
+{"t": "2026-10-26T03:45:55Z", "event": "REJECT", "gen": 5, "flat": 5}
+{"t": "2026-10-26T03:45:55Z", "event": "STOP", "reason": "plateau"}
+{"t": "2026-10-26T03:45:55Z", "event": "DONE", "headline": 52.96}

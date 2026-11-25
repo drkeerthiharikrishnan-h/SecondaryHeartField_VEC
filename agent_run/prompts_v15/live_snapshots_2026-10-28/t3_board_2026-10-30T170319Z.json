@@ -1,0 +1,729 @@
+{
+ "task": "T3",
+ "split": "test",
+ "board": "T3:bcatenin",
+ "phase": "p3",
+ "phase_label": "P3 \u00b7 Final test phase",
+ "shows_scores": true,
+ "updated_at": "2026-10-30T17:03:19+00:00",
+ "partners": [
+  {
+   "team": "EigenLab Yukon",
+   "track": "human",
+   "headline": 59.8595,
+   "rank": null,
+   "prize_eligible": false
+  }
+ ],
+ "reference": [],
+ "rows": [
+  {
+   "rank": 1,
+   "team": "YuXiaoqing",
+   "affiliation": "Independent researcher",
+   "model": "T3-FINAL-dev-d1.1-b0.5",
+   "track": "agent",
+   "headline": 72.818,
+   "metrics": {
+    "de_score": 63.7099,
+    "de_direction": 69.8257,
+    "severity_slope": 96.8075,
+    "mmd_u": 61.1829,
+    "variogram": 58.8102
+   },
+   "scored_at": "2026-10-28T17:01:42+00:00"
+  },
+  {
+   "rank": 2,
+   "team": "SynthSystem",
+   "affiliation": "University of New South Wales",
+   "model": null,
+   "track": "agent",
+   "headline": 68.2681,
+   "metrics": {
+    "de_score": 62.2047,
+    "de_direction": 69.9315,
+    "severity_slope": 86.4568,
+    "mmd_u": 49.9554,
+    "variogram": 56.437
+   },
+   "scored_at": "2026-10-30T09:02:31+00:00"
+  },
+  {
+   "rank": 3,
+   "team": "dzchen",
+   "affiliation": "\u4e2d\u56fd\u79d1\u5b66\u9662\u5e7f\u5dde\u751f\u7269\u533b\u836f\u4e0e\u5065\u5eb7\u7814\u7a76\u9662",
+   "model": "dsh-agent-run2-v4",
+   "track": "agent",
+   "headline": 67.0156,
+   "metrics": {
+    "de_score": 64.753,
+    "de_direction": 67.5444,
+    "severity_slope": 88.653,
+    "mmd_u": 41.4243,
+    "variogram": 44.6181
+   },
+   "scored_at": "2026-10-28T02:27:10+00:00"
+  },
+  {
+   "rank": 4,
+   "team": "human0b",
+   "affiliation": "Independent researcher",
+   "model": "retarget-generic-delta",
+   "track": "human",
+   "headline": 66.7561,
+   "metrics": {
+    "de_score": 64.2294,
+    "de_direction": 71.3046,
+    "severity_slope": 80.2559,
+    "mmd_u": 45.4509,
+    "variogram": 51.7885
+   },
+   "scored_at": "2026-10-28T09:54:28+00:00"
+  },
+  {
+   "rank": 5,
+   "team": "Yupeng Tang",
+   "affiliation": "Independent researcher",
+   "model": "p3b",
+   "track": "agent",
+   "headline": 66.5935,
+   "metrics": {
+    "de_score": 63.7099,
+    "de_direction": 67.8327,
+    "severity_slope": 82.0291,
+    "mmd_u": 48.5067,
+    "variogram": 52.4288
+   },
+   "scored_at": "2026-10-30T05:15:37+00:00"
+  },
+  {
+   "rank": 6,
+   "team": "BTW",
+   "affiliation": "Independent researcher",
+   "model": "ciqfgyy",
+   "track": "human",
+   "headline": 65.9519,
+   "metrics": {
+    "de_score": 63.1987,
+    "de_direction": 71.3518,
+    "severity_slope": 79.0459,
+    "mmd_u": 44.1787,
+    "variogram": 51.1425
+   },
+   "scored_at": "2026-10-30T09:51:29+00:00"
+  },
+  {
+   "rank": 7,
+   "team": "dashuai_REVISE",
+   "affiliation": "SAIS",
+   "model": null,
+   "track": "human",
+   "headline": 64.062,
+   "metrics": {
+    "de_score": 58.5191,
+    "de_direction": 64.8692,
+    "severity_slope": 77.9859,
+    "mmd_u": 53.8351,
+    "variogram": 54.1536
+   },
+   "scored_at": "2026-10-28T06:02:38+00:00"
+  },
+  {
+   "rank": 8,
+   "team": "YB-Salvectors",
+   "affiliation": "Shaoxing Salvectors Biotechnology LTD",
+   "model": "t3bcat_monostretch_b3087_n7449_shot2",
+   "track": "agent",
+   "headline": 63.4806,
+   "metrics": {
+    "de_score": 54.861,
+    "de_direction": 61.0233,
+    "severity_slope": 87.6383,
+    "mmd_u": 49.1736,
+    "variogram": 49.4503
+   },
+   "scored_at": "2026-10-30T00:20:41+00:00"
+  },
+  {
+   "rank": 9,
+   "team": "angel",
+   "affiliation": "freelancer",
+   "model": "r3-avgmix",
+   "track": "human",
+   "headline": 63.1424,
+   "metrics": {
+    "de_score": 56.0285,
+    "de_direction": 64.2971,
+    "severity_slope": 81.9557,
+    "mmd_u": 46.6426,
+    "variogram": 52.1694
+   },
+   "scored_at": "2026-10-30T02:16:49+00:00"
+  },
+  {
+   "rank": 10,
+   "team": "my_team",
+   "affiliation": "SAIS",
+   "model": null,
+   "track": "human",
+   "headline": 62.6145,
+   "metrics": {
+    "de_score": 58.0875,
+    "de_direction": 63.668,
+    "severity_slope": 74.6425,
+    "mmd_u": 52.7704,
+    "variogram": 53.4769
+   },
+   "scored_at": "2026-10-28T04:35:05+00:00"
+  },
+  {
+   "rank": 11,
+   "team": "REVISE",
+   "affiliation": "SAIS",
+   "model": null,
+   "track": "human",
+   "headline": 62.6145,
+   "metrics": {
+    "de_score": 58.0875,
+    "de_direction": 63.668,
+    "severity_slope": 74.6425,
+    "mmd_u": 52.7704,
+    "variogram": 53.4769
+   },
+   "scored_at": "2026-10-28T04:35:51+00:00"
+  },
+  {
+   "rank": 12,
+   "team": "Eternal Existence",
+   "affiliation": "Hangzhou Weiyin Technology Co., Ltd",
+   "model": "EE_T3_bcat_K4H2",
+   "track": "human",
+   "headline": 61.5943,
+   "metrics": {
+    "de_score": 56.8336,
+    "de_direction": 64.0084,
+    "severity_slope": 84.3523,
+    "mmd_u": 38.4448,
+    "variogram": 35.508
+   },
+   "scored_at": "2026-10-30T01:20:09+00:00"
+  },
+  {
+   "rank": 13,
+   "team": "4200",
+   "affiliation": "NYU",
+   "model": null,
+   "track": "human",
+   "headline": 60.743,
+   "metrics": {
+    "de_score": 56.4299,
+    "de_direction": 60.6872,
+    "severity_slope": 84.7949,
+    "mmd_u": 32.2339,
+    "variogram": 44.6935
+   },
+   "scored_at": "2026-10-28T03:01:09+00:00"
+  },
+  {
+   "rank": 14,
+   "team": "4224",
+   "affiliation": "UCSD",
+   "model": null,
+   "track": "human",
+   "headline": 60.743,
+   "metrics": {
+    "de_score": 56.4299,
+    "de_direction": 60.6872,
+    "severity_slope": 84.7949,
+    "mmd_u": 32.2339,
+    "variogram": 44.6935
+   },
+   "scored_at": "2026-10-28T02:18:28+00:00"
+  },
+  {
+   "rank": 15,
+   "team": "High",
+   "affiliation": "The Chinese University of Hong Kong",
+   "model": "CHRONOS-ALL-R4-Targetfusion",
+   "track": "human",
+   "headline": 60.743,
+   "metrics": {
+    "de_score": 56.4299,
+    "de_direction": 60.6872,
+    "severity_slope": 84.7949,
+    "mmd_u": 32.2339,
+    "variogram": 44.6935
+   },
+   "scored_at": "2026-10-28T03:51:38+00:00"
+  },
+  {
+   "rank": 16,
+   "team": "KanyeWest",
+   "affiliation": "SundayService",
+   "model": "1029-1501",
+   "track": "human",
+   "headline": 60.4242,
+   "metrics": {
+    "de_score": 57.2467,
+    "de_direction": 60.1862,
+    "severity_slope": 74.2663,
+    "mmd_u": 48.6189,
+    "variogram": 47.5353
+   },
+   "scored_at": "2026-10-29T07:02:30+00:00"
+  },
+  {
+   "rank": 17,
+   "team": "AmadeusBio",
+   "affiliation": "Independent researcher",
+   "model": "stageblend_p050 (T3-STAGEBLEND-20261029)",
+   "track": "human",
+   "headline": 60.238,
+   "metrics": {
+    "de_score": 55.6327,
+    "de_direction": 60.8434,
+    "severity_slope": 79.3665,
+    "mmd_u": 41.1405,
+    "variogram": 44.4862
+   },
+   "scored_at": "2026-10-29T04:56:54+00:00"
+  },
+  {
+   "rank": 18,
+   "team": "Nine Realm Moon",
+   "affiliation": "Sun Yat-sen University",
+   "model": "vec_stage1_ko_transfer_a0.70",
+   "track": "human",
+   "headline": 60.1802,
+   "metrics": {
+    "de_score": 53.7412,
+    "de_direction": 55.9718,
+    "severity_slope": 80.4778,
+    "mmd_u": 53.4754,
+    "variogram": 44.1046
+   },
+   "scored_at": "2026-10-29T14:47:03+00:00"
+  },
+  {
+   "rank": 19,
+   "team": "Heisenberg",
+   "affiliation": "LinGang Lab",
+   "model": "t3_bcatenin_m006_gata4_template_v1",
+   "track": "human",
+   "headline": 59.2651,
+   "metrics": {
+    "de_score": 55.6327,
+    "de_direction": 59.4847,
+    "severity_slope": 71.0769,
+    "mmd_u": 46.1306,
+    "variogram": 54.9901
+   },
+   "scored_at": "2026-10-30T02:04:17+00:00"
+  },
+  {
+   "rank": 20,
+   "team": "Latent Relay 2026",
+   "affiliation": "Independent researcher",
+   "model": "lock-03",
+   "track": "agent",
+   "headline": 57.948,
+   "metrics": {
+    "de_score": 55.2458,
+    "de_direction": 58.2447,
+    "severity_slope": 67.2163,
+    "mmd_u": 50.2767,
+    "variogram": 49.698
+   },
+   "scored_at": "2026-10-29T10:17:55+00:00"
+  },
+  {
+   "rank": 21,
+   "team": "VCDesign",
+   "affiliation": "UM",
+   "model": "Xihe",
+   "track": "human",
+   "headline": 57.7051,
+   "metrics": {
+    "de_score": 54.861,
+    "de_direction": 55.7305,
+    "severity_slope": 68.3787,
+    "mmd_u": 51.7629,
+    "variogram": 50.0995
+   },
+   "scored_at": "2026-10-28T08:50:27+00:00"
+  },
+  {
+   "rank": 22,
+   "team": "bingo",
+   "affiliation": "Independent researcher",
+   "model": "E8.75 Ctnnb1 KO decouple e005 prediction",
+   "track": "agent",
+   "headline": 55.6944,
+   "metrics": {
+    "de_score": 53.7412,
+    "de_direction": 56.975,
+    "severity_slope": 61.7409,
+    "mmd_u": 48.9089,
+    "variogram": 50.3003
+   },
+   "scored_at": "2026-10-30T06:03:20+00:00"
+  },
+  {
+   "rank": 23,
+   "team": "jiyang",
+   "affiliation": "Independent researcher",
+   "model": "P3-T3-CTNNB1-sharedCM-intrinsic-v1",
+   "track": "human",
+   "headline": 55.4938,
+   "metrics": {
+    "de_score": 54.1104,
+    "de_direction": 56.1176,
+    "severity_slope": 61.144,
+    "mmd_u": 49.6456,
+    "variogram": 49.8472
+   },
+   "scored_at": "2026-10-28T16:22:28+00:00"
+  },
+  {
+   "rank": 24,
+   "team": "lllp",
+   "affiliation": "13595456457",
+   "model": null,
+   "track": "human",
+   "headline": 55.1734,
+   "metrics": {
+    "de_score": 53.0207,
+    "de_direction": 56.3885,
+    "severity_slope": 61.1298,
+    "mmd_u": 48.8876,
+    "variogram": 50.2641
+   },
+   "scored_at": "2026-10-30T08:29:30+00:00"
+  },
+  {
+   "rank": 25,
+   "team": "Second Heart Field",
+   "affiliation": "Independent Researcher",
+   "model": null,
+   "track": "agent",
+   "headline": 55.0659,
+   "metrics": {
+    "de_score": 51.9741,
+    "de_direction": 54.5669,
+    "severity_slope": 73.0266,
+    "mmd_u": 37.3929,
+    "variogram": 38.6021
+   },
+   "scored_at": "2026-10-29T06:05:44+00:00"
+  },
+  {
+   "rank": 26,
+   "team": "oxtium-ai",
+   "affiliation": "oxtium",
+   "model": "E8.75 Ctnnb1 KO mlpdir e005 prediction",
+   "track": "human",
+   "headline": 54.4072,
+   "metrics": {
+    "de_score": 52.3193,
+    "de_direction": 54.0438,
+    "severity_slope": 60.9081,
+    "mmd_u": 49.5578,
+    "variogram": 50.3317
+   },
+   "scored_at": "2026-10-30T06:44:52+00:00"
+  },
+  {
+   "rank": 27,
+   "team": "\u54c8\u5409\u7c73\u62ef\u6551\u4e16\u754c",
+   "affiliation": "Harbin Institute of technology",
+   "model": "P90-KO_ABS-CTNNB1",
+   "track": "human",
+   "headline": 53.7424,
+   "metrics": {
+    "de_score": 57.6658,
+    "de_direction": 66.2205,
+    "severity_slope": 50.0,
+    "mmd_u": 35.7545,
+    "variogram": 38.7123
+   },
+   "scored_at": "2026-10-28T15:47:45+00:00"
+  },
+  {
+   "rank": 28,
+   "team": "chris_vas",
+   "affiliation": "Independent researcher",
+   "model": "r04-transport",
+   "track": "agent",
+   "headline": 53.6322,
+   "metrics": {
+    "de_score": 55.2458,
+    "de_direction": 64.6702,
+    "severity_slope": 50.0,
+    "mmd_u": 42.5785,
+    "variogram": 41.0182
+   },
+   "scored_at": "2026-10-29T17:52:02+00:00"
+  },
+  {
+   "rank": 29,
+   "team": "Virtual",
+   "affiliation": "Independent researcher",
+   "model": null,
+   "track": "human",
+   "headline": 51.9506,
+   "metrics": {
+    "de_score": 51.6333,
+    "de_direction": 61.0618,
+    "severity_slope": 50.0,
+    "mmd_u": 42.9319,
+    "variogram": 44.292
+   },
+   "scored_at": "2026-10-30T17:03:13+00:00"
+  },
+  {
+   "rank": 30,
+   "team": "Naazimsnh02",
+   "affiliation": "Independent researcher",
+   "model": "PopTransport-v4 T3-bcatenin A-campaign",
+   "track": "human",
+   "headline": 50.7107,
+   "metrics": {
+    "de_score": 53.7412,
+    "de_direction": 59.767,
+    "severity_slope": 50.0,
+    "mmd_u": 34.7171,
+    "variogram": 37.2568
+   },
+   "scored_at": "2026-10-30T06:30:39+00:00"
+  },
+  {
+   "rank": 31,
+   "team": "Ablation",
+   "affiliation": "Irvine Valley College",
+   "model": "m58d5ef5f",
+   "track": "agent",
+   "headline": 50.6893,
+   "metrics": {
+    "de_score": 53.7412,
+    "de_direction": 60.0372,
+    "severity_slope": 50.0,
+    "mmd_u": 35.6257,
+    "variogram": 34.7824
+   },
+   "scored_at": "2026-10-28T06:00:14+00:00"
+  },
+  {
+   "rank": 32,
+   "team": "Brahma",
+   "affiliation": "Independent researcher",
+   "model": "wt_identity",
+   "track": "human",
+   "headline": 50.5865,
+   "metrics": {
+    "de_score": 50.9679,
+    "de_direction": 51.547,
+    "severity_slope": 50.0,
+    "mmd_u": 49.1018,
+    "variogram": 50.2143
+   },
+   "scored_at": "2026-10-29T23:08:55+00:00"
+  },
+  {
+   "rank": 33,
+   "team": "Glenn Quagmire",
+   "affiliation": "Independent researcher",
+   "model": "p3_T3_Ctnnb1_GSE78125_logratio_gate_parent2",
+   "track": "human",
+   "headline": 50.0348,
+   "metrics": {
+    "de_score": 49.6846,
+    "de_direction": 51.8032,
+    "severity_slope": 50.0,
+    "mmd_u": 48.008,
+    "variogram": 48.9702
+   },
+   "scored_at": "2026-10-28T07:08:47+00:00"
+  },
+  {
+   "rank": 34,
+   "team": "wzb",
+   "affiliation": "Independent researcher",
+   "model": null,
+   "track": "human",
+   "headline": 49.8643,
+   "metrics": {
+    "de_score": 50.6402,
+    "de_direction": 58.6286,
+    "severity_slope": 50.0,
+    "mmd_u": 31.7739,
+    "variogram": 46.278
+   },
+   "scored_at": "2026-10-29T13:15:47+00:00"
+  },
+  {
+   "rank": 35,
+   "team": "llp0503",
+   "affiliation": "Independent researcher",
+   "model": null,
+   "track": "human",
+   "headline": 49.0342,
+   "metrics": {
+    "de_score": 48.7644,
+    "de_direction": 58.7494,
+    "severity_slope": 50.0,
+    "mmd_u": 19.3541,
+    "variogram": 61.1877
+   },
+   "scored_at": "2026-10-28T09:09:07+00:00"
+  },
+  {
+   "rank": 36,
+   "team": "khj1222",
+   "affiliation": "Independent researcher",
+   "model": "P3T3-S1",
+   "track": "human",
+   "headline": 48.8055,
+   "metrics": {
+    "de_score": 53.7412,
+    "de_direction": 57.2982,
+    "severity_slope": 50.0,
+    "mmd_u": 27.7324,
+    "variogram": 31.6332
+   },
+   "scored_at": "2026-10-28T11:09:17+00:00"
+  },
+  {
+   "rank": 37,
+   "team": "GISL",
+   "affiliation": "Columbia University",
+   "model": "GISL_T3_stageoffset_withintype_cons_lm",
+   "track": "human",
+   "headline": 48.6879,
+   "metrics": {
+    "de_score": 51.2999,
+    "de_direction": 57.6937,
+    "severity_slope": 50.0,
+    "mmd_u": 30.5553,
+    "variogram": 33.8484
+   },
+   "scored_at": "2026-10-27T22:14:10+00:00"
+  },
+  {
+   "rank": 38,
+   "team": "The Inventors of the Zipper",
+   "affiliation": "Independent Researcher",
+   "model": "fine-tune",
+   "track": "human",
+   "headline": 48.294,
+   "metrics": {
+    "de_score": 44.3818,
+    "de_direction": 49.351,
+    "severity_slope": 50.0,
+    "mmd_u": 52.3921,
+    "variogram": 48.1825
+   },
+   "scored_at": "2026-10-30T12:02:27+00:00"
+  },
+  {
+   "rank": 39,
+   "team": "Kannappan",
+   "affiliation": "Independent researcher",
+   "model": "Parallax-WT-Identity-Fallback-P3-v1",
+   "track": "human",
+   "headline": 48.2227,
+   "metrics": {
+    "de_score": 47.0249,
+    "de_direction": 47.3715,
+    "severity_slope": 50.0,
+    "mmd_u": 48.7105,
+    "variogram": 49.0884
+   },
+   "scored_at": "2026-10-28T00:16:26+00:00"
+  },
+  {
+   "rank": 40,
+   "team": "rpinho",
+   "affiliation": "Independent researcher",
+   "model": null,
+   "track": "agent",
+   "headline": 47.5475,
+   "metrics": {
+    "de_score": 48.1704,
+    "de_direction": 55.6378,
+    "severity_slope": 50.0,
+    "mmd_u": 32.6439,
+    "variogram": 34.6207
+   },
+   "scored_at": "2026-10-29T11:48:25+00:00"
+  },
+  {
+   "rank": 41,
+   "team": "Flying Dutchman",
+   "affiliation": "Independent researcher",
+   "model": "p3-t3-sharedko-mesp1-lineage-v1",
+   "track": "human",
+   "headline": 47.1606,
+   "metrics": {
+    "de_score": 45.664,
+    "de_direction": 54.9037,
+    "severity_slope": 50.0,
+    "mmd_u": 31.807,
+    "variogram": 42.7331
+   },
+   "scored_at": "2026-10-28T09:30:27+00:00"
+  },
+  {
+   "rank": 42,
+   "team": "Team K",
+   "affiliation": "Independent researcher",
+   "model": "p3-t3-stageonly-mesp1-lineage-gate-v1",
+   "track": "human",
+   "headline": 47.1406,
+   "metrics": {
+    "de_score": 45.664,
+    "de_direction": 54.8975,
+    "severity_slope": 50.0,
+    "mmd_u": 31.8522,
+    "variogram": 42.4339
+   },
+   "scored_at": "2026-10-28T07:55:02+00:00"
+  },
+  {
+   "rank": 43,
+   "team": "OutOfMemory",
+   "affiliation": "LuxCarta Technology",
+   "model": "OutOfMemory P3 T3 shotB (WT comp, Gata4-slide measurement)",
+   "track": "human",
+   "headline": 46.7029,
+   "metrics": {
+    "de_score": 45.403,
+    "de_direction": 56.4377,
+    "severity_slope": 50.0,
+    "mmd_u": 31.6901,
+    "variogram": 33.3715
+   },
+   "scored_at": "2026-10-28T10:37:24+00:00"
+  },
+  {
+   "rank": 44,
+   "team": "Niche",
+   "affiliation": "Independent researcher",
+   "model": null,
+   "track": "human",
+   "headline": 43.3682,
+   "metrics": {
+    "de_score": 47.0249,
+    "de_direction": 57.1934,
+    "severity_slope": 50.0,
+    "mmd_u": 7.5683,
+    "variogram": 19.4269
+   },
+   "scored_at": "2026-10-29T18:34:28+00:00"
+  }
+ ],
+ "counts": {
+  "teams": 44
+ },
+ "note": null
+}

@@ -1,0 +1,288 @@
+rank,team,track,aff,pk,T1,heart,embryo,T3,T2,total
+1,Spring,human,Guangxi Medical University,,78.0121,74.2456,68.2607,76.653,71.25315,225.91825
+2,Yang,human,Sichuan university,,78.3282,66.5095,77.3357,73.2865,71.9226,223.53730000000002
+3,Independent,human,Independent researcher,,79.9656,65.476,71.7441,73.1959,68.61005,221.77155
+4,Partytime,human,CUHK,,80.0895,62.8658,72.6801,73.5887,67.77295,221.45114999999998
+5,VES,human,Independent researcher,,73.5423,69.6912,77.1301,73.4516,73.41065,220.40455
+6,ya,human,independent,,83.6355,60.274,65.5955,73.1208,62.93475,219.69105
+7,Luke Finigan,human,independent,,74.4745,68.977,74.843,71.2987,71.91,217.6832
+1,GoodCell,agent,IIE,,76.6683,74.7016,69.8263,68.4982,72.26395,217.43045
+8,hk-embryo,human,Independent researcher,,79.0088,60.4793,73.2881,71.1182,66.8837,217.01069999999999
+9,aoaoao,human,Independent researcher,,76.6175,61.5578,78.0061,69.0979,69.78195,215.49734999999998
+2,JLShen,agent,University of Alberta,,77.0678,66.415,73.6135,68.3844,70.01425,215.46645
+10,Jiyang,human,tuiyan.ai,,80.76,64.8428,70.6927,66.8825,67.76775,215.41025000000002
+11,OK,human,Independent researcher,,76.6019,72.3563,67.3038,67.2575,69.83005,213.68945
+12,syouya_tobita,human,Independent researcher,,80.8722,57.0914,69.0855,67.3844,63.088449999999995,211.34505000000001
+13,KanyeWest,human,SundayService,,76.5321,54.0348,72.7003,71.4321,63.367549999999994,211.33175
+14,kk-bot-ai,human,Independent researcher,,77.5165,59.0941,70.4778,67.007,64.78595,209.30945
+15,sxnx,human,Independent researcher,,76.0825,62.6754,69.8581,66.3454,66.26675,208.69465
+16,judges_nerve,human,Independent researcher,,69.858,54.5938,76.4485,69.9412,65.52115,205.32035000000002
+17,rose,human,SIT,,74.5152,60.1694,64.8376,68.0195,62.5035,205.0382
+3,idle_gpu,agent,independent researcher,,72.7349,60.4695,68.443,67.7281,64.45625,204.91924999999998
+4,Rafael,agent,Independent Researcher,,71.5687,54.3216,68.9018,71.6919,61.6117,204.8723
+5,QQGroup,agent,UCAS_SCST,,69.9254,73.0538,59.2126,68.5128,66.1332,204.57139999999998
+18,popo,human,Independent researcher,,72.5703,50.8298,69.5235,70.8889,60.176649999999995,203.63585
+19,egan,human,Independent researcher,,70.9467,59.2222,68.7789,68.5718,64.00055,203.51905
+20,oxtium-ai,human,oxtium,,71.7886,49.6656,71.3581,70.6967,60.511849999999995,202.99715
+21,Eternal Existence,human,"Hangzhou Weiyin Technology Co., Ltd",,77.4244,43.2072,72.0708,67.6891,57.639,202.7525
+22,origin of life,human,dauphine university,,72.2074,57.1774,69.5118,66.8459,63.3446,202.3979
+23,Luminescent,human,Hubei University of Economic,,70.08,61.8761,66.7699,67.9575,64.32300000000001,202.3605
+24,ppxn,human,KKK,,74.2219,52.7598,70.9088,65.9908,61.8343,202.047
+25,cc,human,Independent researcher,,81.4985,59.5416,77.1276,51.7207,68.3346,201.5538
+6,momo,agent,Independent researcher,,73.5333,49.7541,70.678,67.4507,60.216049999999996,201.20004999999998
+26,kai,human,independent,,68.6,55.0514,71.0178,68.9479,63.0346,200.58249999999998
+27,oxtium,human,深圳津渡生物医学科技有限公司,,71.1254,49.4445,68.1349,70.3394,58.789699999999996,200.2545
+28,DDDXY Team,human,PKD,,72.196,51.1509,70.7582,66.672,60.95455,199.82254999999998
+7,qingshan,agent,Fujian Agriculture and Forestry University,,73.586,49.1421,69.4928,66.5385,59.31745,199.44195
+29,望有幸,human,浙江工商大学,,73.9196,54.1429,68.5394,63.9807,61.34115,199.24145
+8,ChickenAssassin,agent,Independent researcher,,73.6362,46.1315,68.6976,68.1203,57.41455,199.17105
+30,No free lunch,human,National Taiwan University,,71.4319,44.888,71.1762,69.5839,58.0321,199.0479
+31,.test,human,independent,,69.7302,63.2468,66.8214,64.2344,65.0341,198.99869999999999
+9,SynthSystem,agent,University of New South Wales,,70.3532,50.7161,69.4694,68.2681,60.092749999999995,198.71405
+32,Independent researcher 110301,human,Independent researcher,,69.858,54.5938,63.1272,69.9412,58.8605,198.6597
+33,zzz,human,独立研究员,,75.7372,58.857,71.7732,57.5066,65.3151,198.5589
+10,SKT BioDynamics,agent,National Taiwan University,,72.1396,48.7574,70.326,66.681,59.54169999999999,198.3623
+34,TerribleTeam,human,Independent Researcher,,69.8373,49.1526,68.6615,68.0819,58.90705,196.82625000000002
+35,TeamDino,human,Columbia University,,75.2316,37.3904,66.2844,69.5625,51.8374,196.63150000000002
+11,Pipixia,agent,gibh,,68.2585,52.4573,70.678,66.7668,61.56765,196.59295
+36,err,human,Independent researcher,,72.7644,51.5748,70.7582,62.0475,61.1665,195.9784
+12,MorphogenAutomation,agent,Independent Researcher,,68.467,49.1526,69.1395,68.0819,59.14605,195.69495
+13,Yupeng Tang,agent,Independent researcher,,68.3202,49.6101,71.1572,66.5935,60.38365,195.29735
+14,Latent Relay 2026,agent,Independent researcher,,72.5309,61.6161,67.9779,57.948,64.797,195.2759
+37,Composition,human,Independent researcher,,69.967,56.0284,73.4949,60.0191,64.76165,194.74775
+38,DanaRaphael Team,human,THU,,72.0584,51.296,70.7582,61.3413,61.027100000000004,194.42680000000001
+39,Heisenberg,human,LinGang Lab,,71.0956,50.812,74.9257,59.2651,62.86885,193.22955000000002
+40,beeeseee,human,beseg,,70.8635,56.3844,64.6492,61.8359,60.516799999999996,193.21620000000001
+41,NeonMarmalade,human,Independent researcher,,69.6178,50.3049,69.705,62.0716,60.00495,191.69435
+42,PKU_CarlLab,human,PKU,,70.981,47.4001,69.7198,62.1486,58.55995,191.68955
+15,YuXiaoqing,agent,Independent researcher,,65.7371,39.6715,66.1379,72.818,52.904700000000005,191.4598
+16,AutoBio,agent,UC Berkeley,,72.6356,51.8097,69.2192,58.2612,60.51445,191.41125
+43,Haiku,human,Independent researcher,,72.2074,51.9516,65.3953,60.3674,58.67345,191.24825
+44,VCDesign,human,UM,,74.4917,48.4866,69.5709,57.7051,59.02875,191.22555
+45,腾小腾,human,dong2002319@gmail.com,,73.284,61.7609,66.8944,53.5961,64.32765,191.20775
+46,angel,human,freelancer,,70.1577,49.6314,66.0998,63.1424,57.8656,191.16570000000002
+47,The Null Hypothesis,human,Permanence Bio,,70.8665,65.0917,75.4827,49.9667,70.2872,191.12040000000002
+48,S2WISH,human,Independent researcher,,72.4079,50.1609,66.6649,59.9106,58.4129,190.7314
+49,GoodBoy,human,Independent researcher,,73.8626,51.1509,70.7582,55.7157,60.95455,190.53285
+50,LAB,human,The Chinese University of Hong Kong,,76.5703,43.9819,64.6427,59.3751,54.31230000000001,190.2577
+17,mimikyu,agent,Korea Research Institute of Bioscience and Biotechnology (KRIBB),,74.2105,58.0246,70.7424,51.2014,64.3835,189.7954
+18,YB-Salvectors,agent,Shaoxing Salvectors Biotechnology LTD,,63.4135,52.022,73.5265,63.4806,62.774249999999995,189.66835
+19,bingo,agent,Independent researcher,,74.4309,48.1208,70.8578,55.6944,59.4893,189.6146
+51,teamSamsung,human,Independent Researcher,,63.4371,42.5938,74.8763,67.1816,58.73505,189.35375
+20,ryanleeai,agent,Independent,,68.6545,49.1549,66.2414,62.9953,57.69815,189.34795
+52,REVISE,human,SAIS,,62.248,56.1929,72.7203,62.6145,64.4566,189.3191
+53,MorphoGenesis,human,Independent researcher,,73.0877,47.5862,70.7174,56.9742,59.151799999999994,189.2137
+54,4224,human,UCSD,,69.1234,53.391,65.1744,60.743,59.282700000000006,189.1491
+55,4200,human,NYU,,69.1234,53.391,65.1744,60.743,59.282700000000006,189.1491
+21,Rui Codex,agent,Independent researcher,,66.7603,45.5957,68.5061,65.2512,57.0509,189.0624
+56,Kannappan,human,Independent researcher,,69.3598,48.6414,68.6019,60.8353,58.62165,188.81675
+57,AmadeusBio,human,Independent researcher,,71.7973,44.1651,68.2969,60.238,56.230999999999995,188.2663
+58,Naazimsnh02,human,Independent researcher,,72.8318,60.5512,67.6934,50.7107,64.1223,187.6648
+22,VEmbryo-Agent,agent,Beihang University,,69.9389,47.0607,66.3713,60.9821,56.716,187.637
+23,chris_vas,agent,Independent researcher,,74.9938,48.7221,68.3458,53.6322,58.53395,187.15994999999998
+59,DuckDuckGoGo,human,UCLA,,76.1184,,75.6165,73.1986,37.80825,187.12525
+60,Garden of sinners,human,Chinese University of HongKong,,71.2345,50.0685,61.3672,59.9547,55.71785,186.90705
+61,kkkkk,human,独立研究者,,77.7261,71.7496,,73.2074,35.8748,186.8083
+62,High,human,The Chinese University of Hong Kong,,69.1234,47.9574,65.1744,60.743,56.5659,186.4323
+63,VelvetThunder,human,Independent researcher,,69.6178,50.3049,70.7582,55.1615,60.53155,185.31085000000002
+64,GISL,human,Columbia University,,75.7819,54.4199,67.1063,48.6879,60.7631,185.2329
+24,DataHead,agent,University of Iowa,,68.8099,49.4069,66.6656,58.043,58.036249999999995,184.88915
+25,445researchers,agent,Independent researcher,,71.2785,54.4729,71.9436,49.9353,63.20825000000001,184.42205
+65,eins,human,Independent researcher,,68.769,42.3773,69.8601,59.3712,56.118700000000004,184.2589
+66,Cloud‑IntelliPharm,human,Yunnan Normal University,,76.2067,47.8501,66.093,50.8327,56.97155,184.01095
+26,Ablation,agent,Irvine Valley College,,73.0618,50.8952,69.1235,50.6893,60.009350000000005,183.76045000000002
+67,NIAS - UFV,human,Federal University of Viçosa,,68.9275,50.8583,69.869,54.0237,60.36365,183.31484999999998
+27,GenMI,agent,Mohamed bin Zayed University of Artificial Intelligence,,73.375,53.8787,70.6557,47.5013,62.2672,183.14350000000002
+68,RadiatorSprings,human,Independent researcher,,70.3813,34.0724,67.0572,61.957,50.5648,182.9031
+69,Team K,human,Independent researcher,,71.1369,62.7972,66.4475,47.1406,64.62235,182.89985
+70,TimTim12,human,CMU,,75.292,,70.2541,72.2048,35.12705,182.62385
+71,"Zhang,Ting-He",human,SCUT,,72.1344,46.6612,69.2401,51.7505,57.950649999999996,181.83555
+72,Flying Dutchman,human,Independent researcher,,71.2427,49.6144,70.7237,50.2093,60.16905,181.62105
+28,dzchen,agent,中国科学院广州生物医药与健康研究院,,56.8326,52.7612,62.7415,67.0156,57.75135,181.59955000000002
+29,Wallis,agent,Independent researcher,,70.8171,55.713,69.436,47.8849,62.5745,181.2765
+73,jileelab,human,Soongsil University,,70.2683,47.4188,65.6889,54.2989,56.55385,181.12105
+30,agent-team,agent,The ohio state university,,68.1049,50.1897,66.9373,54.156,58.5635,180.8244
+74,maryambani,human,Université de Montréal,,69.9254,50.3868,68.4984,51.449,59.4426,180.817
+75,Ye Lab,human,The Hong Kong Polytechnic University,,70.2919,49.4384,60.0118,55.3828,54.7251,180.3998
+31,Sophie555,agent,Independent researcher,,69.7172,50.14,67.2104,51.6276,58.675200000000004,180.02
+76,Alex,human,Independent researcher,,65.7932,57.9727,66.9378,51.4663,62.45525,179.71474999999998
+77,J,human,independent,,63.8147,52.4267,70.6231,54.3411,61.524899999999995,179.6807
+32,Second Heart Field,agent,Independent Researcher,,68.5552,48.4289,63.4151,55.0659,55.922,179.54309999999998
+78,NTU gogogo,human,Nanyang Techonological University,,69.588,47.1112,68.2988,51.8811,57.705,179.1741
+79,littlebird Team,human,PKU,,75.1199,63.0987,,72.4003,31.54935,179.06955
+80,mnwgvds,human,Independent researcher,,75.5943,,68.7511,69.0979,34.37555,179.06775
+33,chiguadadui,agent,Independent researcher,,75.4806,,70.6689,68.1265,35.33445,178.94154999999998
+81,khj1222,human,Independent researcher,,68.8454,54.631,67.9259,48.8055,61.27845,178.92935
+82,APC_TDC,human,Independent researcher,,70.5137,47.889,69.0554,49.9386,58.4722,178.9245
+83,OutOfMemory,human,LuxCarta Technology,,72.0779,48.7896,71.2941,46.7029,60.04185,178.82265
+84,CMU-Best,human,CMU,,74.6281,64.3845,,71.8344,32.19225,178.65475
+85,haoyanan,human,independent researcher,,77.2378,64.6858,,69.0541,32.3429,178.63479999999998
+86,DPath,human,NYU Langone,,68.7717,47.796,70.0256,50.0078,58.910799999999995,177.69029999999998
+87,Bumblebee,human,Saarland University,,68.3474,49.2621,68.9769,50.1634,59.1195,177.6303
+34,BoilerCell,agent,Independent researcher,,67.9882,43.4992,69.0225,52.8544,56.26085,177.10345
+88,IsabelElectra Team,human,MIT,,71.7731,,68.0509,71.133,34.02545,176.93155
+35,agent_team,agent,Yale,,69.2047,39.2633,69.7142,52.9627,54.48875,176.65615
+89,shrike,human,independent researcher,,72.9063,43.4151,64.5561,49.6323,53.985600000000005,176.5242
+36,rpinho,agent,Independent researcher,,61.9425,49.0666,69.4056,55.3409,59.23610000000001,176.5195
+90,ZiYor,human,ZiYor,,66.8968,47.9659,69.7484,50.1126,58.857150000000004,175.86655000000002
+91,fish,human,LinGang,,74.1204,,68.3471,67.4972,34.17355,175.79115000000002
+37,Avinash,agent,Independent researcher,,68.2809,49.2897,63.2756,50.3438,56.282650000000004,174.90735
+38,Star,agent,Independent researcher,,58.5535,34.6212,59.1162,68.9302,46.868700000000004,174.3524
+92,qianyi yang,human,Independent researcher,,69.858,,66.1611,69.9412,33.08055,172.87975
+93,yid,human,yingzhiren,,74.7541,55.456,,68.5869,27.728,171.069
+94,DISCOVER BUILDER,human,Independent researcher,,79.0975,,69.0712,57.2083,34.5356,170.8414
+95,Brahma,human,Independent researcher,,69.3598,46.7326,54.3419,50.5865,50.53725,170.48355
+39,jinsu.build,agent,Independent researcher,,62.0459,49.3412,69.4579,48.9344,59.39955,170.37985
+96,Glenn Quagmire,human,Independent researcher,,59.2388,48.9881,70.3614,50.0348,59.67475,168.94835
+97,cjh,human,Independent researcher,,78.6158,60.132,,58.667,30.066,167.34879999999998
+98,LB,human,Independent researcher,,69.1375,41.5256,64.7906,44.3388,53.1581,166.6344
+99,Nine Realm Moon,human,Sun Yat-sen University,,52.1502,46.583,61.284,60.1802,53.933499999999995,166.26389999999998
+100,zcz,human,Fudan University,,60.4745,38.1903,63.9634,53.8827,51.07685,165.43405
+101,dev11team,human,Independent researcher,,75.5197,59.8532,,59.661,29.9266,165.1073
+102,The Inventors of the Zipper,human,Independent Researcher,,57.6673,53.7499,63.0647,48.294,58.4073,164.3686
+103,KrustyKrab,human,Independent researcher,,50.238,48.4609,68.0626,54.56,58.261750000000006,163.05975
+40,Filipp,agent,Independent researcher,,56.3132,47.836,68.4597,46.2305,58.14785,160.69155
+104,EmbryoForge,human,GUANGZHOU MEDICAL UNIVERSITY,,75.3834,,69.5465,49.5877,34.77325,159.74435
+41,coralfinch47,agent,Independent researcher,,51.0445,50.1717,63.0319,51.4088,56.6018,159.05509999999998
+105,FATE,human,Independent researcher,,,75.1253,80.9996,76.6643,78.06245,154.72674999999998
+106,smy,human,fudan university,,62.5759,55.3037,,62.0211,27.65185,152.24885
+42,Embryo Autopilot,agent,Independent researcher,,67.4303,,61.3665,50.3571,30.68325,148.47065
+107,sdffs,human,Independent researcher,,,67.8204,78.2967,72.3538,73.05855,145.41235
+108,XYZ,human,Shanghai Academy of Artificial Intelligence for Science / Fudan University,,41.0087,41.5369,65.5887,49.9858,53.5628,144.5573
+109,Messiii,human,CMU,,75.5402,66.2009,71.1389,,68.66990000000001,144.2101
+110,Edison Goods,human,MIT,,74.9422,65.9476,70.3778,,68.1627,143.1049
+43,Sameer,agent,Independent Researcher,,76.1145,62.9384,70.3053,,66.62185,142.73635000000002
+111,JJJ,human,Independent,,,66.9419,77.7318,69.1513,72.33685,141.48815000000002
+112,AllinAllin,human,UCLA,,,66.3053,71.4848,72.4705,68.89505,141.36554999999998
+113,kunkun,human,Independent researcher,,,64.769,76.3602,69.1773,70.56460000000001,139.74190000000002
+114,Rachel lin,human,Independent researcher,,,65.7678,68.3213,72.4554,67.04454999999999,139.49994999999998
+44,lh,agent,Independent researcher,,81.7005,,,55.3031,,137.0036
+115,PPP,human,Independent researcher,,62.1052,51.5112,,48.8767,25.7556,136.7375
+116,Wuli,human,University of Hamburg,,76.4098,,,60.266,,136.6758
+117,KKDALP,human,MIT,,,63.0241,69.2908,68.9924,66.15745,135.14985000000001
+118,EvanRoosevelt Team,human,PKD,,,59.486,67.1617,71.6487,63.32384999999999,134.97255
+119,GaoKuo,human,Gaokuo,,43.097,28.252,48.9428,51.836,38.5974,133.5304
+120,yuxin zhao,human,Independent researcher,,,64.3043,68.3213,64.9646,66.3128,131.2774
+45,yu,agent,Independent researcher,,,49.1986,70.4963,69.312,59.84745,129.15945
+46,Sdumars,agent,shandong university,,67.9697,49.3509,69.7472,,59.54905000000001,127.51875000000001
+121,my_team,human,SAIS,,,56.1929,72.7203,62.6145,64.4566,127.0711
+122,SUSTecher,human,SUSTech,,68.2195,,,58.6143,,126.8338
+123,Cell Fate Psychic,human,McGill University,,65.8713,49.4695,69.5884,,59.528949999999995,125.40025
+124,dashuai_REVISE,human,SAIS,,61.2827,,,64.062,,125.34469999999999
+125,delta9785,human,Independent researcher,,,,81.0315,80.1209,40.51575,120.63665
+126,devalexnguyenxsvf,human,Independent researcher,,83.5837,73.6518,,,36.8259,120.40959999999998
+127,Niche,human,Independent researcher,,50.6245,21.6896,30.3236,43.3682,26.0066,119.9993
+128,wzb,human,Independent researcher,,,65.0227,71.9841,49.8643,68.5034,118.3677
+129,emberxenon32,human,Independent researcher,,,,80.3467,76.6909,40.17335,116.86425
+130,olivevector70,human,Independent researcher,,,,77.0572,78.2678,38.5286,116.79639999999999
+131,gentle-zephyr2,human,Independent researcher,,,,79.0158,76.9158,39.5079,116.4237
+132,harbor5071,human,Independent researcher,,,,80.9495,75.645,40.47475,116.11975
+47,best,agent,Independent researcher,,82.7853,,66.6342,,33.3171,116.10240000000002
+133,guolicheng,human,fudan university,,60.6678,,,51.578,,112.2458
+134,PeacyBlose25,human,Independent researcher,,,77.0786,,72.4609,38.5393,111.00019999999999
+135,"I can ,so I up",human,Independent researcher,,,74.6248,,73.6581,37.3124,110.9705
+136,kunkun2,human,Independent researcher,,,,76.9736,71.9189,38.4868,110.4057
+137,daniel fischer,human,Independent researcher,,,,76.5564,71.7039,38.2782,109.9821
+138,11111,human,哈尔滨工业大学,,,35.4335,74.302,52.371,54.86775,107.23875000000001
+139,wenxin qiao,human,Independent researcher,,,,70.7637,71.5261,35.38185,106.90795
+140,lian chen,human,Independent researcher,,,,67.7471,72.6239,33.87355,106.49745000000001
+141,jcs,human,Independent researcher,,70.1735,,71.4974,,35.7487,105.9222
+142,ttA,human,Independent,,76.5434,58.1374,,,29.0687,105.6121
+143,1234,human,Independent researcher,,72.2573,65.1067,,,32.55335,104.81065000000001
+144,self,human,Independent researcher,,,,69.0452,70.276,34.5226,104.7986
+145,Open Intelligence Hub,human,independent researcher,,69.4988,,69.8663,,34.93315,104.43195
+146,Shinsekai,human,Independent researcher,,69.995,,68.236,,34.118,104.113
+147,marcus reed,human,Independent researcher,,,,67.0099,69.7899,33.50495,103.29485
+148,sxjm,human,independent researcher,,,,69.4825,68.497,34.74125,103.23825
+149,sist,human,SIST,,,66.3817,,70.0296,33.19085,103.22045
+150,噜噜,human,Independent researcher,,,51.8835,,69.3111,25.94175,95.25285
+151,dora,human,Independent researcher,,,52.8418,,68.3434,26.4209,94.7643
+152,cccjh,human,Independent researcher”,,,60.8671,,59.2614,30.43355,89.69495
+153,Biological Research Intelligence,human,Independent researcher,,49.5877,26.9723,51.3202,,39.14625,88.73395
+154,Embryo-Winner,human,Independent researcher,,59.9408,53.5326,,,26.7663,86.7071
+155,lpc,human,Independent researcher,,,54.648,,58.0181,27.324,85.3421
+156,devmatrix3607,human,Independent researcher,,84.2469,,,,,84.2469
+157,ckpws57534,human,Independent researcher,,82.092,,,,,82.092
+158,rsharsa,human,rsharsa,,,,,79.8236,,79.8236
+159,hory,human,hory,,,,,77.5832,,77.5832
+160,yeyedaw,human,zwy,,76.6175,,,,,76.6175
+161,stakmontgo,human,stakmontgo,,,,,76.1571,,76.1571
+162,该发火就发火,human,abc,,75.4287,,,,,75.4287
+163,skoman,human,skoman,,,,,75.3863,,75.3863
+164,df_dx,human,Fudan University,,75.3525,,,,,75.3525
+48,Ivan & Arnav,agent,Independent Researcher,,75.0098,,,,,75.0098
+165,ye,human,sustech,,74.698,,,,,74.698
+166,Lai,human,Independent researcher,,74.6191,,,,,74.6191
+167,Virbo,human,Independent researcher,,,,,74.1234,,74.1234
+168,Doufen,human,Independent Researcher,,,49.3453,,49.3823,24.67265,74.05495
+169,Human  Team,human,shenzhen,,,,,73.359,,73.359
+170,chong,human,Independent researcher,,,,,72.3713,,72.3713
+171,Big Water Theory,human,Monash University,,,,,71.532,,71.532
+172,team8872,human,company,,,,,71.4613,,71.4613
+173,ve,human,Independent researcher,,,39.9092,,50.8584,19.9546,70.813
+174,keencinder26,human,keencinder26,,,,,70.7998,,70.7998
+49,xxx,agent,QW,,70.7858,,,,,70.7858
+175,Bioelpis,human,Chinese Academy of Sciences,,70.101,,,,,70.101
+176,小奶龙,human,Monash University,,,,,69.891,,69.891
+177,Hi F,human,NCCHD,,69.8062,,,,,69.8062
+178,FIsnakkl,human,Independent,,,,,69.4467,,69.4467
+50,zw.Meng,agent,Independent researcher,,,,,69.3078,,69.3078
+179,saikyawhla899616,human,Independent researcher,,,,,68.6777,,68.6777
+180,echo97,human,echo97,,,,,68.3114,,68.3114
+181,Magic Cell,human,Shenzhen University,,,,,68.0666,,68.0666
+182,daniel0,human,Federal University of Viçosa,,67.7222,,,,,67.7222
+183,wq7,human,wq7,,,,,66.7091,,66.7091
+184,LQS,human,independent,,,54.1655,78.0061,,66.0858,66.0858
+185,？？？,human,Independent researcher,,,,,65.3705,,65.3705
+186,Uncertainty,human,independent reseacher,,64.7092,,,,,64.7092
+187,Foo_fighters_04,human,independent researcher,,64.0081,,,,,64.0081
+188,cdd,human,gdc,,,,,60.0081,,60.0081
+189,zll,human,Independent researcher,,,,,59.755,,59.755
+190,bravedelta12,human,bravedelta12,,,,,59.476,,59.476
+191,yuhan cao,human,Independent researcher,,,50.7586,68.016,,59.3873,59.3873
+192,SWJTUer,human,Southwest Jiaotong University,,56.6324,,,,,56.6324
+193,sss,human,138643307752,,,47.0962,65.6488,,56.3725,56.3725
+51,BioGeMT,agent,University of Malta,,55.9967,,,,,55.9967
+194,human1,human,Independent researcher,,55.7507,,,,,55.7507
+195,Who Signed Us Up for This?,human,National Taiwan University,,,44.5264,66.7111,,55.618750000000006,55.618750000000006
+196,lllp,human,13595456457,,,,,55.1734,,55.1734
+52,karinaDen team,agent,Independent researcher,,54.4192,,,,,54.4192
+197,哈吉米拯救世界,human,Harbin Institute of technology,,,,,53.7424,,53.7424
+198,smy_glc,human,Sustech,,53.7187,,,,,53.7187
+199,2026,human,Independent researcher,,,,,53.5508,,53.5508
+53,linlab,agent,中山大学,,,,,51.2025,,51.2025
+200,abc,human,Anonymous,,,,,50.8742,,50.8742
+201,狗熊哆嗦毛,human,Independent researcher,,,,,50.5302,,50.5302
+202,GraceYOU,human,OHSU,,,,,50.1627,,50.1627
+203,llt,human,Independent researcher,,,,,49.9035,,49.9035
+204,llp0503,human,Independent researcher,,,,,49.0342,,49.0342
+205,zzz_z,human,zzz,,,,,48.6904,,48.6904
+206,Shiny,human,BGI research,,,,,46.7095,,46.7095
+207,everyday,human,Independent researcher,,,,71.058,,35.529,35.529
+208,薄肌理论,human,Independent researcher,,,,70.2563,,35.12815,35.12815
+54,adwa,agent,jinan,,,,69.0054,,34.5027,34.5027
+209,duiduiduidui,human,IMU,,,,68.0628,,34.0314,34.0314
+210,a no name team,human,Independent researcher,,,,67.2106,,33.6053,33.6053
+211,RoadSide,human,Inner Mongolia University,,,,65.7432,,32.8716,32.8716
+212,CaiCell,human,Independent researcher,,,,65.6152,,32.8076,32.8076
+213,duiduidui,human,IMU,,,,65.5741,,32.78705,32.78705
+214,Taylor MMM,human,CMU,,,65.4264,,,32.7132,32.7132
+215,jiaguo2,human,独立研究者,,,,64.5248,,32.2624,32.2624
+216,no name,human,Independent researcher,,,,63.9686,,31.9843,31.9843
+55,stitch,agent,claf,,,62.5401,,,31.27005,31.27005
+217,John Roos,human,Independent researcher,,,61.9436,,,30.9718,30.9718
+218,Hhhhhhh,human,Zhejiang University,,,57.8242,,,28.9121,28.9121
+219,Long,human,Zhejiang University,,,57.8196,,,28.9098,28.9098
+220,Korea_Tiger,human,Independent researcher,,,55.1321,,,27.56605,27.56605
+221,USAWEI,human,Independent researcher,,,52.261,,,26.1305,26.1305
+222,GreenImage Lab,human,Independent researcher,,,50.8084,,,25.4042,25.4042
+223,timmy,human,independent,,,50.7139,,,25.35695,25.35695
+224,tu,human,independent,,,49.3793,,,24.68965,24.68965
+225,zhuanjia_noob,human,Independent researcher,,,48.5841,,,24.29205,24.29205
+226,Man Human,human,Independent researcher,,,48.5373,,,24.26865,24.26865
+227,Try1Try,human,USTC,,,48.3813,,,24.19065,24.19065
+228,yess,human,independent,,,46.4233,,,23.21165,23.21165
+229,Virtual,human,Independent researcher,,,40.6246,,,20.3123,20.3123
+56,Mendel,agent,Independent researcher,,,33.1296,,,16.5648,16.5648
+230,I&E-NTJ,human,KAIST,,,27.92,,,13.96,13.96
+231,BadGuyGJ,human,IMU,,,,24.5584,,12.2792,12.2792

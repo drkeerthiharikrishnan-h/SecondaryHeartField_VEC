@@ -1,0 +1,747 @@
+{
+ "task": "T2",
+ "split": "test",
+ "board": "T2:embryo:test_interp",
+ "phase": "p3",
+ "phase_label": "P3 \u00b7 Final test phase",
+ "shows_scores": true,
+ "updated_at": "2026-10-30T16:45:50+00:00",
+ "partners": [
+  {
+   "team": "EigenLab Yukon",
+   "track": "human",
+   "headline": 68.9624,
+   "rank": null,
+   "prize_eligible": false
+  }
+ ],
+ "reference": [],
+ "rows": [
+  {
+   "rank": 1,
+   "team": "YB-Salvectors",
+   "affiliation": "Shaoxing Salvectors Biotechnology LTD",
+   "model": "t2ei_cp400_e617a040_p497_shot1",
+   "track": "agent",
+   "headline": 73.5265,
+   "metrics": {
+    "de_score": 64.1873,
+    "de_direction": 70.9816,
+    "mmd_u": 68.964,
+    "variogram": 65.6286,
+    "d2_shape": 70.1974,
+    "occupancy_dice": 100.0,
+    "scale_log_ratio": 67.518,
+    "neighborhood_mmd": 79.6534
+   },
+   "scored_at": "2026-10-28T00:28:16+00:00"
+  },
+  {
+   "rank": 2,
+   "team": "Composition",
+   "affiliation": "Independent researcher",
+   "model": "p3_anchor_scale",
+   "track": "human",
+   "headline": 73.4949,
+   "metrics": {
+    "de_score": 64.1873,
+    "de_direction": 69.7361,
+    "mmd_u": 72.1026,
+    "variogram": 66.1845,
+    "d2_shape": 52.9704,
+    "occupancy_dice": 100.0,
+    "scale_log_ratio": 91.076,
+    "neighborhood_mmd": 75.9336
+   },
+   "scored_at": "2026-10-30T06:19:14+00:00"
+  },
+  {
+   "rank": 3,
+   "team": "my_team",
+   "affiliation": "SAIS",
+   "model": null,
+   "track": "human",
+   "headline": 72.7203,
+   "metrics": {
+    "de_score": 62.0899,
+    "de_direction": 69.4488,
+    "mmd_u": 73.1771,
+    "variogram": 65.9108,
+    "d2_shape": 79.7062,
+    "occupancy_dice": 100.0,
+    "scale_log_ratio": 67.0503,
+    "neighborhood_mmd": 72.5889
+   },
+   "scored_at": "2026-10-28T05:46:03+00:00"
+  },
+  {
+   "rank": 4,
+   "team": "REVISE",
+   "affiliation": "SAIS",
+   "model": null,
+   "track": "human",
+   "headline": 72.7203,
+   "metrics": {
+    "de_score": 62.0899,
+    "de_direction": 69.4488,
+    "mmd_u": 73.1771,
+    "variogram": 65.9108,
+    "d2_shape": 79.7062,
+    "occupancy_dice": 100.0,
+    "scale_log_ratio": 67.0503,
+    "neighborhood_mmd": 72.5889
+   },
+   "scored_at": "2026-10-28T03:37:55+00:00"
+  },
+  {
+   "rank": 5,
+   "team": "OutOfMemory",
+   "affiliation": "LuxCarta Technology",
+   "model": "OutOfMemory P3 embryo shotA (val rule, thickness)",
+   "track": "human",
+   "headline": 71.2941,
+   "metrics": {
+    "de_score": 62.4983,
+    "de_direction": 72.5351,
+    "mmd_u": 76.8361,
+    "variogram": 57.6132,
+    "d2_shape": 71.2125,
+    "occupancy_dice": 48.9362,
+    "scale_log_ratio": 98.3932,
+    "neighborhood_mmd": 75.6656
+   },
+   "scored_at": "2026-10-28T10:32:57+00:00"
+  },
+  {
+   "rank": 6,
+   "team": "Yupeng Tang",
+   "affiliation": "Independent researcher",
+   "model": "p3a",
+   "track": "agent",
+   "headline": 71.1572,
+   "metrics": {
+    "de_score": 65.5151,
+    "de_direction": 72.299,
+    "mmd_u": 79.7815,
+    "variogram": 67.5038,
+    "d2_shape": 84.8621,
+    "occupancy_dice": 5.6511,
+    "scale_log_ratio": 93.8243,
+    "neighborhood_mmd": 79.4056
+   },
+   "scored_at": "2026-10-30T01:06:58+00:00"
+  },
+  {
+   "rank": 7,
+   "team": "bingo",
+   "affiliation": "Independent researcher",
+   "model": "N8G2: N5E3 coordinates displaced 0.5 toward OT-aligned E8.0 ",
+   "track": "agent",
+   "headline": 70.8578,
+   "metrics": {
+    "de_score": 66.4312,
+    "de_direction": 73.0008,
+    "mmd_u": 76.9475,
+    "variogram": 65.4534,
+    "d2_shape": 92.6215,
+    "occupancy_dice": 6.4426,
+    "scale_log_ratio": 93.8243,
+    "neighborhood_mmd": 77.0694
+   },
+   "scored_at": "2026-10-28T14:11:38+00:00"
+  },
+  {
+   "rank": 8,
+   "team": "Flying Dutchman",
+   "affiliation": "Independent researcher",
+   "model": "p3_e775_i001_global_bures_2000_v1_r2",
+   "track": "human",
+   "headline": 70.7237,
+   "metrics": {
+    "de_score": 64.1873,
+    "de_direction": 72.686,
+    "mmd_u": 79.0819,
+    "variogram": 63.5474,
+    "d2_shape": 91.7981,
+    "occupancy_dice": 9.2742,
+    "scale_log_ratio": 96.7747,
+    "neighborhood_mmd": 75.6411
+   },
+   "scored_at": "2026-10-28T07:31:23+00:00"
+  },
+  {
+   "rank": 9,
+   "team": "Glenn Quagmire",
+   "affiliation": "Independent researcher",
+   "model": "final_T2_embryo_E775_occupancyBridge1p0",
+   "track": "human",
+   "headline": 70.3614,
+   "metrics": {
+    "de_score": 65.5151,
+    "de_direction": 71.5425,
+    "mmd_u": 78.7524,
+    "variogram": 63.5091,
+    "d2_shape": 87.1732,
+    "occupancy_dice": 10.2222,
+    "scale_log_ratio": 92.054,
+    "neighborhood_mmd": 77.1117
+   },
+   "scored_at": "2026-10-28T09:33:19+00:00"
+  },
+  {
+   "rank": 10,
+   "team": "Heisenberg",
+   "affiliation": "LinGang Lab",
+   "model": "p3_e775_i002_bures_sw24_half_v1",
+   "track": "human",
+   "headline": 70.3601,
+   "metrics": {
+    "de_score": 64.1873,
+    "de_direction": 72.686,
+    "mmd_u": 79.0819,
+    "variogram": 63.5474,
+    "d2_shape": 84.4814,
+    "occupancy_dice": 16.3121,
+    "scale_log_ratio": 95.4965,
+    "neighborhood_mmd": 74.7054
+   },
+   "scored_at": "2026-10-28T08:49:52+00:00"
+  },
+  {
+   "rank": 11,
+   "team": "KanyeWest",
+   "affiliation": "SundayService",
+   "model": "1029-1502",
+   "track": "human",
+   "headline": 69.8127,
+   "metrics": {
+    "de_score": 65.5151,
+    "de_direction": 72.8485,
+    "mmd_u": 76.8233,
+    "variogram": 61.8865,
+    "d2_shape": 81.9928,
+    "occupancy_dice": 10.0437,
+    "scale_log_ratio": 93.8243,
+    "neighborhood_mmd": 77.2666
+   },
+   "scored_at": "2026-10-29T07:03:05+00:00"
+  },
+  {
+   "rank": 12,
+   "team": "VCDesign",
+   "affiliation": "UM",
+   "model": "Bibha",
+   "track": "human",
+   "headline": 69.5709,
+   "metrics": {
+    "de_score": 65.5151,
+    "de_direction": 72.8485,
+    "mmd_u": 76.8233,
+    "variogram": 61.8865,
+    "d2_shape": 79.3899,
+    "occupancy_dice": 9.7458,
+    "scale_log_ratio": 93.8243,
+    "neighborhood_mmd": 77.2666
+   },
+   "scored_at": "2026-10-28T07:37:26+00:00"
+  },
+  {
+   "rank": 13,
+   "team": "jiyang",
+   "affiliation": "Independent researcher",
+   "model": "P3-T2EI-final-mixture-logscale-v1",
+   "track": "human",
+   "headline": 69.5697,
+   "metrics": {
+    "de_score": 65.0664,
+    "de_direction": 73.0335,
+    "mmd_u": 78.1238,
+    "variogram": 63.0197,
+    "d2_shape": 86.701,
+    "occupancy_dice": 4.8319,
+    "scale_log_ratio": 93.8243,
+    "neighborhood_mmd": 75.361
+   },
+   "scored_at": "2026-10-28T00:47:39+00:00"
+  },
+  {
+   "rank": 14,
+   "team": "Ablation",
+   "affiliation": "Irvine Valley College",
+   "model": "m270a95c9",
+   "track": "agent",
+   "headline": 69.1235,
+   "metrics": {
+    "de_score": 62.9122,
+    "de_direction": 71.3962,
+    "mmd_u": 77.0463,
+    "variogram": 66.9177,
+    "d2_shape": 81.223,
+    "occupancy_dice": 5.0661,
+    "scale_log_ratio": 93.8243,
+    "neighborhood_mmd": 76.3071
+   },
+   "scored_at": "2026-10-28T03:07:40+00:00"
+  },
+  {
+   "rank": 15,
+   "team": "BoilerCell",
+   "affiliation": "Independent researcher",
+   "model": "P3-Embryo-Population75",
+   "track": "agent",
+   "headline": 69.0225,
+   "metrics": {
+    "de_score": 64.1873,
+    "de_direction": 72.0699,
+    "mmd_u": 78.4881,
+    "variogram": 64.4232,
+    "d2_shape": 69.4812,
+    "occupancy_dice": 4.1516,
+    "scale_log_ratio": 93.8243,
+    "neighborhood_mmd": 79.2801
+   },
+   "scored_at": "2026-10-29T03:45:23+00:00"
+  },
+  {
+   "rank": 16,
+   "team": "Kannappan",
+   "affiliation": "Independent researcher",
+   "model": "Parallax-Gaussian-Geometry-P3-v1",
+   "track": "human",
+   "headline": 68.6019,
+   "metrics": {
+    "de_score": 65.5151,
+    "de_direction": 71.4954,
+    "mmd_u": 78.9823,
+    "variogram": 64.7607,
+    "d2_shape": 63.449,
+    "occupancy_dice": 8.7452,
+    "scale_log_ratio": 99.2393,
+    "neighborhood_mmd": 75.4642
+   },
+   "scored_at": "2026-10-27T23:31:49+00:00"
+  },
+  {
+   "rank": 17,
+   "team": "chris_vas",
+   "affiliation": "Independent researcher",
+   "model": "r04-transport",
+   "track": "agent",
+   "headline": 68.3458,
+   "metrics": {
+    "de_score": 63.7565,
+    "de_direction": 71.8474,
+    "mmd_u": 77.7014,
+    "variogram": 65.3687,
+    "d2_shape": 67.0647,
+    "occupancy_dice": 8.042,
+    "scale_log_ratio": 93.8243,
+    "neighborhood_mmd": 76.5025
+   },
+   "scored_at": "2026-10-29T17:51:43+00:00"
+  },
+  {
+   "rank": 18,
+   "team": "AmadeusBio",
+   "affiliation": "Independent researcher",
+   "model": "bracket_place_repair_rmsL seed1 (EI-REDRAW-20261028)",
+   "track": "human",
+   "headline": 68.2969,
+   "metrics": {
+    "de_score": 65.0664,
+    "de_direction": 72.7618,
+    "mmd_u": 78.0133,
+    "variogram": 62.6317,
+    "d2_shape": 63.4364,
+    "occupancy_dice": 2.5137,
+    "scale_log_ratio": 93.8243,
+    "neighborhood_mmd": 79.1549
+   },
+   "scored_at": "2026-10-28T19:55:45+00:00"
+  },
+  {
+   "rank": 19,
+   "team": "Shinsekai",
+   "affiliation": "Independent researcher",
+   "model": null,
+   "track": "human",
+   "headline": 68.236,
+   "metrics": {
+    "de_score": 64.1873,
+    "de_direction": 72.2777,
+    "mmd_u": 76.6015,
+    "variogram": 62.5587,
+    "d2_shape": 74.3381,
+    "occupancy_dice": 2.7879,
+    "scale_log_ratio": 98.571,
+    "neighborhood_mmd": 75.1613
+   },
+   "scored_at": "2026-10-30T14:55:09+00:00"
+  },
+  {
+   "rank": 20,
+   "team": "oxtium",
+   "affiliation": "\u6df1\u5733\u6d25\u6e21\u751f\u7269\u533b\u5b66\u79d1\u6280\u6709\u9650\u516c\u53f8",
+   "model": "N5E3: E7.5 skeleton + 40% E8.0 expression-matched cells + lo",
+   "track": "human",
+   "headline": 68.1349,
+   "metrics": {
+    "de_score": 66.4312,
+    "de_direction": 73.0008,
+    "mmd_u": 76.9475,
+    "variogram": 65.4534,
+    "d2_shape": 63.4364,
+    "occupancy_dice": 2.5137,
+    "scale_log_ratio": 93.8243,
+    "neighborhood_mmd": 77.2156
+   },
+   "scored_at": "2026-10-28T08:21:41+00:00"
+  },
+  {
+   "rank": 21,
+   "team": "Latent Relay 2026",
+   "affiliation": "Independent researcher",
+   "model": "lock-01 A",
+   "track": "agent",
+   "headline": 67.9779,
+   "metrics": {
+    "de_score": 64.6238,
+    "de_direction": 72.6267,
+    "mmd_u": 77.934,
+    "variogram": 62.5559,
+    "d2_shape": 79.1347,
+    "occupancy_dice": 4.3977,
+    "scale_log_ratio": 92.5509,
+    "neighborhood_mmd": 72.8091
+   },
+   "scored_at": "2026-10-29T04:48:41+00:00"
+  },
+  {
+   "rank": 22,
+   "team": "khj1222",
+   "affiliation": "Independent researcher",
+   "model": "P3EMQ-A",
+   "track": "human",
+   "headline": 67.9259,
+   "metrics": {
+    "de_score": 65.0664,
+    "de_direction": 72.5189,
+    "mmd_u": 76.3346,
+    "variogram": 62.3095,
+    "d2_shape": 64.4194,
+    "occupancy_dice": 4.2279,
+    "scale_log_ratio": 100.0,
+    "neighborhood_mmd": 75.9706
+   },
+   "scored_at": "2026-10-28T11:46:29+00:00"
+  },
+  {
+   "rank": 23,
+   "team": "SynthSystem",
+   "affiliation": "University of New South Wales",
+   "model": null,
+   "track": "agent",
+   "headline": 67.1834,
+   "metrics": {
+    "de_score": 62.9122,
+    "de_direction": 69.8657,
+    "mmd_u": 73.4497,
+    "variogram": 64.553,
+    "d2_shape": 76.7442,
+    "occupancy_dice": 5.0998,
+    "scale_log_ratio": 93.8243,
+    "neighborhood_mmd": 73.8974
+   },
+   "scored_at": "2026-10-29T18:22:23+00:00"
+  },
+  {
+   "rank": 24,
+   "team": "GISL",
+   "affiliation": "Columbia University",
+   "model": "GISL_T2e_E75mix_ownshape_r256",
+   "track": "human",
+   "headline": 67.1063,
+   "metrics": {
+    "de_score": 64.6238,
+    "de_direction": 73.0008,
+    "mmd_u": 76.2586,
+    "variogram": 60.0491,
+    "d2_shape": 64.1226,
+    "occupancy_dice": 2.0536,
+    "scale_log_ratio": 93.8243,
+    "neighborhood_mmd": 76.5046
+   },
+   "scored_at": "2026-10-29T00:05:25+00:00"
+  },
+  {
+   "rank": 25,
+   "team": "Naazimsnh02",
+   "affiliation": "Independent researcher",
+   "model": "PopTransport-v4 T2-EmbryoInterp C-conservative",
+   "track": "human",
+   "headline": 67.082,
+   "metrics": {
+    "de_score": 64.1873,
+    "de_direction": 70.7607,
+    "mmd_u": 80.3248,
+    "variogram": 66.8201,
+    "d2_shape": 54.411,
+    "occupancy_dice": 4.014,
+    "scale_log_ratio": 85.9373,
+    "neighborhood_mmd": 77.8104
+   },
+   "scored_at": "2026-10-30T06:30:38+00:00"
+  },
+  {
+   "rank": 26,
+   "team": "Team K",
+   "affiliation": "Independent researcher",
+   "model": "p3_e775_i205_field_transfer_v1",
+   "track": "human",
+   "headline": 66.4475,
+   "metrics": {
+    "de_score": 65.0664,
+    "de_direction": 72.8811,
+    "mmd_u": 78.7075,
+    "variogram": 62.498,
+    "d2_shape": 40.1984,
+    "occupancy_dice": 1.9135,
+    "scale_log_ratio": 98.4416,
+    "neighborhood_mmd": 77.7415
+   },
+   "scored_at": "2026-10-28T05:47:31+00:00"
+  },
+  {
+   "rank": 27,
+   "team": "YuXiaoqing",
+   "affiliation": "Independent researcher",
+   "model": "T2-FINAL-mix-E7.5+E8.0-3k",
+   "track": "agent",
+   "headline": 66.1379,
+   "metrics": {
+    "de_score": 64.6238,
+    "de_direction": 72.9028,
+    "mmd_u": 77.8637,
+    "variogram": 62.7169,
+    "d2_shape": 40.5292,
+    "occupancy_dice": 1.8283,
+    "scale_log_ratio": 98.5548,
+    "neighborhood_mmd": 77.0123
+   },
+   "scored_at": "2026-10-28T17:11:05+00:00"
+  },
+  {
+   "rank": 28,
+   "team": "angel",
+   "affiliation": "freelancer",
+   "model": "interp-ot-v1",
+   "track": "human",
+   "headline": 66.0998,
+   "metrics": {
+    "de_score": 65.0664,
+    "de_direction": 72.8757,
+    "mmd_u": 71.4382,
+    "variogram": 56.2789,
+    "d2_shape": 71.3712,
+    "occupancy_dice": 3.3626,
+    "scale_log_ratio": 94.7277,
+    "neighborhood_mmd": 73.5663
+   },
+   "scored_at": "2026-10-28T20:41:22+00:00"
+  },
+  {
+   "rank": 29,
+   "team": "4200",
+   "affiliation": "NYU",
+   "model": null,
+   "track": "human",
+   "headline": 65.1744,
+   "metrics": {
+    "de_score": 64.6238,
+    "de_direction": 71.209,
+    "mmd_u": 78.4703,
+    "variogram": 63.7313,
+    "d2_shape": 32.0036,
+    "occupancy_dice": 2.2954,
+    "scale_log_ratio": 93.5026,
+    "neighborhood_mmd": 77.6061
+   },
+   "scored_at": "2026-10-28T02:50:24+00:00"
+  },
+  {
+   "rank": 30,
+   "team": "4224",
+   "affiliation": "UCSD",
+   "model": null,
+   "track": "human",
+   "headline": 65.1744,
+   "metrics": {
+    "de_score": 64.6238,
+    "de_direction": 71.209,
+    "mmd_u": 78.4703,
+    "variogram": 63.7313,
+    "d2_shape": 32.0036,
+    "occupancy_dice": 2.2954,
+    "scale_log_ratio": 93.5026,
+    "neighborhood_mmd": 77.6061
+   },
+   "scored_at": "2026-10-29T02:05:18+00:00"
+  },
+  {
+   "rank": 31,
+   "team": "High",
+   "affiliation": "The Chinese University of Hong Kong",
+   "model": "CHRONOS-ALL-R4-Targetfusion",
+   "track": "human",
+   "headline": 65.1744,
+   "metrics": {
+    "de_score": 64.6238,
+    "de_direction": 71.209,
+    "mmd_u": 78.4703,
+    "variogram": 63.7313,
+    "d2_shape": 32.0036,
+    "occupancy_dice": 2.2954,
+    "scale_log_ratio": 93.5026,
+    "neighborhood_mmd": 77.6061
+   },
+   "scored_at": "2026-10-28T03:51:37+00:00"
+  },
+  {
+   "rank": 32,
+   "team": "Second Heart Field",
+   "affiliation": "Independent Researcher",
+   "model": null,
+   "track": "agent",
+   "headline": 63.4151,
+   "metrics": {
+    "de_score": 65.97,
+    "de_direction": 68.9541,
+    "mmd_u": 63.675,
+    "variogram": 63.039,
+    "d2_shape": 71.9488,
+    "occupancy_dice": 3.244,
+    "scale_log_ratio": 93.8243,
+    "neighborhood_mmd": 66.4387
+   },
+   "scored_at": "2026-10-29T07:42:47+00:00"
+  },
+  {
+   "rank": 33,
+   "team": "The Inventors of the Zipper",
+   "affiliation": "Independent Researcher",
+   "model": "fine-tune",
+   "track": "human",
+   "headline": 63.0647,
+   "metrics": {
+    "de_score": 64.6238,
+    "de_direction": 71.209,
+    "mmd_u": 78.4703,
+    "variogram": 63.7313,
+    "d2_shape": 32.0036,
+    "occupancy_dice": 2.2954,
+    "scale_log_ratio": 68.1854,
+    "neighborhood_mmd": 77.6061
+   },
+   "scored_at": "2026-10-30T12:02:25+00:00"
+  },
+  {
+   "rank": 34,
+   "team": "dzchen",
+   "affiliation": "\u4e2d\u56fd\u79d1\u5b66\u9662\u5e7f\u5dde\u751f\u7269\u533b\u836f\u4e0e\u5065\u5eb7\u7814\u7a76\u9662",
+   "model": "dsh-agent-run2-v4",
+   "track": "agent",
+   "headline": 62.7415,
+   "metrics": {
+    "de_score": 62.0899,
+    "de_direction": 70.8222,
+    "mmd_u": 76.1702,
+    "variogram": 52.3905,
+    "d2_shape": 42.4705,
+    "occupancy_dice": 2.7479,
+    "scale_log_ratio": 92.3231,
+    "neighborhood_mmd": 72.0044
+   },
+   "scored_at": "2026-10-28T02:26:00+00:00"
+  },
+  {
+   "rank": 35,
+   "team": "rpinho",
+   "affiliation": "Independent researcher",
+   "model": null,
+   "track": "agent",
+   "headline": 61.3024,
+   "metrics": {
+    "de_score": 63.3315,
+    "de_direction": 72.5243,
+    "mmd_u": 68.3525,
+    "variogram": 46.3516,
+    "d2_shape": 45.7025,
+    "occupancy_dice": 3.0872,
+    "scale_log_ratio": 99.1737,
+    "neighborhood_mmd": 68.4085
+   },
+   "scored_at": "2026-10-29T11:48:10+00:00"
+  },
+  {
+   "rank": 36,
+   "team": "Nine Realm Moon",
+   "affiliation": "Sun Yat-sen University",
+   "model": "vec_stage1_trend_a0.10_test",
+   "track": "human",
+   "headline": 61.284,
+   "metrics": {
+    "de_score": 62.4983,
+    "de_direction": 71.3077,
+    "mmd_u": 71.1215,
+    "variogram": 49.4493,
+    "d2_shape": 53.3411,
+    "occupancy_dice": 2.9004,
+    "scale_log_ratio": 84.8438,
+    "neighborhood_mmd": 68.7518
+   },
+   "scored_at": "2026-10-28T13:57:07+00:00"
+  },
+  {
+   "rank": 37,
+   "team": "Brahma",
+   "affiliation": "Independent researcher",
+   "model": "copy_last",
+   "track": "human",
+   "headline": 54.3419,
+   "metrics": {
+    "de_score": 48.4695,
+    "de_direction": 48.4106,
+    "mmd_u": 49.7423,
+    "variogram": 49.7548,
+    "d2_shape": 54.1716,
+    "occupancy_dice": 100.0,
+    "scale_log_ratio": 50.7656,
+    "neighborhood_mmd": 50.8677
+   },
+   "scored_at": "2026-10-29T23:08:15+00:00"
+  },
+  {
+   "rank": 38,
+   "team": "Niche",
+   "affiliation": "Independent researcher",
+   "model": null,
+   "track": "human",
+   "headline": 30.3236,
+   "metrics": {
+    "de_score": 55.5549,
+    "de_direction": 59.8677,
+    "mmd_u": 28.998,
+    "variogram": 44.1242,
+    "d2_shape": 2.3734,
+    "occupancy_dice": 0.2909,
+    "scale_log_ratio": 0.0,
+    "neighborhood_mmd": 28.0364
+   },
+   "scored_at": "2026-10-29T16:33:57+00:00"
+  }
+ ],
+ "counts": {
+  "teams": 38
+ },
+ "note": null
+}

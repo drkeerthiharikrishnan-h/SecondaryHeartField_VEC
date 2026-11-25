@@ -1,0 +1,15 @@
+[
+ {
+  "file": "/Users/keerthi/Desktop/Virtual Embryo Challenge/agent_run/out_v16/T2_embryo_test_interp/T2_embryo_E7.75_pure_n1000_E7.5shape.h5ad",
+  "board": "T2:embryo:test_interp",
+  "status": "PASS",
+  "n_cells": 1000,
+  "cells_range": "[1000, 5000]",
+  "genes": "match (497 genes, sha 68d63317ac18edac, T2__embryo__test_interp.genes.txt)",
+  "X": "dense float32 finite=True min=0",
+  "rowsum_median": 5470.3,
+  "coords": "spatial_3D(1000, 3)",
+  "fails": [],
+  "warns": []
+ }
+]

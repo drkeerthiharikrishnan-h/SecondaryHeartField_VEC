@@ -1,0 +1,320 @@
+[
+ {
+  "role": "primary",
+  "board": "T3:bcatenin",
+  "file": "predictions/T3__bcatenin/T3_bcatenin_shot2_K-2B_pan_plus_cardiac_50pct_m3.h5ad",
+  "label": "K-2B pan-tissue + Gata4 cardiac component in Cre lineages, 50 % of cells \u00d7 3, 7,000 cells",
+  "source": "final_v17/T3_shot2.h5ad",
+  "sha256": "c9fa65c5fe12f53f1fbb07ef400c051c736c11a667f7385c1ad85aa2e169e0a9",
+  "sha16": "c9fa65c5fe12f53f",
+  "bytes": 6810232,
+  "n_cells": 7000,
+  "cells_range": "[1000, 7449]",
+  "gate": "PASS",
+  "gate_fails": [],
+  "gate_warns": [],
+  "expected": "\u2248 62 if the Gata4 cardiac direction transfers to \u03b2-catenin (p \u2248 0.4); otherwise shot 1 (55.07) stands",
+  "decision": "DECIDED by user 30 Oct (C_T3_REPORT.md \u00a74)",
+  "source_used": "final_v17/T3_shot2.h5ad",
+  "frozen_sha256": "c9fa65c5fe12f53f1fbb07ef400c051c736c11a667f7385c1ad85aa2e169e0a9",
+  "matches_frozen": true
+ },
+ {
+  "role": "alternative",
+  "board": "T3:bcatenin",
+  "file": "predictions/T3__bcatenin/alternatives/ALT_T3_K-2A_pan_mean_30pct_m3.h5ad",
+  "label": "K-2A pan mean 30 % \u00d7 3 (+1 near-certain)",
+  "source": "cache_v15/t3_runB/T3_pan_mean_30pct_m3.h5ad",
+  "sha256": "2452e72418379d1d471990f52e6000fe1082b52926eb0b7273b6d9ffe7b03699",
+  "sha16": "2452e72418379d1d",
+  "bytes": 5509200,
+  "n_cells": 7000,
+  "cells_range": "[1000, 7449]",
+  "gate": "PASS",
+  "gate_fails": [],
+  "gate_warns": []
+ },
+ {
+  "role": "alternative",
+  "board": "T3:bcatenin",
+  "file": "predictions/T3__bcatenin/alternatives/ALT_T3_K-2C_split_30pct_m3.h5ad",
+  "label": "K-2C same bet, 30 % \u00d7 3",
+  "source": "cache_v15/t3_runB/T3_split_mean_30pct_m3.h5ad",
+  "sha256": "b2be86eecee44531120b7a78e2f480fdbb07c8429e0ef18e69db89c30650368e",
+  "sha16": "b2be86eecee44531",
+  "bytes": 5478008,
+  "n_cells": 7000,
+  "cells_range": "[1000, 7449]",
+  "gate": "PASS",
+  "gate_fails": [],
+  "gate_warns": []
+ },
+ {
+  "role": "primary",
+  "board": "T2:heart:test_extrap",
+  "file": "predictions/T2__heart__test_extrap/T2_heart_test_extrap_shot2_H-2A_E9.5cells_x2.00_n20000.h5ad",
+  "label": "H-2A E9.5 cells scaled x2.0, 20,000 cells",
+  "source": "final_v17/T2_heart_shot2.h5ad",
+  "sha256": "68c3eff7c0891e2b38669b5d85530f1e2c217cca532c982c357f30691eb18efc",
+  "sha16": "68c3eff7c0891e2b",
+  "bytes": 7625608,
+  "n_cells": 20000,
+  "cells_range": "[1000, 34641]",
+  "gate": "WARN",
+  "gate_fails": [],
+  "gate_warns": [
+   "contract cells [1000, 34641] differ from the scorer's real limits [500, 25179] (observed rejection 29 Oct)"
+  ],
+  "expected": "52\u201355 (floor 50 guaranteed by E9.5 cells + scale)",
+  "decision": "DECIDED by user 30 Oct (D1 note: x2.0 from ladder + atlas only). **Locked-run reviewer verdict: FAIL on an R1 interpretation** \u2014 it objects that the choice of E9.5 donors (over E10.5) was informed by shot-1 per-metric skills; build, sha, caps and scale derivation all passed. The file is bit-identical to the frozen target. UPLOAD ONLY IF YOU ACCEPT THAT READING (see final_v17/REVIEW_T2_heart.md); otherwise hold the heart shot.",
+  "source_used": "out_v17/T2_heart_test_extrap/H-2A.h5ad",
+  "frozen_sha256": "68c3eff7c0891e2b38669b5d85530f1e2c217cca532c982c357f30691eb18efc",
+  "matches_frozen": true
+ },
+ {
+  "role": "alternative",
+  "board": "T2:heart:test_extrap",
+  "file": "predictions/T2__heart__test_extrap/alternatives/ALT_T2_heart_E9.5cells_x1.00_n20000.h5ad",
+  "label": "E9.5 cells unscaled (pure floor = 50)",
+  "source": "cache_v15/t2_heart_runB/T2_heart_E12.5_fromE9.5_s1.00_n20000_seed0.h5ad",
+  "sha256": "4333a93c0376c908536466191486e3da814e12e182c5c18ada6d6cb6e92f9db8",
+  "sha16": "4333a93c0376c908",
+  "bytes": 7625608,
+  "n_cells": 20000,
+  "cells_range": "[1000, 34641]",
+  "gate": "WARN",
+  "gate_fails": [],
+  "gate_warns": [
+   "contract cells [1000, 34641] differ from the scorer's real limits [500, 25179] (observed rejection 29 Oct)"
+  ]
+ },
+ {
+  "role": "primary",
+  "board": "T2:embryo:test_interp",
+  "file": "predictions/T2__embryo__test_interp/T2_embryo_test_interp_shot2_E-RM_E8.0shape_realcells_both_n1000.h5ad",
+  "label": "E-RM: E8.0-shape Dice-optimal voxel set (80:20) filled with real cells of both brackets 50:50, 1,000 cells",
+  "source": "final_v17/T2_embryo_shot2.h5ad",
+  "sha256": "c979f9e8f3074c4c8bda32c0b2dd3ef5d80b5106b970f89b10c3a197835a3c30",
+  "sha16": "c979f9e8f3074c4c",
+  "bytes": 2080816,
+  "n_cells": 1000,
+  "cells_range": "[1000, 5000]",
+  "gate": "PASS",
+  "gate_fails": [],
+  "gate_warns": [],
+  "expected": "\u2248 71 (65.5\u201374): +2\u20133 on MMD/DES from real cells, +8 if E7.75 is E8.0-shaped (p \u2248 0.6\u20130.7)",
+  "decision": "DECIDED by user 30 Oct (B_embryo_REPORT.md \u00a73)",
+  "source_used": "final_v17/T2_embryo_shot2.h5ad",
+  "frozen_sha256": "c979f9e8f3074c4c8bda32c0b2dd3ef5d80b5106b970f89b10c3a197835a3c30",
+  "matches_frozen": true
+ },
+ {
+  "role": "alternative",
+  "board": "T2:embryo:test_interp",
+  "file": "predictions/T2__embryo__test_interp/alternatives/ALT_T2_embryo_E-PM50_plain_realcell_mixture_n1000.h5ad",
+  "label": "E-PM50 plain real-cell 50:50 mixture (68\u201370, low variance)",
+  "source": "cache_v15/t2_embryo_runB/E7.75_E-PM50_n1000.h5ad",
+  "sha256": "47ce0bc622f65d43455cf03990ad22953cfa8e27992af53094475a6aa191c4ec",
+  "sha16": "47ce0bc622f65d43",
+  "bytes": 2080816,
+  "n_cells": 1000,
+  "cells_range": "[1000, 5000]",
+  "gate": "PASS",
+  "gate_fails": [],
+  "gate_warns": []
+ },
+ {
+  "role": "alternative",
+  "board": "T2:embryo:test_interp",
+  "file": "predictions/T2__embryo__test_interp/alternatives/ALT_T2_embryo_E-2A_E8.0primary_80_20_n1000.h5ad",
+  "label": "E-2A E8.0-primary 80:20 (dominated by E-RM)",
+  "source": "cache_v15/t2_embryo_runB/E7.75_hiprimary_mix80_20_n1000.h5ad",
+  "sha256": "3ece281881b04be15fb10a96abdd8291e71d83ba61e14d0346ecaf6ecb3cffab",
+  "sha16": "3ece281881b04be1",
+  "bytes": 2080816,
+  "n_cells": 1000,
+  "cells_range": "[1000, 5000]",
+  "gate": "PASS",
+  "gate_fails": [],
+  "gate_warns": []
+ },
+ {
+  "role": "primary",
+  "board": "T1:test",
+  "file": "predictions/T1__test/T1_test_shot2_T1-DN_depthneutral_l1_h1_k1.h5ad",
+  "label": "T1-DN depth-neutral transport \u03bb1 h1 \u03ba1, 5,000 cells",
+  "source": "final_v17/T1_shot2.h5ad",
+  "sha256": "f454057edf13894514e834665c57c9c32d57eeaf91391537a7b03a8b831f11bd",
+  "sha16": "f454057edf138945",
+  "bytes": 121978584,
+  "n_cells": 5000,
+  "cells_range": "[638, 5118]",
+  "gate": "PASS",
+  "gate_fails": [],
+  "gate_warns": [],
+  "expected": "71\u201372 (falsifier: < 69.4)",
+  "decision": "DECIDED by user 30 Oct (A1\u2013A5 closed)",
+  "source_used": "final_v17/T1_shot2.h5ad",
+  "frozen_sha256": "f454057edf13894514e834665c57c9c32d57eeaf91391537a7b03a8b831f11bd",
+  "matches_frozen": true
+ },
+ {
+  "role": "alternative",
+  "board": "T1:test",
+  "file": "predictions/T1__test/alternatives/ALT_T1_test_T1-0_E10.5_verbatim.h5ad",
+  "label": "T1-0 E10.5 cells verbatim (~69.4)",
+  "source": "out_v16/T1_test/T1_0_E10.5_verbatim_k1.h5ad",
+  "sha256": "fef91458e1c2d701d4ec1082498fdab734b63ee687b55d3d6c77d337536fb5ae",
+  "sha16": "fef91458e1c2d701",
+  "bytes": 119241472,
+  "n_cells": 5000,
+  "cells_range": "[638, 5118]",
+  "gate": "PASS",
+  "gate_fails": [],
+  "gate_warns": []
+ },
+ {
+  "role": "evidence_runA",
+  "file": "evidence/trajectory_v17_runB.tar.xz",
+  "sha256": "84c5698708d36f33926ce83fcf154d2787adf86ecead01d2c6de4f06adc432d8",
+  "bytes": 57172
+ },
+ {
+  "role": "evidence_runA",
+  "file": "evidence/prompts_v17_runB.zip",
+  "sha256": "8faccfb0bf2cb4a3284d58e2fdf31331e01de8c80ba4853fc11dc0cb5f5ba600",
+  "bytes": 141754
+ },
+ {
+  "role": "evidence_runA",
+  "file": "evidence/harness_v17_runB.zip",
+  "sha256": "3beb483d4e6e4a7fdf4a8d4a9ebe9af0635801d700ebeda9582b22dc46653158",
+  "bytes": 128973
+ },
+ {
+  "role": "evidence_runB_supplement",
+  "file": "evidence/runB_supplement_2026-10-30_final.zip",
+  "sha256": "061f1b81fb782b818b3a96b4ad76cd52811a488e7492ad64fa3b6359608995b9",
+  "bytes": 1982478
+ },
+ {
+  "role": "doc",
+  "file": "docs/method_summary.md",
+  "sha256": "42b27ec8e2a28702c13a72d2b9a7403bdbdd34faab01f7167d1b82ef9d303be9",
+  "bytes": 8751
+ },
+ {
+  "role": "doc",
+  "file": "docs/DATA_SOURCES.md",
+  "sha256": "78137b956f4fd7284e4b80c398e8cf3a45dd95a40726964ee465b09b05bb1ba9",
+  "bytes": 4400
+ },
+ {
+  "role": "doc",
+  "file": "docs/RUNB_REVIEW.md",
+  "sha256": "6f17fa333a47c68b2b726c3e0dc12809574efff74bec3f1f8a269d89f24626bb",
+  "bytes": 9718
+ },
+ {
+  "role": "doc",
+  "file": "docs/TODO_remaining_tasks.md",
+  "sha256": "abf16d45b028bc78787f030cd898145ae908744b9c4cd6cd6e4c332af11a0c97",
+  "bytes": 7205
+ },
+ {
+  "role": "doc",
+  "file": "docs/CONTINUATION_2026-10-29.md",
+  "sha256": "1860e2ce8c65758d4d197fc9197783b7a8a40f0e7abc617a7a63bf798bc401e9",
+  "bytes": 7679
+ },
+ {
+  "role": "doc",
+  "file": "docs/A1_A2_anchor_REPORT.md",
+  "sha256": "f0e6fda278cb5836ce1954de87bbff153a74e02a881ec9ece38d6ba4b6c74279",
+  "bytes": 4364
+ },
+ {
+  "role": "doc",
+  "file": "docs/A3_A4_depth_REPORT.md",
+  "sha256": "06aad512d6f038b771c593ce4956d6c923a7767766d70092b466517d9c1699d1",
+  "bytes": 3352
+ },
+ {
+  "role": "doc",
+  "file": "docs/B_embryo_REPORT.md",
+  "sha256": "21d19b582e8ddcd80e49adc1c0c7bf4f1b2ec55d08b5b50001153f1492f84235",
+  "bytes": 5625
+ },
+ {
+  "role": "doc",
+  "file": "docs/C_T3_REPORT.md",
+  "sha256": "28f3e4b5f42ecf56ac7d9cb2c911d97730fe57a9d00cc490a0576fb7738163e0",
+  "bytes": 4355
+ },
+ {
+  "role": "doc",
+  "file": "docs/D1_heart_scale_NOTE.md",
+  "sha256": "a39c052c7c63affd0aa77f63cedf89b40e0bf96d9891c40f8a08f93b75fa1626",
+  "bytes": 1066
+ },
+ {
+  "role": "doc",
+  "file": "docs/FINAL_FILES_frozen_2026-10-30.json",
+  "sha256": "7933a29d6c480460296d5cd9460449d29500d8508e1fc1358ac537e2cb778fe9",
+  "bytes": 764
+ },
+ {
+  "role": "doc",
+  "file": "docs/REPORT_v16.md",
+  "sha256": "060ddc7e1f0e3653919255d0489b15581ea5c749862df52a20cc08fc0e30fc0a",
+  "bytes": 8806
+ },
+ {
+  "role": "doc",
+  "file": "docs/REPORT_v17.md",
+  "sha256": "f504e8e9caba7637783ae451129129946e46463b46fba82c98d9b5b280195d42",
+  "bytes": 14797
+ },
+ {
+  "role": "doc",
+  "file": "docs/SUBMISSION_FIELDS.json",
+  "sha256": "e60c616829fdf45362666f58792fb2187a53f835ba7633e07930758e1ffb987b",
+  "bytes": 6085
+ },
+ {
+  "role": "doc",
+  "file": "docs/HANDOFF.md",
+  "sha256": "cafcfcbe33f8e6b10d6dae46d784bc4081ebe799d6bad53368a3e84df977c914",
+  "bytes": 1624
+ },
+ {
+  "role": "doc",
+  "file": "docs/REVIEW_T1.md",
+  "sha256": "46865689118c061c75740ce6bc9c3fd86b3ce03331ea52c62d177177e5aeb8b9",
+  "bytes": 11649
+ },
+ {
+  "role": "doc",
+  "file": "docs/REVIEW_T2_heart.md",
+  "sha256": "905a594e425e1f4cf0c36a76b337d97a7cf5768c071aa1a63bcfe99f1c745320",
+  "bytes": 16775
+ },
+ {
+  "role": "doc",
+  "file": "docs/REVIEW_T2_embryo.md",
+  "sha256": "391d4fe923075ee1d49732a9d5637373d37c572bc3886a3a839f7980e9d3b608",
+  "bytes": 11297
+ },
+ {
+  "role": "doc",
+  "file": "docs/REVIEW_T3.md",
+  "sha256": "c4cbb616ee0e334828860f535529e382ad9c6b4fafa71d5aa159bb096d8a53cd",
+  "bytes": 11179
+ },
+ {
+  "role": "doc",
+  "file": "docs/LOCK_HASHES_v17.json",
+  "sha256": "c85dd436bddf412e3122d84a020608c37f4ed99f783fdd688334045fd6d8d351",
+  "bytes": 1496
+ }
+]
